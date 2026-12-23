@@ -1,0 +1,335 @@
+{
+  "all": {
+    "unconditional": {
+      "n": 512,
+      "frames": 128,
+      "JR": 18,
+      "RJ": 2,
+      "net_pp": [
+        3.125,
+        1.3671875,
+        5.078125
+      ],
+      "transitions": {
+        "JO": 57,
+        "JJ": 297,
+        "OJ": 15,
+        "JR": 18,
+        "OO": 70,
+        "OR": 16,
+        "RO": 9,
+        "RR": 16,
+        "WJ": 4,
+        "JW": 2,
+        "RJ": 2,
+        "WO": 2,
+        "WW": 2,
+        "OW": 2
+      },
+      "ties": 18,
+      "accuracy": {
+        "first": [
+          381,
+          321
+        ],
+        "final": [
+          504,
+          506
+        ],
+        "joint": [
+          374,
+          318
+        ]
+      }
+    },
+    "eligible": {
+      "n": 461,
+      "frames": 128,
+      "JR": 17,
+      "RJ": 2,
+      "net_pp": [
+        3.2537960954446854,
+        1.4924579231502064,
+        5.369307931009596
+      ],
+      "transitions": {
+        "JO": 54,
+        "JJ": 278,
+        "OJ": 11,
+        "JR": 17,
+        "OO": 61,
+        "OR": 9,
+        "RO": 7,
+        "RR": 13,
+        "WJ": 4,
+        "JW": 2,
+        "RJ": 2,
+        "WW": 2,
+        "OW": 1
+      },
+      "ties": 14,
+      "accuracy": {
+        "first": [
+          357,
+          297
+        ],
+        "final": [
+          455,
+          456
+        ],
+        "joint": [
+          351,
+          295
+        ]
+      }
+    },
+    "strict": {
+      "n": 447,
+      "frames": 128,
+      "JR": 17,
+      "RJ": 2,
+      "net_pp": [
+        3.3557046979865772,
+        1.5317286652078774,
+        5.555555555555555
+      ],
+      "transitions": {
+        "JO": 51,
+        "JJ": 273,
+        "OJ": 11,
+        "JR": 17,
+        "OO": 59,
+        "RO": 7,
+        "RR": 11,
+        "OR": 8,
+        "WJ": 4,
+        "JW": 2,
+        "RJ": 2,
+        "OW": 1,
+        "WW": 1
+      },
+      "ties": 0,
+      "accuracy": {
+        "first": [
+          348,
+          292
+        ],
+        "final": [
+          442,
+          443
+        ],
+        "joint": [
+          343,
+          290
+        ]
+      }
+    }
+  },
+  "flan86": {
+    "unconditional": {
+      "n": 86,
+      "frames": 56,
+      "JR": 2,
+      "RJ": 0,
+      "net_pp": [
+        2.3255813953488373,
+        0.0,
+        5.9405940594059405
+      ],
+      "transitions": {
+        "JO": 17,
+        "JJ": 46,
+        "OO": 12,
+        "JR": 2,
+        "RR": 1,
+        "OR": 5,
+        "OJ": 2,
+        "RO": 1
+      },
+      "ties": 2,
+      "accuracy": {
+        "first": [
+          65,
+          48
+        ],
+        "final": [
+          86,
+          86
+        ],
+        "joint": [
+          65,
+          48
+        ]
+      }
+    },
+    "eligible": {
+      "n": 83,
+      "frames": 54,
+      "JR": 2,
+      "RJ": 0,
+      "net_pp": [
+        2.4096385542168677,
+        0.0,
+        6.123233908948183
+      ],
+      "transitions": {
+        "JO": 17,
+        "JJ": 46,
+        "OO": 11,
+        "JR": 2,
+        "RR": 1,
+        "OR": 4,
+        "RO": 1,
+        "OJ": 1
+      },
+      "ties": 2,
+      "accuracy": {
+        "first": [
+          65,
+          47
+        ],
+        "final": [
+          83,
+          83
+        ],
+        "joint": [
+          65,
+          47
+        ]
+      }
+    },
+    "strict": {
+      "n": 81,
+      "frames": 53,
+      "JR": 2,
+      "RJ": 0,
+      "net_pp": [
+        2.4691358024691357,
+        0.0,
+        6.41025641025641
+      ],
+      "transitions": {
+        "JO": 16,
+        "JJ": 46,
+        "OO": 11,
+        "JR": 2,
+        "OR": 4,
+        "RO": 1,
+        "OJ": 1
+      },
+      "ties": 0,
+      "accuracy": {
+        "first": [
+          64,
+          47
+        ],
+        "final": [
+          81,
+          81
+        ],
+        "joint": [
+          64,
+          47
+        ]
+      }
+    }
+  },
+  "eight": [
+    {
+      "frame": 0,
+      "item": "silver ring",
+      "C": "pp",
+      "C_all_probes": 1,
+      "C_both_final": 1,
+      "C_tie": 0,
+      "L": "ap",
+      "L_all_probes": 1,
+      "L_both_final": 1,
+      "L_tie": 0
+    },
+    {
+      "frame": 25,
+      "item": "old watch",
+      "C": "ba",
+      "C_all_probes": 1,
+      "C_both_final": 1,
+      "C_tie": 0,
+      "L": "aa",
+      "L_all_probes": 1,
+      "L_both_final": 1,
+      "L_tie": 0
+    },
+    {
+      "frame": 32,
+      "item": "old watch",
+      "C": "pp",
+      "C_all_probes": 1,
+      "C_both_final": 1,
+      "C_tie": 0,
+      "L": "pp",
+      "L_all_probes": 1,
+      "L_both_final": 1,
+      "L_tie": 0
+    },
+    {
+      "frame": 46,
+      "item": "gold coin",
+      "C": "pp",
+      "C_all_probes": 1,
+      "C_both_final": 1,
+      "C_tie": 0,
+      "L": "aa",
+      "L_all_probes": 1,
+      "L_both_final": 1,
+      "L_tie": 0
+    },
+    {
+      "frame": 58,
+      "item": "brown book",
+      "C": "pp",
+      "C_all_probes": 1,
+      "C_both_final": 1,
+      "C_tie": 0,
+      "L": "pp",
+      "L_all_probes": 1,
+      "L_both_final": 1,
+      "L_tie": 0
+    },
+    {
+      "frame": 60,
+      "item": "toy car",
+      "C": "pp",
+      "C_all_probes": 1,
+      "C_both_final": 1,
+      "C_tie": 0,
+      "L": "bt",
+      "L_all_probes": 0,
+      "L_both_final": 1,
+      "L_tie": 0
+    },
+    {
+      "frame": 106,
+      "item": "white cup",
+      "C": "pb",
+      "C_all_probes": 1,
+      "C_both_final": 1,
+      "C_tie": 0,
+      "L": "aa",
+      "L_all_probes": 1,
+      "L_both_final": 1,
+      "L_tie": 0
+    },
+    {
+      "frame": 108,
+      "item": "old watch",
+      "C": "pp",
+      "C_all_probes": 1,
+      "C_both_final": 1,
+      "C_tie": 0,
+      "L": "ap",
+      "L_all_probes": 1,
+      "L_both_final": 1,
+      "L_tie": 0
+    }
+  ]
+}

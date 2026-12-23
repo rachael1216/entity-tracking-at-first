@@ -13,6 +13,9 @@ The JSON lines in [records](records/) contain model scores or free generations. 
 | q7 | Qwen/Qwen2.5-7B-Instruct, extension | FP16 |
 | mis | mistralai/Mistral-7B-Instruct-v0.3 | FP16 |
 | tulu | allenai/Llama-3.1-Tulu-3-8B | FP16 |
+| glm | zai-org/GLM-4-9B-0414 | BF16 |
+
+GLM-4 uses the [same 512 pairs and 32 order-test texts](glm_texts.json). In [the score file](records/glm.jsonl), A denotes the two time questions and K the four component questions. The [run record](glm_run.json) gives the answer order and checkpoint hashes. In [the order results](../results/glm_summary.json), p and t mean the first and final room. The other rooms a and b keep their original identities after the exchange. The [role split](../results/glm_roles.json) is exploratory.
 
 Tülu's targeted order retest and 24 three-object stories in the reader comparison use FP32. The latter file also includes five checks against the two-object FP16 run. They do not enter the 48-story denominator.
 

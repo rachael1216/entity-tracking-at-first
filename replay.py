@@ -9,7 +9,7 @@ for key in ['OMP_NUM_THREADS', 'MKL_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'VECLI
     os.environ[key] = '1'
 
 ### Paired estimates and error types
-for name in ['estimates', 'attribution', 'opportunities', 'map_analysis', 'map_margins']:
+for name in ['estimates', 'attribution', 'opportunities', 'map_analysis', 'map_margins', 'glm']:
     print(name, flush=True)
     subprocess.run([sys.executable, '-B', 'analysis/' + name + '.py'], check=True)
 

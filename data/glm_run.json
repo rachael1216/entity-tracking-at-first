@@ -1,0 +1,51 @@
+{
+  "weights": {
+    "model-00001-of-00004.safetensors": "f428f8621a3b09c8dc85640d35b147fd52515c4de3eeed71a0bd24fe28a475e8",
+    "model-00002-of-00004.safetensors": "5fe3a4f6c126a8f831df97dcd3436660b5e744f7307b84e8512d4847c369b359",
+    "model-00003-of-00004.safetensors": "9716302a052d79c2750e3c98d34f4c4048871092831fc158cd89286513df83d9",
+    "model-00004-of-00004.safetensors": "d81b5e2c294f5f2aecd6c82ae522f86a4ce25c00d24bab19bb41386ab6874de4"
+  },
+  "plan": "9b8be2bb5d99941519bb89101ec6e4d7731e1e1e3b845845056588efb804d223",
+  "code": "bec8e3a2f6d44ad0cb1a8903fdebbbc0afa97e854ce05312c5ee73affaeb4604",
+  "kernel": "005450684ad9c556828ecd63bcb03c1e8417bf603801f474469e2f9e11ea755f",
+  "precision": "BF16",
+  "device": "Device(gpu, 0)",
+  "mlx": "0.27.1",
+  "ids": [
+    3920,
+    13985,
+    9775,
+    13820,
+    6303,
+    2518,
+    6176,
+    3691
+  ],
+  "prompts": "5b49f47d3bcb7f30c4fc8dcff5ac33fef1cf1291566e9a9dd2e7bacebef91fb8",
+  "n": 6336,
+  "model": "zai-org/GLM-4-9B-0414",
+  "software": "MLX LM 0.26.3",
+  "hardware": "Apple M3",
+  "rooms": [
+    "study",
+    "hall",
+    "kitchen",
+    "bedroom"
+  ],
+  "boxes": [
+    "blue",
+    "red",
+    "green",
+    "black"
+  ],
+  "standalone": {
+    "flan86_verified": 86,
+    "pairs": 512,
+    "questions": 6336,
+    "order_cases": 8,
+    "duplicate_questions": 24,
+    "rank_changes": 0,
+    "max_abs": 0.0,
+    "sha256": "f9a8c427424f531f228318f93bfcd9ea300b13d23ebc22d83729e9a2cb621586"
+  }
+}

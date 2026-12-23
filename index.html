@@ -46,6 +46,7 @@ pre{font-size:14px;line-height:1.8;overflow:auto}
 <h2>Which order matters?</h2>
 <p>In “the ring, the cup and the watch went into the green, red and black boxes, respectively”, list order fixes the pairings. The order in which the rooms are described has no such force. Switching two sentences about the other boxes nevertheless brings Qwen back to the bedroom. FLAN-large still chooses the study.</p>
 <p>Across 294 matched two-object stories where FLAN-large answered every component question correctly in both wordings, 86 changed from two correct answers to two mentions of the destination. None changed in the opposite direction.</p>
+<p>GLM-4 9B answers all eight component questions correctly on 83 of those 86 pairs. It loses just the initial answer on 19. Two answers name the destination, nine the other object’s room and <mark>eight the spare box’s room</mark>. Neither object ever went there. <a href="results/glm_roles.csv">Inspect the pairs</a>.</p>
 <h2>What a perfect final score conceals</h2>
 <p>On a separate comparison of free responses, three readers and Tülu 3 8B got every final question right. The difference appears when the same story has to yield two answers.</p>
 <table aria-label="Free responses to the same 48 stories" aria-describedby="note">

@@ -32,6 +32,12 @@ Three university students gave informed consent and answered independently, blin
 
 [Download the standalone table and editable LaTeX](Table_A14.zip). The [verification script](appendix/verify.py) checks all published count rows using only the Python standard library.
 
+## GLM-4 9B
+
+[Paired decisions](results/glm_paired.csv) · [Transitions and intervals](results/glm_summary.json) · [Which room was named?](results/glm_roles.csv)
+
+Of the 86 rewrites on which FLAN-large shifted from two correct answers to two mentions of the destination, GLM-4 passes all eight component checks on 83. Only two reproduce the shift. On the complete set of 512 pairs, 461 pass all component checks. Among these, 17 change in the predicted direction and two in reverse.
+
 ## Scope
 
 This release covers the matched English placement studies, the sentence-order intervention, the DROP mention-order control and the 48-story comparison. The [coverage log](data/coverage.json) records 50 completed batches of the extension and lists 19 unavailable batches. Earlier responses and subsequent targeted checks are stored separately from those totals. [File digests](SHA256SUMS) identify the published inputs and outputs.
