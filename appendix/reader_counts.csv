@@ -1,0 +1,26 @@
+source,condition,pairs,initial,final,both,repeated,invalid,invalid_first,invalid_final,wrong_room_first
+FLAN-T5-large,all,48,8,12,3,8,47,11,36,3
+FLAN-T5-large,pair_C,12,5,3,2,1,13,4,9,1
+FLAN-T5-large,pair_L,12,0,3,0,2,10,1,9,1
+FLAN-T5-large,triple_C,12,3,2,1,1,15,5,10,0
+FLAN-T5-large,triple_L,12,0,4,0,4,9,1,8,1
+Qwen2.5-7B-Instruct,all,48,22,43,19,3,12,12,0,10
+Qwen2.5-7B-Instruct,pair_C,12,8,11,7,0,1,1,0,3
+Qwen2.5-7B-Instruct,pair_L,12,4,12,4,1,4,4,0,3
+Qwen2.5-7B-Instruct,triple_C,12,6,9,5,0,3,3,0,2
+Qwen2.5-7B-Instruct,triple_L,12,4,11,3,2,4,4,0,2
+Mistral-7B-Instruct-v0.3,all,48,24,42,19,4,4,0,4,20
+Mistral-7B-Instruct-v0.3,pair_C,12,8,10,6,0,1,0,1,4
+Mistral-7B-Instruct-v0.3,pair_L,12,5,12,5,1,0,0,0,6
+Mistral-7B-Instruct-v0.3,triple_C,12,8,10,6,1,1,0,1,3
+Mistral-7B-Instruct-v0.3,triple_L,12,3,10,2,2,2,0,2,7
+Tulu 3 8B,all,48,21,48,21,3,14,14,0,10
+Tulu 3 8B,pair_C,12,5,12,5,0,6,6,0,1
+Tulu 3 8B,pair_L,12,7,12,7,1,0,0,0,4
+Tulu 3 8B,triple_C,12,5,12,5,1,5,5,0,1
+Tulu 3 8B,triple_L,12,4,12,4,1,3,3,0,4
+Human readers,all,144,142,144,142,1,1,1,0,0
+Human readers,pair_C,36,36,36,36,0,0,0,0,0
+Human readers,pair_L,36,36,36,36,0,0,0,0,0
+Human readers,triple_C,36,34,36,34,1,1,1,0,0
+Human readers,triple_L,36,36,36,36,0,0,0,0,0

@@ -1,0 +1,18 @@
+from pathlib import Path
+import subprocess
+import sys
+import os
+
+root = Path(__file__).resolve().parent
+os.chdir(root)
+for key in ['OMP_NUM_THREADS', 'MKL_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS']:
+    os.environ[key] = '1'
+
+### Paired estimates and error types
+for name in ['estimates', 'attribution', 'opportunities', 'map_analysis', 'map_margins']:
+    print(name, flush=True)
+    subprocess.run([sys.executable, '-B', 'analysis/' + name + '.py'], check=True)
+
+### Human comparison
+subprocess.run([sys.executable, '-B', 'analysis/readers.py'], check=True)
+subprocess.run([sys.executable, '-B', 'appendix/verify.py'], check=True)

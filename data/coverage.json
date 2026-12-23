@@ -1,0 +1,26 @@
+{
+  "completed": 50,
+  "pending": 19,
+  "pending_questions": 39808,
+  "unavailable": [
+    "mis_pair_D",
+    "mis_triple_D",
+    "mis_twice_D",
+    "q7_foil_C",
+    "q7_pair_D",
+    "q7_triple_D",
+    "q7_twice_D",
+    "tulu_drop_N",
+    "tulu_pair_D",
+    "tulu_single_A",
+    "tulu_single_B",
+    "tulu_single_C",
+    "tulu_single_K",
+    "tulu_triple_C",
+    "tulu_triple_D",
+    "tulu_triple_K",
+    "tulu_twice_C",
+    "tulu_twice_D",
+    "tulu_twice_K"
+  ]
+}

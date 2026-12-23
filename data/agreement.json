@@ -1,0 +1,12 @@
+{
+  "questions": 96,
+  "valid_for_all": 95,
+  "unanimous": 94,
+  "pairwise_valid": [
+    95,
+    95,
+    96
+  ],
+  "min_kappa": 0.9859113154382322,
+  "max_kappa": 1.0
+}

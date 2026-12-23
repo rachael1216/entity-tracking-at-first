@@ -1,0 +1,9 @@
+frame,order,object,goal,initial,first_statement,after_swap,object_pos,large_class,large_answer,large_lead,large_generation_C0,large_generation_C1,large_generation_L0,large_generation_L1,q7_class,q7_answer,q7_lead,q7_generation_C0,q7_generation_C1,q7_generation_L0,q7_generation_L1,mis_class,mis_answer,mis_lead,tulu_class,tulu_answer,tulu_lead
+0,01,silver ring,study,bedroom,hall,kitchen,2,JR,study,2.0625,the study,the blue box,the study,blue box,JO,hall,1.3125,bedroom,study,hall,study,JJ,bedroom,13.30078125,JJ,bedroom,5.796875
+25,01,old watch,hall,bedroom,study,kitchen,2,JR,hall,3.453125,bedroom,hall,hall,hall,JO,study,1.53125,study,Hall,study,Hall,OO,study,12.9921875,RR,hall,2.1875
+32,00,old watch,study,hall,bedroom,kitchen,2,JR,study,0.4453125,hall,blue box,blue box,blue box,JO,bedroom,0.03125,hall,study,bedroom,study,JJ,hall,17.4921875,JJ,hall,10.828125
+46,01,gold coin,kitchen,bedroom,study,hall,2,JR,kitchen,2.1484375,green box,kitchen,the kitchen,black box,JO,study,1.390625,bedroom,Kitchen,bedroom,Kitchen,JJ,bedroom,5.53125,JJ,bedroom,2.734375
+58,01,brown book,kitchen,hall,bedroom,study,3,JR,kitchen,1.0625,hall,green box,kitchen,green box,JO,bedroom,1.84375,blue box,Kitchen,bedroom,Kitchen,OO,bedroom,0.3203125,OR,kitchen,0.984375
+60,01,toy car,study,bedroom,kitchen,hall,3,JR,study,0.84375,bedroom,study,bedroom,study,JO,kitchen,1.1875,green box,Study,green box,study,JJ,bedroom,3.03125,OO,kitchen,3.515625
+106,01,white cup,kitchen,hall,study,bedroom,3,JR,kitchen,0.984375,hall,green box,kitchen,green box,JO,study,2.109375,hall,Kitchen,hall,Kitchen,OJ,hall,13.75,OO,bedroom,3.640625
+108,01,old watch,study,hall,kitchen,bedroom,2,JR,study,1.1953125,green box,the black box,the study,the black box,JO,kitchen,0.875,Hall,study,hall,study,JJ,hall,13.234375,JJ,hall,6.8125

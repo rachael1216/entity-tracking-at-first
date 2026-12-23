@@ -1,0 +1,23 @@
+{
+  "base": {
+    "texts": 256,
+    "correct_initial_field": 0,
+    "valid_initial": 0,
+    "valid_final": 0,
+    "repeats": 0
+  },
+  "large": {
+    "texts": 256,
+    "correct_initial_field": 0,
+    "valid_initial": 0,
+    "valid_final": 0,
+    "repeats": 0
+  },
+  "q15bf": {
+    "texts": 256,
+    "correct_initial_field": 65,
+    "valid_initial": 14,
+    "valid_final": 0,
+    "repeats": 0
+  }
+}

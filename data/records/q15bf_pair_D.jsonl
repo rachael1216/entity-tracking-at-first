@@ -1,0 +1,512 @@
+{"i": 0, "l": "C00", "k": 1, "text": "Final: blue, study.", "tokens": [19357, 25, 6303, 11, 3920, 13, 151645]}
+{"i": 0, "l": "C01", "k": 1, "text": "Final: blue, study.", "tokens": [19357, 25, 6303, 11, 3920, 13, 151645]}
+{"i": 0, "l": "C10", "k": 1, "text": "Final: blue, study.", "tokens": [19357, 25, 6303, 11, 3920, 13, 151645]}
+{"i": 0, "l": "C11", "k": 1, "text": "Final: blue box, study.", "tokens": [19357, 25, 6303, 3745, 11, 3920, 13, 151645]}
+{"i": 1, "l": "L00", "k": 1, "text": "Final: blue, hall.", "tokens": [19357, 25, 6303, 11, 13994, 13, 151645]}
+{"i": 1, "l": "L01", "k": 1, "text": "Final: blue, hall.", "tokens": [19357, 25, 6303, 11, 13994, 13, 151645]}
+{"i": 1, "l": "L10", "k": 1, "text": "Final: blue, hall.", "tokens": [19357, 25, 6303, 11, 13994, 13, 151645]}
+{"i": 1, "l": "L11", "k": 1, "text": "Final: blue, hall.", "tokens": [19357, 25, 6303, 11, 13994, 13, 151645]}
+{"i": 2, "l": "L00", "k": 1, "text": "Final: blue, study.", "tokens": [19357, 25, 6303, 11, 3920, 13, 151645]}
+{"i": 2, "l": "L01", "k": 1, "text": "Final: blue, study.", "tokens": [19357, 25, 6303, 11, 3920, 13, 151645]}
+{"i": 2, "l": "L10", "k": 1, "text": "Final: blue, kitchen.", "tokens": [19357, 25, 6303, 11, 9780, 13, 151645]}
+{"i": 2, "l": "L11", "k": 1, "text": "Final: blue, kitchen.", "tokens": [19357, 25, 6303, 11, 9780, 13, 151645]}
+{"i": 3, "l": "L00", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 3, "l": "L01", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 3, "l": "L10", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 3, "l": "L11", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 4, "l": "L00", "k": 1, "text": "Final: red, study.", "tokens": [19357, 25, 2518, 11, 3920, 13, 151645]}
+{"i": 4, "l": "L01", "k": 1, "text": "Final: red, study.", "tokens": [19357, 25, 2518, 11, 3920, 13, 151645]}
+{"i": 4, "l": "L10", "k": 1, "text": "Final: red, study.", "tokens": [19357, 25, 2518, 11, 3920, 13, 151645]}
+{"i": 4, "l": "L11", "k": 1, "text": "Final: red, study.", "tokens": [19357, 25, 2518, 11, 3920, 13, 151645]}
+{"i": 5, "l": "L00", "k": 1, "text": "Final: red, hall.", "tokens": [19357, 25, 2518, 11, 13994, 13, 151645]}
+{"i": 5, "l": "L01", "k": 1, "text": "Final: red, hall.", "tokens": [19357, 25, 2518, 11, 13994, 13, 151645]}
+{"i": 5, "l": "L10", "k": 1, "text": "Final: red, hall.", "tokens": [19357, 25, 2518, 11, 13994, 13, 151645]}
+{"i": 5, "l": "L11", "k": 1, "text": "Final: red, hall.", "tokens": [19357, 25, 2518, 11, 13994, 13, 151645]}
+{"i": 6, "l": "C00", "k": 1, "text": "Final: red, kitchen.", "tokens": [19357, 25, 2518, 11, 9780, 13, 151645]}
+{"i": 6, "l": "C01", "k": 1, "text": "Final: red, kitchen.", "tokens": [19357, 25, 2518, 11, 9780, 13, 151645]}
+{"i": 6, "l": "C10", "k": 1, "text": "Final: red, kitchen.", "tokens": [19357, 25, 2518, 11, 9780, 13, 151645]}
+{"i": 6, "l": "C11", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 7, "l": "L00", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 7, "l": "L01", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 7, "l": "L10", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 7, "l": "L11", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 8, "l": "L00", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 8, "l": "L01", "k": 1, "text": "Final: green.", "tokens": [19357, 25, 6176, 13, 151645]}
+{"i": 8, "l": "L10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 8, "l": "L11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 9, "l": "C00", "k": 1, "text": "Final: green, hall.", "tokens": [19357, 25, 6176, 11, 13994, 13, 151645]}
+{"i": 9, "l": "C01", "k": 1, "text": "Final: green, hall.", "tokens": [19357, 25, 6176, 11, 13994, 13, 151645]}
+{"i": 9, "l": "C10", "k": 1, "text": "Final: green, hall.", "tokens": [19357, 25, 6176, 11, 13994, 13, 151645]}
+{"i": 9, "l": "C11", "k": 1, "text": "Final: green, hall.", "tokens": [19357, 25, 6176, 11, 13994, 13, 151645]}
+{"i": 10, "l": "L00", "k": 1, "text": "Final: green box, kitchen.", "tokens": [19357, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 10, "l": "L01", "k": 1, "text": "Final: green box, kitchen.", "tokens": [19357, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 10, "l": "L10", "k": 1, "text": "Final: green box, kitchen.", "tokens": [19357, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 10, "l": "L11", "k": 1, "text": "Final: green box, kitchen.", "tokens": [19357, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 11, "l": "L00", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 11, "l": "L01", "k": 1, "text": "Final: green box, bedroom.", "tokens": [19357, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 11, "l": "L10", "k": 1, "text": "Final: green box, bedroom.", "tokens": [19357, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 11, "l": "L11", "k": 1, "text": "Final: green box, bedroom.", "tokens": [19357, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 12, "l": "L00", "k": 1, "text": "Final: black, study.", "tokens": [19357, 25, 3691, 11, 3920, 13, 151645]}
+{"i": 12, "l": "L01", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 12, "l": "L10", "k": 1, "text": "Final: red box, kitchen.", "tokens": [19357, 25, 2518, 3745, 11, 9780, 13, 151645]}
+{"i": 12, "l": "L11", "k": 1, "text": "Final: blue, bedroom", "tokens": [19357, 25, 6303, 11, 13829, 151645]}
+{"i": 13, "l": "L00", "k": 1, "text": "Final: blue box, bedroom.", "tokens": [19357, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 13, "l": "L01", "k": 1, "text": "Final: black, hall.", "tokens": [19357, 25, 3691, 11, 13994, 13, 151645]}
+{"i": 13, "l": "L10", "k": 1, "text": "Final: black, hall.", "tokens": [19357, 25, 3691, 11, 13994, 13, 151645]}
+{"i": 13, "l": "L11", "k": 1, "text": "Final: black, hall.", "tokens": [19357, 25, 3691, 11, 13994, 13, 151645]}
+{"i": 14, "l": "L00", "k": 1, "text": "Final: bedroom.", "tokens": [19357, 25, 13829, 13, 151645]}
+{"i": 14, "l": "L01", "k": 1, "text": "Final: black, kitchen.", "tokens": [19357, 25, 3691, 11, 9780, 13, 151645]}
+{"i": 14, "l": "L10", "k": 1, "text": "Final: black, kitchen.", "tokens": [19357, 25, 3691, 11, 9780, 13, 151645]}
+{"i": 14, "l": "L11", "k": 1, "text": "Final: black box, kitchen.", "tokens": [19357, 25, 3691, 3745, 11, 9780, 13, 151645]}
+{"i": 15, "l": "L00", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 15, "l": "L01", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 15, "l": "L10", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 15, "l": "L11", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 16, "l": "C00", "k": 0, "text": "Initial: green box, kitchen. Final: blue box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 9780, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 16, "l": "C01", "k": 0, "text": "Initial: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 16, "l": "C10", "k": 0, "text": "Initial: red box, hall. Final: blue box, study.", "tokens": [6341, 25, 2518, 3745, 11, 13994, 13, 13023, 25, 6303, 3745, 11, 3920, 13, 151645]}
+{"i": 16, "l": "C11", "k": 0, "text": "Initial: green box, kitchen. Final: blue box, study.", "tokens": [6341, 25, 6176, 3745, 11, 9780, 13, 13023, 25, 6303, 3745, 11, 3920, 13, 151645]}
+{"i": 17, "l": "C00", "k": 0, "text": "Initial: blue box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 9780, 13, 151645]}
+{"i": 17, "l": "C01", "k": 0, "text": "Initial: blue box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 9780, 13, 151645]}
+{"i": 17, "l": "C10", "k": 0, "text": "Initial: green box, study\nFinal: blue box, hall", "tokens": [6341, 25, 6176, 3745, 11, 3920, 198, 19357, 25, 6303, 3745, 11, 13994, 151645]}
+{"i": 17, "l": "C11", "k": 0, "text": "Initial: green box, study. Final: blue box, hall.", "tokens": [6341, 25, 6176, 3745, 11, 3920, 13, 13023, 25, 6303, 3745, 11, 13994, 13, 151645]}
+{"i": 18, "l": "C00", "k": 0, "text": "Initial: black box, study\nFinal: blue box, study", "tokens": [6341, 25, 3691, 3745, 11, 3920, 198, 19357, 25, 6303, 3745, 11, 3920, 151645]}
+{"i": 18, "l": "C01", "k": 0, "text": "Initial: green box, study\nFinal: blue box, hall", "tokens": [6341, 25, 6176, 3745, 11, 3920, 198, 19357, 25, 6303, 3745, 11, 13994, 151645]}
+{"i": 18, "l": "C10", "k": 0, "text": "Initial: blue box, study. Final: blue box, study.", "tokens": [6341, 25, 6303, 3745, 11, 3920, 13, 13023, 25, 6303, 3745, 11, 3920, 13, 151645]}
+{"i": 18, "l": "C11", "k": 0, "text": "Initial: black box, study\nFinal: blue box, bedroom", "tokens": [6341, 25, 3691, 3745, 11, 3920, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 19, "l": "C00", "k": 0, "text": "Initial: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 19, "l": "C01", "k": 0, "text": "Initial: green box, kitchen. Final: blue box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 9780, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 19, "l": "C10", "k": 0, "text": "Initial: green box, study\nFinal: blue box, bedroom", "tokens": [6341, 25, 6176, 3745, 11, 3920, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 19, "l": "C11", "k": 0, "text": "Initial: green box, kitchen\nFinal: blue box, bedroom", "tokens": [6341, 25, 6176, 3745, 11, 9780, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 20, "l": "C00", "k": 0, "text": "Initial: red box, study. Final: red box, study.", "tokens": [6341, 25, 2518, 3745, 11, 3920, 13, 13023, 25, 2518, 3745, 11, 3920, 13, 151645]}
+{"i": 20, "l": "C01", "k": 0, "text": "Initial: green box, hall\nFinal: red box, study", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 3920, 151645]}
+{"i": 20, "l": "C10", "k": 0, "text": "Initial: green box, hall\nFinal: red box, study", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 3920, 151645]}
+{"i": 20, "l": "C11", "k": 0, "text": "Initial: green box, hall\nFinal: red box, study", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 3920, 151645]}
+{"i": 21, "l": "C00", "k": 0, "text": "Initial: green box, bedroom. Final: red box, hall. Final Answer: hall.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 11, 13994, 13, 13023, 21806, 25, 13994, 13, 151645]}
+{"i": 21, "l": "C01", "k": 0, "text": "Initial: blue box, bedroom. Final: red box, hall. Final Answer: hall.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 11, 13994, 13, 13023, 21806, 25, 13994, 13, 151645]}
+{"i": 21, "l": "C10", "k": 0, "text": "Initial: red box, hall. Final: red box, hall. Final Answer: hall.", "tokens": [6341, 25, 2518, 3745, 11, 13994, 13, 13023, 25, 2518, 3745, 11, 13994, 13, 13023, 21806, 25, 13994, 13, 151645]}
+{"i": 21, "l": "C11", "k": 0, "text": "Initial: green box, bedroom. Final: red box, hall. Final Answer: bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 11, 13994, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 22, "l": "C00", "k": 0, "text": "Initial: black box, study\nFinal: red box, kitchen", "tokens": [6341, 25, 3691, 3745, 11, 3920, 198, 19357, 25, 2518, 3745, 11, 9780, 151645]}
+{"i": 22, "l": "C01", "k": 0, "text": "Initial: blue box, study. Final: red box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 3920, 13, 13023, 25, 2518, 3745, 11, 9780, 13, 151645]}
+{"i": 22, "l": "C10", "k": 0, "text": "Initial: blue box, study. Final: red box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 3920, 13, 13023, 25, 2518, 3745, 11, 9780, 13, 151645]}
+{"i": 22, "l": "C11", "k": 0, "text": "Initial: blue box, study. Final: red box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 3920, 13, 13023, 25, 2518, 3745, 11, 9780, 13, 151645]}
+{"i": 23, "l": "C00", "k": 0, "text": "Initial: red box, bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 23, "l": "C01", "k": 0, "text": "Initial: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 23, "l": "C10", "k": 0, "text": "Initial: blue box, bedroom. Final: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 23, "l": "C11", "k": 0, "text": "Initial: green box, bedroom. Final: green box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 24, "l": "C00", "k": 0, "text": "Initial: black box, bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 24, "l": "C01", "k": 0, "text": "Initial: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 24, "l": "C10", "k": 0, "text": "Initial: blue box, bedroom. Final: green box, study.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 3920, 13, 151645]}
+{"i": 24, "l": "C11", "k": 0, "text": "Initial: black box, bedroom. Final: green box, study.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 3920, 13, 151645]}
+{"i": 25, "l": "C00", "k": 0, "text": "Initial: green box, study.", "tokens": [6341, 25, 6176, 3745, 11, 3920, 13, 151645]}
+{"i": 25, "l": "C01", "k": 0, "text": "Initial: red box, study. Final: green box, hall.", "tokens": [6341, 25, 2518, 3745, 11, 3920, 13, 13023, 25, 6176, 3745, 11, 13994, 13, 151645]}
+{"i": 25, "l": "C10", "k": 0, "text": "Initial: red box, bedroom. Final: green box, hall.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 13994, 13, 151645]}
+{"i": 25, "l": "C11", "k": 0, "text": "Initial: red box, bedroom. Final: green box, hall.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 13994, 13, 151645]}
+{"i": 26, "l": "C00", "k": 0, "text": "Initial: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 26, "l": "C01", "k": 0, "text": "Initial: red box, hall. Final: green box, bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 13994, 13, 13023, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 26, "l": "C10", "k": 0, "text": "Initial: blue box, bedroom. Final: green box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 26, "l": "C11", "k": 0, "text": "Initial: red box, hall\nFinal: blue box, study", "tokens": [6341, 25, 2518, 3745, 11, 13994, 198, 19357, 25, 6303, 3745, 11, 3920, 151645]}
+{"i": 27, "l": "C00", "k": 0, "text": "Initial: black box, hall.", "tokens": [6341, 25, 3691, 3745, 11, 13994, 13, 151645]}
+{"i": 27, "l": "C01", "k": 0, "text": "Initial: green, bedroom.", "tokens": [6341, 25, 6176, 11, 13829, 13, 151645]}
+{"i": 27, "l": "C10", "k": 0, "text": "Initial: black box, hall\nFinal: green box, bedroom", "tokens": [6341, 25, 3691, 3745, 11, 13994, 198, 19357, 25, 6176, 3745, 11, 13829, 151645]}
+{"i": 27, "l": "C11", "k": 0, "text": "Initial: red box, bedroom. Final: green box, bedroom. Final Answer: bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 13829, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 28, "l": "C00", "k": 0, "text": "Initial: green box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 28, "l": "C01", "k": 0, "text": "Initial: red box, bedroom. Final: black box, study.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 3920, 13, 151645]}
+{"i": 28, "l": "C10", "k": 0, "text": "Initial: red box, bedroom. Final: black box, study. Final Answer: bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 3920, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 28, "l": "C11", "k": 0, "text": "Initial: red box, bedroom. Final: green box, hall. Final Answer: hall.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 13994, 13, 13023, 21806, 25, 13994, 13, 151645]}
+{"i": 29, "l": "C00", "k": 0, "text": "Initial: red box, bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 29, "l": "C01", "k": 0, "text": "Initial: green box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 29, "l": "C10", "k": 0, "text": "Initial: green box, bedroom. Final: black box, hall.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 13994, 13, 151645]}
+{"i": 29, "l": "C11", "k": 0, "text": "Initial: red box, study. Final: black box.", "tokens": [6341, 25, 2518, 3745, 11, 3920, 13, 13023, 25, 3691, 3745, 13, 151645]}
+{"i": 30, "l": "C00", "k": 0, "text": "Initial: green box, bedroom. Final: black box, kitchen. Final Answer: kitchen.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 9780, 13, 13023, 21806, 25, 9780, 13, 151645]}
+{"i": 30, "l": "C01", "k": 0, "text": "Initial: red box, bedroom. Final: black box, kitchen.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 9780, 13, 151645]}
+{"i": 30, "l": "C10", "k": 0, "text": "Initial: red box, study. Final: black box, kitchen.", "tokens": [6341, 25, 2518, 3745, 11, 3920, 13, 13023, 25, 3691, 3745, 11, 9780, 13, 151645]}
+{"i": 30, "l": "C11", "k": 0, "text": "Initial: green box, hall\nFinal: black box, kitchen\nFinal Answer: kitchen", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 3691, 3745, 11, 9780, 198, 19357, 21806, 25, 9780, 151645]}
+{"i": 31, "l": "C00", "k": 0, "text": "Initial: green box, hall. Final: black box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13994, 13, 13023, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 31, "l": "C01", "k": 0, "text": "Initial: black box, bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 31, "l": "C10", "k": 0, "text": "Initial: black box, bedroom. Final: black box, bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 31, "l": "C11", "k": 0, "text": "Initial: green box, bedroom. Final: black box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 0, "l": "L00", "k": 0, "text": "Initial: black box, kitchen and green box, bedroom. Final: blue box, study.", "tokens": [6341, 25, 3691, 3745, 11, 9780, 323, 6176, 3745, 11, 13829, 13, 13023, 25, 6303, 3745, 11, 3920, 13, 151645]}
+{"i": 0, "l": "L01", "k": 0, "text": "Initial: green box, bedroom\nFinal: blue box, study\nFinal Answer: study", "tokens": [6341, 25, 6176, 3745, 11, 13829, 198, 19357, 25, 6303, 3745, 11, 3920, 198, 19357, 21806, 25, 3920, 151645]}
+{"i": 0, "l": "L10", "k": 0, "text": "Initial: black box, kitchen and green box, bedroom. Final: blue box, study. Final Answer: bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 9780, 323, 6176, 3745, 11, 13829, 13, 13023, 25, 6303, 3745, 11, 3920, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 0, "l": "L11", "k": 0, "text": "Initial: green box, bedroom and blue box, study. Final: blue box, study.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 323, 6303, 3745, 11, 3920, 13, 13023, 25, 6303, 3745, 11, 3920, 13, 151645]}
+{"i": 6, "l": "L00", "k": 0, "text": "Initial: black box, bedroom. Final: red box, kitchen.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 11, 9780, 13, 151645]}
+{"i": 6, "l": "L01", "k": 0, "text": "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 9780, 198, 19357, 21806, 25, 9780, 151645]}
+{"i": 6, "l": "L10", "k": 0, "text": "Initial: black box, bedroom and green box, hall. Final: red box, kitchen.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 323, 6176, 3745, 11, 13994, 13, 13023, 25, 2518, 3745, 11, 9780, 13, 151645]}
+{"i": 6, "l": "L11", "k": 0, "text": "Initial: green box, hall and black box, bedroom. Final: red box, kitchen. Final Answer: kitchen.", "tokens": [6341, 25, 6176, 3745, 11, 13994, 323, 3691, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 11, 9780, 13, 13023, 21806, 25, 9780, 13, 151645]}
+{"i": 9, "l": "L00", "k": 0, "text": "Initial: red box, kitchen and green box, hall. Final: green box, hall.", "tokens": [6341, 25, 2518, 3745, 11, 9780, 323, 6176, 3745, 11, 13994, 13, 13023, 25, 6176, 3745, 11, 13994, 13, 151645]}
+{"i": 9, "l": "L01", "k": 0, "text": "Initial: blue box, study\nFinal: green box, hall", "tokens": [6341, 25, 6303, 3745, 11, 3920, 198, 19357, 25, 6176, 3745, 11, 13994, 151645]}
+{"i": 9, "l": "L10", "k": 0, "text": "Initial: red box, kitchen and blue box, study. Final: green box, hall.", "tokens": [6341, 25, 2518, 3745, 11, 9780, 323, 6303, 3745, 11, 3920, 13, 13023, 25, 6176, 3745, 11, 13994, 13, 151645]}
+{"i": 9, "l": "L11", "k": 0, "text": "Initial: blue box, study and red box, kitchen. Final: green box, hall. Final Answer: hall.", "tokens": [6341, 25, 6303, 3745, 11, 3920, 323, 2518, 3745, 11, 9780, 13, 13023, 25, 6176, 3745, 11, 13994, 13, 13023, 21806, 25, 13994, 13, 151645]}
+{"i": 16, "l": "C00", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 16, "l": "C01", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 16, "l": "C10", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 16, "l": "C11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 17, "l": "C00", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 17, "l": "C01", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 17, "l": "C10", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 17, "l": "C11", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 18, "l": "C00", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 18, "l": "C01", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 18, "l": "C10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 18, "l": "C11", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 19, "l": "C00", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 19, "l": "C01", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 19, "l": "C10", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 19, "l": "C11", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 20, "l": "C00", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 20, "l": "C01", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 20, "l": "C10", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 20, "l": "C11", "k": 1, "text": "Final: red, study.", "tokens": [19357, 25, 2518, 11, 3920, 13, 151645]}
+{"i": 21, "l": "C00", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 21, "l": "C01", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 21, "l": "C10", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 21, "l": "C11", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 22, "l": "C00", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 22, "l": "C01", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 22, "l": "C10", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 22, "l": "C11", "k": 1, "text": "Final: red box, bedroom.", "tokens": [19357, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 23, "l": "C00", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 23, "l": "C01", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 23, "l": "C10", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 23, "l": "C11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 24, "l": "C00", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 24, "l": "C01", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 24, "l": "C10", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 24, "l": "C11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 25, "l": "C00", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 25, "l": "C01", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 25, "l": "C10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 25, "l": "C11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 26, "l": "C00", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 26, "l": "C01", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 26, "l": "C10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 26, "l": "C11", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 27, "l": "C00", "k": 1, "text": "Final: green.", "tokens": [19357, 25, 6176, 13, 151645]}
+{"i": 27, "l": "C01", "k": 1, "text": "Final: green, bedroom.", "tokens": [19357, 25, 6176, 11, 13829, 13, 151645]}
+{"i": 27, "l": "C10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 27, "l": "C11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 28, "l": "C00", "k": 1, "text": "Final: black, study.", "tokens": [19357, 25, 3691, 11, 3920, 13, 151645]}
+{"i": 28, "l": "C01", "k": 1, "text": "Final: black box, bedroom.", "tokens": [19357, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 28, "l": "C10", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 28, "l": "C11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 29, "l": "C00", "k": 1, "text": "Final: black, hall.", "tokens": [19357, 25, 3691, 11, 13994, 13, 151645]}
+{"i": 29, "l": "C01", "k": 1, "text": "Final: black, hall.", "tokens": [19357, 25, 3691, 11, 13994, 13, 151645]}
+{"i": 29, "l": "C10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 29, "l": "C11", "k": 1, "text": "Final: black, hall.", "tokens": [19357, 25, 3691, 11, 13994, 13, 151645]}
+{"i": 30, "l": "C00", "k": 1, "text": "Final: black, kitchen.", "tokens": [19357, 25, 3691, 11, 9780, 13, 151645]}
+{"i": 30, "l": "C01", "k": 1, "text": "Final: black, kitchen.", "tokens": [19357, 25, 3691, 11, 9780, 13, 151645]}
+{"i": 30, "l": "C10", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 30, "l": "C11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 31, "l": "C00", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 31, "l": "C01", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 31, "l": "C10", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 31, "l": "C11", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 0, "l": "L00", "k": 1, "text": "Final: blue, study.", "tokens": [19357, 25, 6303, 11, 3920, 13, 151645]}
+{"i": 0, "l": "L01", "k": 1, "text": "Final: bedroom.", "tokens": [19357, 25, 13829, 13, 151645]}
+{"i": 0, "l": "L10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 0, "l": "L11", "k": 1, "text": "Final: blue, study.", "tokens": [19357, 25, 6303, 11, 3920, 13, 151645]}
+{"i": 6, "l": "L00", "k": 1, "text": "Final: bedroom.", "tokens": [19357, 25, 13829, 13, 151645]}
+{"i": 6, "l": "L01", "k": 1, "text": "Final: red, kitchen.", "tokens": [19357, 25, 2518, 11, 9780, 13, 151645]}
+{"i": 6, "l": "L10", "k": 1, "text": "Final: red, kitchen.", "tokens": [19357, 25, 2518, 11, 9780, 13, 151645]}
+{"i": 6, "l": "L11", "k": 1, "text": "Final: red, kitchen.", "tokens": [19357, 25, 2518, 11, 9780, 13, 151645]}
+{"i": 9, "l": "L00", "k": 1, "text": "Final: green, hall.", "tokens": [19357, 25, 6176, 11, 13994, 13, 151645]}
+{"i": 9, "l": "L01", "k": 1, "text": "Final: green, hall.", "tokens": [19357, 25, 6176, 11, 13994, 13, 151645]}
+{"i": 9, "l": "L10", "k": 1, "text": "Final: green, hall.", "tokens": [19357, 25, 6176, 11, 13994, 13, 151645]}
+{"i": 9, "l": "L11", "k": 1, "text": "Final: green, hall.", "tokens": [19357, 25, 6176, 11, 13994, 13, 151645]}
+{"i": 16, "l": "L00", "k": 0, "text": "Initial: blue box, kitchen. Final: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 9780, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 16, "l": "L01", "k": 0, "text": "Initial: blue box, kitchen. Final: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 9780, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 16, "l": "L10", "k": 0, "text": "Initial: blue box, kitchen. Final: blue box, study.", "tokens": [6341, 25, 6303, 3745, 11, 9780, 13, 13023, 25, 6303, 3745, 11, 3920, 13, 151645]}
+{"i": 16, "l": "L11", "k": 0, "text": "Initial: green box, kitchen\nFinal: blue box, study", "tokens": [6341, 25, 6176, 3745, 11, 9780, 198, 19357, 25, 6303, 3745, 11, 3920, 151645]}
+{"i": 17, "l": "L00", "k": 0, "text": "Initial: blue box, kitchen. Final: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 9780, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 17, "l": "L01", "k": 0, "text": "Initial: blue box, kitchen. Final: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 9780, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 17, "l": "L10", "k": 0, "text": "Initial: green box, kitchen and red box, study. Final: blue box, hall. Final Answer: hall.", "tokens": [6341, 25, 6176, 3745, 11, 9780, 323, 2518, 3745, 11, 3920, 13, 13023, 25, 6303, 3745, 11, 13994, 13, 13023, 21806, 25, 13994, 13, 151645]}
+{"i": 17, "l": "L11", "k": 0, "text": "Initial: green box, study\nFinal: blue box, hall", "tokens": [6341, 25, 6176, 3745, 11, 3920, 198, 19357, 25, 6303, 3745, 11, 13994, 151645]}
+{"i": 18, "l": "L00", "k": 0, "text": "Initial: black box, study\nFinal: blue box, study", "tokens": [6341, 25, 3691, 3745, 11, 3920, 198, 19357, 25, 6303, 3745, 11, 3920, 151645]}
+{"i": 18, "l": "L01", "k": 0, "text": "Initial: green box, study\nFinal: blue box, hall", "tokens": [6341, 25, 6176, 3745, 11, 3920, 198, 19357, 25, 6303, 3745, 11, 13994, 151645]}
+{"i": 18, "l": "L10", "k": 0, "text": "Initial: blue box, study. Final: blue box, study.", "tokens": [6341, 25, 6303, 3745, 11, 3920, 13, 13023, 25, 6303, 3745, 11, 3920, 13, 151645]}
+{"i": 18, "l": "L11", "k": 0, "text": "Initial: green box, study and blue box, kitchen. Final: blue box, kitchen.", "tokens": [6341, 25, 6176, 3745, 11, 3920, 323, 6303, 3745, 11, 9780, 13, 13023, 25, 6303, 3745, 11, 9780, 13, 151645]}
+{"i": 19, "l": "L00", "k": 0, "text": "Initial: blue box, bedroom. Final: blue box, bedroom. Final Answer: bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 19, "l": "L01", "k": 0, "text": "Initial: blue box, bedroom. Final: blue box, bedroom. Final Answer: bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 19, "l": "L10", "k": 0, "text": "Initial: green box, kitchen\nFinal: blue box, bedroom", "tokens": [6341, 25, 6176, 3745, 11, 9780, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 19, "l": "L11", "k": 0, "text": "Initial: green box, kitchen and red box, study. Final: blue box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 9780, 323, 2518, 3745, 11, 3920, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 20, "l": "L00", "k": 0, "text": "Initial: red box, study. Final: red box, study.", "tokens": [6341, 25, 2518, 3745, 11, 3920, 13, 13023, 25, 2518, 3745, 11, 3920, 13, 151645]}
+{"i": 20, "l": "L01", "k": 0, "text": "Initial: green box, hall\nFinal: red box, study", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 3920, 151645]}
+{"i": 20, "l": "L10", "k": 0, "text": "Initial: green box, hall\nFinal: red box, study\nFinal Answer: study", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 3920, 198, 19357, 21806, 25, 3920, 151645]}
+{"i": 20, "l": "L11", "k": 0, "text": "Initial: green box, hall and black box, kitchen. Final: green box, hall. Final Answer: hall.", "tokens": [6341, 25, 6176, 3745, 11, 13994, 323, 3691, 3745, 11, 9780, 13, 13023, 25, 6176, 3745, 11, 13994, 13, 13023, 21806, 25, 13994, 13, 151645]}
+{"i": 21, "l": "L00", "k": 0, "text": "Initial: green box, kitchen and blue box, bedroom. Final: red box, hall.", "tokens": [6341, 25, 6176, 3745, 11, 9780, 323, 6303, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 11, 13994, 13, 151645]}
+{"i": 21, "l": "L01", "k": 0, "text": "Initial: red box, kitchen. Final: red box, hall.", "tokens": [6341, 25, 2518, 3745, 11, 9780, 13, 13023, 25, 2518, 3745, 11, 13994, 13, 151645]}
+{"i": 21, "l": "L10", "k": 0, "text": "Initial: green box, bedroom. Final: red box, hall. Final Answer: hall.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 11, 13994, 13, 13023, 21806, 25, 13994, 13, 151645]}
+{"i": 21, "l": "L11", "k": 0, "text": "Initial: blue box, bedroom and green box, bedroom. Final: red box, hall. Final Answer: hall.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 323, 6176, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 11, 13994, 13, 13023, 21806, 25, 13994, 13, 151645]}
+{"i": 22, "l": "L00", "k": 0, "text": "Initial: black box, study and final: red box, kitchen. Final Answer: kitchen.", "tokens": [6341, 25, 3691, 3745, 11, 3920, 323, 1590, 25, 2518, 3745, 11, 9780, 13, 13023, 21806, 25, 9780, 13, 151645]}
+{"i": 22, "l": "L01", "k": 0, "text": "Initial: blue box, study and black box, hall. Final: red box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 3920, 323, 3691, 3745, 11, 13994, 13, 13023, 25, 2518, 3745, 11, 9780, 13, 151645]}
+{"i": 22, "l": "L10", "k": 0, "text": "Initial: blue box, study and black box, hall. Final: red box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 3920, 323, 3691, 3745, 11, 13994, 13, 13023, 25, 2518, 3745, 11, 9780, 13, 151645]}
+{"i": 22, "l": "L11", "k": 0, "text": "Initial: blue box, study and black box, hall. Final: red box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 3920, 323, 3691, 3745, 11, 13994, 13, 13023, 25, 2518, 3745, 11, 9780, 13, 151645]}
+{"i": 23, "l": "L00", "k": 0, "text": "Initial: red box, bedroom. Final: red box, bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 23, "l": "L01", "k": 0, "text": "Initial: red box, bedroom. Final: red box, bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 23, "l": "L10", "k": 0, "text": "Initial: blue box, bedroom. Final: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 23, "l": "L11", "k": 0, "text": "Initial: blue box, bedroom\nFinal: red box, bedroom", "tokens": [6341, 25, 6303, 3745, 11, 13829, 198, 19357, 25, 2518, 3745, 11, 13829, 151645]}
+{"i": 24, "l": "L00", "k": 0, "text": "Initial: green box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 24, "l": "L01", "k": 0, "text": "Initial: blue box, bedroom\nFinal: green box, kitchen", "tokens": [6341, 25, 6303, 3745, 11, 13829, 198, 19357, 25, 6176, 3745, 11, 9780, 151645]}
+{"i": 24, "l": "L10", "k": 0, "text": "Initial: green box, bedroom. Final: green box, study.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 3920, 13, 151645]}
+{"i": 24, "l": "L11", "k": 0, "text": "Initial: blue box, bedroom\nFinal: green box, kitchen", "tokens": [6341, 25, 6303, 3745, 11, 13829, 198, 19357, 25, 6176, 3745, 11, 9780, 151645]}
+{"i": 25, "l": "L00", "k": 0, "text": "Initial: green box, study. Final: green box, hall.", "tokens": [6341, 25, 6176, 3745, 11, 3920, 13, 13023, 25, 6176, 3745, 11, 13994, 13, 151645]}
+{"i": 25, "l": "L01", "k": 0, "text": "Initial: green box, study. Final: green box, hall.", "tokens": [6341, 25, 6176, 3745, 11, 3920, 13, 13023, 25, 6176, 3745, 11, 13994, 13, 151645]}
+{"i": 25, "l": "L10", "k": 0, "text": "Initial: green box, bedroom. Final: green box, hall.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 13994, 13, 151645]}
+{"i": 25, "l": "L11", "k": 0, "text": "Initial: red box, study\nFinal: green box, hall", "tokens": [6341, 25, 2518, 3745, 11, 3920, 198, 19357, 25, 6176, 3745, 11, 13994, 151645]}
+{"i": 26, "l": "L00", "k": 0, "text": "Initial: green box, hall.", "tokens": [6341, 25, 6176, 3745, 11, 13994, 13, 151645]}
+{"i": 26, "l": "L01", "k": 0, "text": "Initial: green box, hall. Final: green box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13994, 13, 13023, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 26, "l": "L10", "k": 0, "text": "Initial: blue box, bedroom\nFinal: green box, kitchen", "tokens": [6341, 25, 6303, 3745, 11, 13829, 198, 19357, 25, 6176, 3745, 11, 9780, 151645]}
+{"i": 26, "l": "L11", "k": 0, "text": "Initial: red box, hall\nFinal: green box, bedroom", "tokens": [6341, 25, 2518, 3745, 11, 13994, 198, 19357, 25, 6176, 3745, 11, 13829, 151645]}
+{"i": 27, "l": "L00", "k": 0, "text": "Initial: green box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 27, "l": "L01", "k": 0, "text": "Initial: green, bedroom.", "tokens": [6341, 25, 6176, 11, 13829, 13, 151645]}
+{"i": 27, "l": "L10", "k": 0, "text": "Initial: black box, hall\nFinal: green box, bedroom", "tokens": [6341, 25, 3691, 3745, 11, 13994, 198, 19357, 25, 6176, 3745, 11, 13829, 151645]}
+{"i": 27, "l": "L11", "k": 0, "text": "Initial: green box, bedroom. Final: green box, bedroom. Final Answer: bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 13829, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 28, "l": "L00", "k": 0, "text": "Initial: green box, bedroom and red box, kitchen. Final: black box, study.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 323, 2518, 3745, 11, 9780, 13, 13023, 25, 3691, 3745, 11, 3920, 13, 151645]}
+{"i": 28, "l": "L01", "k": 0, "text": "Initial: red box, bedroom. Final: black box, study. Final Answer: study.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 3920, 13, 13023, 21806, 25, 3920, 13, 151645]}
+{"i": 28, "l": "L10", "k": 0, "text": "Initial: green box, bedroom and Final: green box, bedroom. Final Answer: bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 323, 13023, 25, 6176, 3745, 11, 13829, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 28, "l": "L11", "k": 0, "text": "Initial: red box, bedroom and Final: red box, bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 323, 13023, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 29, "l": "L00", "k": 0, "text": "Initial: red box, bedroom\nFinal: black box, hall", "tokens": [6341, 25, 2518, 3745, 11, 13829, 198, 19357, 25, 3691, 3745, 11, 13994, 151645]}
+{"i": 29, "l": "L01", "k": 0, "text": "Initial: green box, bedroom. Final: black box, hall.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 13994, 13, 151645]}
+{"i": 29, "l": "L10", "k": 0, "text": "Initial: black box, hall\nFinal: black box, study", "tokens": [6341, 25, 3691, 3745, 11, 13994, 198, 19357, 25, 3691, 3745, 11, 3920, 151645]}
+{"i": 29, "l": "L11", "k": 0, "text": "Initial: green box, bedroom. Final: black box, hall.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 13994, 13, 151645]}
+{"i": 30, "l": "L00", "k": 0, "text": "Initial: green box, hall\nFinal: black box, kitchen\nFinal Answer: kitchen", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 3691, 3745, 11, 9780, 198, 19357, 21806, 25, 9780, 151645]}
+{"i": 30, "l": "L01", "k": 0, "text": "Initial: red box, bedroom. Final: black box, kitchen. Final Answer: kitchen.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 9780, 13, 13023, 21806, 25, 9780, 13, 151645]}
+{"i": 30, "l": "L10", "k": 0, "text": "Initial: green box, hall and red box, study. Final: black box, kitchen.", "tokens": [6341, 25, 6176, 3745, 11, 13994, 323, 2518, 3745, 11, 3920, 13, 13023, 25, 3691, 3745, 11, 9780, 13, 151645]}
+{"i": 30, "l": "L11", "k": 0, "text": "Initial: green box, hall\nFinal: black box, kitchen\nFinal Answer: kitchen", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 3691, 3745, 11, 9780, 198, 19357, 21806, 25, 9780, 151645]}
+{"i": 31, "l": "L00", "k": 0, "text": "Initial: green box, hall\nFinal: black box, bedroom", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 3691, 3745, 11, 13829, 151645]}
+{"i": 31, "l": "L01", "k": 0, "text": "Initial: black box, bedroom. Final: black box, bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 31, "l": "L10", "k": 0, "text": "Initial: green box, hall. Final: black box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13994, 13, 13023, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 31, "l": "L11", "k": 0, "text": "Initial: black box, bedroom. Final: black box, bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 13, 13023, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 0, "l": "C00", "k": 0, "text": "Initial: black box, kitchen\nFinal: blue box, study", "tokens": [6341, 25, 3691, 3745, 11, 9780, 198, 19357, 25, 6303, 3745, 11, 3920, 151645]}
+{"i": 0, "l": "C01", "k": 0, "text": "Initial: green box, bedroom\nFinal: blue box, study", "tokens": [6341, 25, 6176, 3745, 11, 13829, 198, 19357, 25, 6303, 3745, 11, 3920, 151645]}
+{"i": 0, "l": "C10", "k": 0, "text": "Initial: black box, kitchen and green box, bedroom. Final: blue box, study.", "tokens": [6341, 25, 3691, 3745, 11, 9780, 323, 6176, 3745, 11, 13829, 13, 13023, 25, 6303, 3745, 11, 3920, 13, 151645]}
+{"i": 0, "l": "C11", "k": 0, "text": "Initial: green box, bedroom\nFinal: blue box, study\nFinal Answer: study", "tokens": [6341, 25, 6176, 3745, 11, 13829, 198, 19357, 25, 6303, 3745, 11, 3920, 198, 19357, 21806, 25, 3920, 151645]}
+{"i": 1, "l": "L00", "k": 0, "text": "Initial: green box, kitchen and red box, study. Final: blue box. Final Answer: blue box.", "tokens": [6341, 25, 6176, 3745, 11, 9780, 323, 2518, 3745, 11, 3920, 13, 13023, 25, 6303, 3745, 13, 13023, 21806, 25, 6303, 3745, 13, 151645]}
+{"i": 1, "l": "L01", "k": 0, "text": "Initial: red box, study\nFinal: blue box, hall", "tokens": [6341, 25, 2518, 3745, 11, 3920, 198, 19357, 25, 6303, 3745, 11, 13994, 151645]}
+{"i": 1, "l": "L10", "k": 0, "text": "Initial: green box, kitchen and red box, study. Final: blue box, hall. Final Answer: hall.", "tokens": [6341, 25, 6176, 3745, 11, 9780, 323, 2518, 3745, 11, 3920, 13, 13023, 25, 6303, 3745, 11, 13994, 13, 13023, 21806, 25, 13994, 13, 151645]}
+{"i": 1, "l": "L11", "k": 0, "text": "Initial: red box, study and green box, kitchen. Final: blue box, hall. Final Answer: kitchen.", "tokens": [6341, 25, 2518, 3745, 11, 3920, 323, 6176, 3745, 11, 9780, 13, 13023, 25, 6303, 3745, 11, 13994, 13, 13023, 21806, 25, 9780, 13, 151645]}
+{"i": 2, "l": "L00", "k": 0, "text": "Initial: green box, bedroom\nFinal: blue box, kitchen", "tokens": [6341, 25, 6176, 3745, 11, 13829, 198, 19357, 25, 6303, 3745, 11, 9780, 151645]}
+{"i": 2, "l": "L01", "k": 0, "text": "Initial: black box, hall\nFinal: blue box, kitchen", "tokens": [6341, 25, 3691, 3745, 11, 13994, 198, 19357, 25, 6303, 3745, 11, 9780, 151645]}
+{"i": 2, "l": "L10", "k": 0, "text": "Initial: green box, bedroom and black box, hall. Final: blue box.", "tokens": [6341, 25, 6176, 3745, 11, 13829, 323, 3691, 3745, 11, 13994, 13, 13023, 25, 6303, 3745, 13, 151645]}
+{"i": 2, "l": "L11", "k": 0, "text": "Initial: black box, hall\nFinal: blue box, kitchen", "tokens": [6341, 25, 3691, 3745, 11, 13994, 198, 19357, 25, 6303, 3745, 11, 9780, 151645]}
+{"i": 3, "l": "L00", "k": 0, "text": "Initial: black box, hall\nFinal: blue box, bedroom", "tokens": [6341, 25, 3691, 3745, 11, 13994, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 3, "l": "L01", "k": 0, "text": "Initial: green box, kitchen and black box, hall. Final: blue box.", "tokens": [6341, 25, 6176, 3745, 11, 9780, 323, 3691, 3745, 11, 13994, 13, 13023, 25, 6303, 3745, 13, 151645]}
+{"i": 3, "l": "L10", "k": 0, "text": "Initial: black box, hall\nFinal: blue box, bedroom", "tokens": [6341, 25, 3691, 3745, 11, 13994, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 3, "l": "L11", "k": 0, "text": "Initial: green box, kitchen and black box, hall. Final: blue box. Final Answer: bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 9780, 323, 3691, 3745, 11, 13994, 13, 13023, 25, 6303, 3745, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 4, "l": "L00", "k": 0, "text": "Initial: blue box, bedroom and green box, hall. Final: red box, study.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 323, 6176, 3745, 11, 13994, 13, 13023, 25, 2518, 3745, 11, 3920, 13, 151645]}
+{"i": 4, "l": "L01", "k": 0, "text": "Initial: green box, hall\nFinal: red box, study", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 3920, 151645]}
+{"i": 4, "l": "L10", "k": 0, "text": "Initial: blue box, bedroom and green box, hall. Final: red box, study.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 323, 6176, 3745, 11, 13994, 13, 13023, 25, 2518, 3745, 11, 3920, 13, 151645]}
+{"i": 4, "l": "L11", "k": 0, "text": "Initial: green box, hall\nFinal: red box, study", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 3920, 151645]}
+{"i": 5, "l": "L00", "k": 0, "text": "Initial: blue box, bedroom\nFinal: red box, hall", "tokens": [6341, 25, 6303, 3745, 11, 13829, 198, 19357, 25, 2518, 3745, 11, 13994, 151645]}
+{"i": 5, "l": "L01", "k": 0, "text": "Initial: black box, study and blue box, bedroom. Final: red box.", "tokens": [6341, 25, 3691, 3745, 11, 3920, 323, 6303, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 13, 151645]}
+{"i": 5, "l": "L10", "k": 0, "text": "Initial: blue box, bedroom and black box, study. Final: red box.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 323, 3691, 3745, 11, 3920, 13, 13023, 25, 2518, 3745, 13, 151645]}
+{"i": 5, "l": "L11", "k": 0, "text": "Initial: black box, study and blue box, bedroom. Final: red box.", "tokens": [6341, 25, 3691, 3745, 11, 3920, 323, 6303, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 13, 151645]}
+{"i": 6, "l": "C00", "k": 0, "text": "Initial: black box, bedroom\nFinal: red box, kitchen", "tokens": [6341, 25, 3691, 3745, 11, 13829, 198, 19357, 25, 2518, 3745, 11, 9780, 151645]}
+{"i": 6, "l": "C01", "k": 0, "text": "Initial: green box, hall\nFinal: red box, kitchen", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 9780, 151645]}
+{"i": 6, "l": "C10", "k": 0, "text": "Initial: black box, bedroom; green box, hall. Final: red box, kitchen.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 26, 6176, 3745, 11, 13994, 13, 13023, 25, 2518, 3745, 11, 9780, 13, 151645]}
+{"i": 6, "l": "C11", "k": 0, "text": "Initial: green box, hall\nFinal: red box, bedroom", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 13829, 151645]}
+{"i": 7, "l": "L00", "k": 0, "text": "Initial: black box, study and green box, hall. Final: red box, bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 3920, 323, 6176, 3745, 11, 13994, 13, 13023, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 7, "l": "L01", "k": 0, "text": "Initial: green box, hall\nFinal: red box, bedroom\nFinal Answer: bedroom", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 13829, 198, 19357, 21806, 25, 13829, 151645]}
+{"i": 7, "l": "L10", "k": 0, "text": "Initial: black box, study and green box, hall. Final: red box, bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 3920, 323, 6176, 3745, 11, 13994, 13, 13023, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 7, "l": "L11", "k": 0, "text": "Initial: green box, hall and black box, study. Final: red box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 13994, 323, 3691, 3745, 11, 3920, 13, 13023, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 8, "l": "L00", "k": 0, "text": "Initial: red box, kitchen and black box, bedroom. Final: green box, study.", "tokens": [6341, 25, 2518, 3745, 11, 9780, 323, 3691, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 3920, 13, 151645]}
+{"i": 8, "l": "L01", "k": 0, "text": "Initial: black box, bedroom and red box, kitchen. Final: green box.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 323, 2518, 3745, 11, 9780, 13, 13023, 25, 6176, 3745, 13, 151645]}
+{"i": 8, "l": "L10", "k": 0, "text": "Initial: red box, kitchen and black box, bedroom. Final: green box, study.", "tokens": [6341, 25, 2518, 3745, 11, 9780, 323, 3691, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 3920, 13, 151645]}
+{"i": 8, "l": "L11", "k": 0, "text": "Initial: black box, bedroom and red box, kitchen. Final: green box, study.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 323, 2518, 3745, 11, 9780, 13, 13023, 25, 6176, 3745, 11, 3920, 13, 151645]}
+{"i": 9, "l": "C00", "k": 0, "text": "Initial: red box, kitchen\nFinal: green box, bedroom", "tokens": [6341, 25, 2518, 3745, 11, 9780, 198, 19357, 25, 6176, 3745, 11, 13829, 151645]}
+{"i": 9, "l": "C01", "k": 0, "text": "Initial: blue box, study\nFinal: green box, hall", "tokens": [6341, 25, 6303, 3745, 11, 3920, 198, 19357, 25, 6176, 3745, 11, 13994, 151645]}
+{"i": 9, "l": "C10", "k": 0, "text": "Initial: red box, kitchen; Final: green box, hall.", "tokens": [6341, 25, 2518, 3745, 11, 9780, 26, 13023, 25, 6176, 3745, 11, 13994, 13, 151645]}
+{"i": 9, "l": "C11", "k": 0, "text": "Initial: blue box, study\nFinal: green box, hall", "tokens": [6341, 25, 6303, 3745, 11, 3920, 198, 19357, 25, 6176, 3745, 11, 13994, 151645]}
+{"i": 10, "l": "L00", "k": 0, "text": "Initial: red box, bedroom and blue box, study. Final: green box, kitchen.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 323, 6303, 3745, 11, 3920, 13, 13023, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 10, "l": "L01", "k": 0, "text": "Initial: blue box, bedroom and green box, kitchen. Final: green box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 323, 6176, 3745, 11, 9780, 13, 13023, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 10, "l": "L10", "k": 0, "text": "Initial: red box, bedroom and blue box, study. Final: green box, kitchen.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 323, 6303, 3745, 11, 3920, 13, 13023, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 10, "l": "L11", "k": 0, "text": "Initial: blue box, bedroom and red box, bedroom. Final: green box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 323, 2518, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 11, "l": "L00", "k": 0, "text": "Initial: black box, study and red box, kitchen. Final: green box, bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 3920, 323, 2518, 3745, 11, 9780, 13, 13023, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 11, "l": "L01", "k": 0, "text": "Initial: red box, kitchen and green box, bedroom. Final: green box, bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 9780, 323, 6176, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 11, "l": "L10", "k": 0, "text": "Initial: black box, study and red box, kitchen. Final: green box, bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 3920, 323, 2518, 3745, 11, 9780, 13, 13023, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 11, "l": "L11", "k": 0, "text": "Initial: red box, kitchen and green box, bedroom. Final: green box, bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 9780, 323, 6176, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 12, "l": "L00", "k": 0, "text": "Initial: red box, kitchen\nFinal: black box, study", "tokens": [6341, 25, 2518, 3745, 11, 9780, 198, 19357, 25, 3691, 3745, 11, 3920, 151645]}
+{"i": 12, "l": "L01", "k": 0, "text": "Initial: blue box, bedroom and Final: blue box, bedroom. Final Answer: bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 323, 13023, 25, 6303, 3745, 11, 13829, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 12, "l": "L10", "k": 0, "text": "Initial: red box, bedroom and Final: red box, bedroom. Final Answer: bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 323, 13023, 25, 2518, 3745, 11, 13829, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 12, "l": "L11", "k": 0, "text": "Initial: blue box, bedroom and red box, kitchen. Final: blue box, bedroom. Final Answer: bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 323, 2518, 3745, 11, 9780, 13, 13023, 25, 6303, 3745, 11, 13829, 13, 13023, 21806, 25, 13829, 13, 151645]}
+{"i": 13, "l": "L00", "k": 0, "text": "Initial: blue box, study\nFinal: black box, hall", "tokens": [6341, 25, 6303, 3745, 11, 3920, 198, 19357, 25, 3691, 3745, 11, 13994, 151645]}
+{"i": 13, "l": "L01", "k": 0, "text": "Initial: red box, bedroom and Final: red box, bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 323, 13023, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 13, "l": "L10", "k": 0, "text": "Initial: blue box, bedroom and silver ring, red box.\nFinal: silver ring, black box.\nFinal Answer: bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 323, 14961, 10058, 11, 2518, 3745, 624, 19357, 25, 14961, 10058, 11, 3691, 3745, 624, 19357, 21806, 25, 13829, 13, 151645]}
+{"i": 13, "l": "L11", "k": 0, "text": "Initial: red box, bedroom and blue box, study. Final: black box, hall.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 323, 6303, 3745, 11, 3920, 13, 13023, 25, 3691, 3745, 11, 13994, 13, 151645]}
+{"i": 14, "l": "L00", "k": 0, "text": "Initial: red box, bedroom\nFinal: black box, kitchen", "tokens": [6341, 25, 2518, 3745, 11, 13829, 198, 19357, 25, 3691, 3745, 11, 9780, 151645]}
+{"i": 14, "l": "L01", "k": 0, "text": "Initial: blue box, study\nFinal: black box, kitchen", "tokens": [6341, 25, 6303, 3745, 11, 3920, 198, 19357, 25, 3691, 3745, 11, 9780, 151645]}
+{"i": 14, "l": "L10", "k": 0, "text": "Initial: red box, bedroom and blue box, study. Final: black box, kitchen. Final Answer: kitchen.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 323, 6303, 3745, 11, 3920, 13, 13023, 25, 3691, 3745, 11, 9780, 13, 13023, 21806, 25, 9780, 13, 151645]}
+{"i": 14, "l": "L11", "k": 0, "text": "Initial: blue box, study and red box, bedroom. Final: blue box, study. Final Answer: study.", "tokens": [6341, 25, 6303, 3745, 11, 3920, 323, 2518, 3745, 11, 13829, 13, 13023, 25, 6303, 3745, 11, 3920, 13, 13023, 21806, 25, 3920, 13, 151645]}
+{"i": 15, "l": "L00", "k": 0, "text": "Initial: blue box, kitchen\nFinal: black box, bedroom", "tokens": [6341, 25, 6303, 3745, 11, 9780, 198, 19357, 25, 3691, 3745, 11, 13829, 151645]}
+{"i": 15, "l": "L01", "k": 0, "text": "Initial: green box, study and blue box, kitchen. Final: black box.", "tokens": [6341, 25, 6176, 3745, 11, 3920, 323, 6303, 3745, 11, 9780, 13, 13023, 25, 3691, 3745, 13, 151645]}
+{"i": 15, "l": "L10", "k": 0, "text": "Initial: blue box, kitchen and green box, study. Final: black box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 9780, 323, 6176, 3745, 11, 3920, 13, 13023, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 15, "l": "L11", "k": 0, "text": "Initial: green box, study and blue box, kitchen. Final: black box, bedroom.", "tokens": [6341, 25, 6176, 3745, 11, 3920, 323, 6303, 3745, 11, 9780, 13, 13023, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 16, "l": "L00", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 16, "l": "L01", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 16, "l": "L10", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 16, "l": "L11", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 17, "l": "L00", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 17, "l": "L01", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 17, "l": "L10", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 17, "l": "L11", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 18, "l": "L00", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 18, "l": "L01", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 18, "l": "L10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 18, "l": "L11", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 19, "l": "L00", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 19, "l": "L01", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 19, "l": "L10", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 19, "l": "L11", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 20, "l": "L00", "k": 1, "text": "Final: red, study.", "tokens": [19357, 25, 2518, 11, 3920, 13, 151645]}
+{"i": 20, "l": "L01", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 20, "l": "L10", "k": 1, "text": "Final: red, study.", "tokens": [19357, 25, 2518, 11, 3920, 13, 151645]}
+{"i": 20, "l": "L11", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 21, "l": "L00", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 21, "l": "L01", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 21, "l": "L10", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 21, "l": "L11", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 22, "l": "L00", "k": 1, "text": "Final: red box, bedroom.", "tokens": [19357, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 22, "l": "L01", "k": 1, "text": "Final: red box, bedroom.", "tokens": [19357, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 22, "l": "L10", "k": 1, "text": "Final: red box, bedroom.", "tokens": [19357, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 22, "l": "L11", "k": 1, "text": "Final: red box, bedroom.", "tokens": [19357, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 23, "l": "L00", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 23, "l": "L01", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 23, "l": "L10", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 23, "l": "L11", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 24, "l": "L00", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 24, "l": "L01", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 24, "l": "L10", "k": 1, "text": "Final: blue box.", "tokens": [19357, 25, 6303, 3745, 13, 151645]}
+{"i": 24, "l": "L11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 25, "l": "L00", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 25, "l": "L01", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 25, "l": "L10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 25, "l": "L11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 26, "l": "L00", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 26, "l": "L01", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 26, "l": "L10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 26, "l": "L11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 27, "l": "L00", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 27, "l": "L01", "k": 1, "text": "Final: green, bedroom.", "tokens": [19357, 25, 6176, 11, 13829, 13, 151645]}
+{"i": 27, "l": "L10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 27, "l": "L11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 28, "l": "L00", "k": 1, "text": "Final: bedroom.", "tokens": [19357, 25, 13829, 13, 151645]}
+{"i": 28, "l": "L01", "k": 1, "text": "Final: bedroom.", "tokens": [19357, 25, 13829, 13, 151645]}
+{"i": 28, "l": "L10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 28, "l": "L11", "k": 1, "text": "Final: red box, bedroom.", "tokens": [19357, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 29, "l": "L00", "k": 1, "text": "Final: black, hall.", "tokens": [19357, 25, 3691, 11, 13994, 13, 151645]}
+{"i": 29, "l": "L01", "k": 1, "text": "Final: black, hall.", "tokens": [19357, 25, 3691, 11, 13994, 13, 151645]}
+{"i": 29, "l": "L10", "k": 1, "text": "Final: black, hall.", "tokens": [19357, 25, 3691, 11, 13994, 13, 151645]}
+{"i": 29, "l": "L11", "k": 1, "text": "Final: black, hall.", "tokens": [19357, 25, 3691, 11, 13994, 13, 151645]}
+{"i": 30, "l": "L00", "k": 1, "text": "Final: black box.", "tokens": [19357, 25, 3691, 3745, 13, 151645]}
+{"i": 30, "l": "L01", "k": 1, "text": "Final: black, kitchen.", "tokens": [19357, 25, 3691, 11, 9780, 13, 151645]}
+{"i": 30, "l": "L10", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 30, "l": "L11", "k": 1, "text": "Final: red box.", "tokens": [19357, 25, 2518, 3745, 13, 151645]}
+{"i": 31, "l": "L00", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 31, "l": "L01", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 31, "l": "L10", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 31, "l": "L11", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 1, "l": "C00", "k": 0, "text": "Initial: green box, kitchen\nFinal: blue box, hall", "tokens": [6341, 25, 6176, 3745, 11, 9780, 198, 19357, 25, 6303, 3745, 11, 13994, 151645]}
+{"i": 1, "l": "C01", "k": 0, "text": "Initial: red box, kitchen\nFinal: blue box, hall", "tokens": [6341, 25, 2518, 3745, 11, 9780, 198, 19357, 25, 6303, 3745, 11, 13994, 151645]}
+{"i": 1, "l": "C10", "k": 0, "text": "Initial: green box, kitchen and red box, study. Final: blue box, hall. Final Answer: kitchen.", "tokens": [6341, 25, 6176, 3745, 11, 9780, 323, 2518, 3745, 11, 3920, 13, 13023, 25, 6303, 3745, 11, 13994, 13, 13023, 21806, 25, 9780, 13, 151645]}
+{"i": 1, "l": "C11", "k": 0, "text": "Initial: red box, study. Final: blue box, hall.", "tokens": [6341, 25, 2518, 3745, 11, 3920, 13, 13023, 25, 6303, 3745, 11, 13994, 13, 151645]}
+{"i": 2, "l": "C00", "k": 0, "text": "Initial: green box, bedroom\nFinal: blue box, kitchen", "tokens": [6341, 25, 6176, 3745, 11, 13829, 198, 19357, 25, 6303, 3745, 11, 9780, 151645]}
+{"i": 2, "l": "C01", "k": 0, "text": "Initial: black box, hall\nFinal: blue box, kitchen", "tokens": [6341, 25, 3691, 3745, 11, 13994, 198, 19357, 25, 6303, 3745, 11, 9780, 151645]}
+{"i": 2, "l": "C10", "k": 0, "text": "Initial: green box, bedroom\nFinal: blue box, kitchen", "tokens": [6341, 25, 6176, 3745, 11, 13829, 198, 19357, 25, 6303, 3745, 11, 9780, 151645]}
+{"i": 2, "l": "C11", "k": 0, "text": "Initial: green box, bedroom\nFinal: blue box, kitchen", "tokens": [6341, 25, 6176, 3745, 11, 13829, 198, 19357, 25, 6303, 3745, 11, 9780, 151645]}
+{"i": 3, "l": "C00", "k": 0, "text": "Initial: black box, hall\nFinal: blue box, bedroom", "tokens": [6341, 25, 3691, 3745, 11, 13994, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 3, "l": "C01", "k": 0, "text": "Initial: green box, kitchen\nFinal: blue box, bedroom", "tokens": [6341, 25, 6176, 3745, 11, 9780, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 3, "l": "C10", "k": 0, "text": "Initial: green box, kitchen\nFinal: blue box, bedroom", "tokens": [6341, 25, 6176, 3745, 11, 9780, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 3, "l": "C11", "k": 0, "text": "Initial: green box, kitchen\nFinal: blue box, bedroom", "tokens": [6341, 25, 6176, 3745, 11, 9780, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 4, "l": "C00", "k": 0, "text": "Initial: white cup, blue box\nFinal: white cup, red box", "tokens": [6341, 25, 4158, 10525, 11, 6303, 3745, 198, 19357, 25, 4158, 10525, 11, 2518, 3745, 151645]}
+{"i": 4, "l": "C01", "k": 0, "text": "Initial: green box, hall\nFinal: red box, study", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 3920, 151645]}
+{"i": 4, "l": "C10", "k": 0, "text": "Initial: blue box, bedroom\nFinal: red box, study", "tokens": [6341, 25, 6303, 3745, 11, 13829, 198, 19357, 25, 2518, 3745, 11, 3920, 151645]}
+{"i": 4, "l": "C11", "k": 0, "text": "Initial: green box, hall\nFinal: red box, study", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 3920, 151645]}
+{"i": 5, "l": "C00", "k": 0, "text": "Initial: blue box, bedroom\nFinal: red box, hall", "tokens": [6341, 25, 6303, 3745, 11, 13829, 198, 19357, 25, 2518, 3745, 11, 13994, 151645]}
+{"i": 5, "l": "C01", "k": 0, "text": "Initial: black box, study\nFinal: red box, hall", "tokens": [6341, 25, 3691, 3745, 11, 3920, 198, 19357, 25, 2518, 3745, 11, 13994, 151645]}
+{"i": 5, "l": "C10", "k": 0, "text": "Initial: blue box, bedroom\nFinal: red box, hall", "tokens": [6341, 25, 6303, 3745, 11, 13829, 198, 19357, 25, 2518, 3745, 11, 13994, 151645]}
+{"i": 5, "l": "C11", "k": 0, "text": "Initial: black box, study and blue box, bedroom. Final: red box, hall.", "tokens": [6341, 25, 3691, 3745, 11, 3920, 323, 6303, 3745, 11, 13829, 13, 13023, 25, 2518, 3745, 11, 13994, 13, 151645]}
+{"i": 7, "l": "C00", "k": 0, "text": "Initial: black box, study\nFinal: red box, bedroom", "tokens": [6341, 25, 3691, 3745, 11, 3920, 198, 19357, 25, 2518, 3745, 11, 13829, 151645]}
+{"i": 7, "l": "C01", "k": 0, "text": "Initial: green box, hall\nFinal: red box, bedroom", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 13829, 151645]}
+{"i": 7, "l": "C10", "k": 0, "text": "Initial: black box, study and green box, hall. Final: red box, bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 3920, 323, 6176, 3745, 11, 13994, 13, 13023, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 7, "l": "C11", "k": 0, "text": "Initial: green box, hall\nFinal: red box, bedroom\nFinal Answer: bedroom", "tokens": [6341, 25, 6176, 3745, 11, 13994, 198, 19357, 25, 2518, 3745, 11, 13829, 198, 19357, 21806, 25, 13829, 151645]}
+{"i": 8, "l": "C00", "k": 0, "text": "Initial: red box, kitchen\nFinal: green box, study", "tokens": [6341, 25, 2518, 3745, 11, 9780, 198, 19357, 25, 6176, 3745, 11, 3920, 151645]}
+{"i": 8, "l": "C01", "k": 0, "text": "Initial: black box, bedroom. Final: green box, study.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 3920, 13, 151645]}
+{"i": 8, "l": "C10", "k": 0, "text": "Initial: black box, bedroom\nFinal: green box, study\nFinal Answer: study", "tokens": [6341, 25, 3691, 3745, 11, 13829, 198, 19357, 25, 6176, 3745, 11, 3920, 198, 19357, 21806, 25, 3920, 151645]}
+{"i": 8, "l": "C11", "k": 0, "text": "Initial: black box, bedroom; Final: green box.", "tokens": [6341, 25, 3691, 3745, 11, 13829, 26, 13023, 25, 6176, 3745, 13, 151645]}
+{"i": 10, "l": "C00", "k": 0, "text": "Initial: red box, bedroom. Final: green box, kitchen.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 13023, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 10, "l": "C01", "k": 0, "text": "Initial: blue box, bedroom\nFinal: green box, kitchen", "tokens": [6341, 25, 6303, 3745, 11, 13829, 198, 19357, 25, 6176, 3745, 11, 9780, 151645]}
+{"i": 10, "l": "C10", "k": 0, "text": "Initial: red box, bedroom; Final: green box.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 26, 13023, 25, 6176, 3745, 13, 151645]}
+{"i": 10, "l": "C11", "k": 0, "text": "Initial: red box, bedroom\nFinal: green box, kitchen", "tokens": [6341, 25, 2518, 3745, 11, 13829, 198, 19357, 25, 6176, 3745, 11, 9780, 151645]}
+{"i": 11, "l": "C00", "k": 0, "text": "Initial: black box, study\nFinal: green box, bedroom", "tokens": [6341, 25, 3691, 3745, 11, 3920, 198, 19357, 25, 6176, 3745, 11, 13829, 151645]}
+{"i": 11, "l": "C01", "k": 0, "text": "Initial: red box, kitchen\nFinal: green box, bedroom", "tokens": [6341, 25, 2518, 3745, 11, 9780, 198, 19357, 25, 6176, 3745, 11, 13829, 151645]}
+{"i": 11, "l": "C10", "k": 0, "text": "Initial: black box, study and red box, kitchen. Final: green box, bedroom.", "tokens": [6341, 25, 3691, 3745, 11, 3920, 323, 2518, 3745, 11, 9780, 13, 13023, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 11, "l": "C11", "k": 0, "text": "Initial: red box, kitchen\nFinal: green box, bedroom", "tokens": [6341, 25, 2518, 3745, 11, 9780, 198, 19357, 25, 6176, 3745, 11, 13829, 151645]}
+{"i": 12, "l": "C00", "k": 0, "text": "Initial: red box, bedroom.", "tokens": [6341, 25, 2518, 3745, 11, 13829, 13, 151645]}
+{"i": 12, "l": "C01", "k": 0, "text": "Initial: blue box, bedroom.", "tokens": [6341, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 12, "l": "C10", "k": 0, "text": "Initial: blue box, bedroom\nFinal: blue box, bedroom", "tokens": [6341, 25, 6303, 3745, 11, 13829, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 12, "l": "C11", "k": 0, "text": "Initial: blue box, bedroom\nFinal: blue box, bedroom", "tokens": [6341, 25, 6303, 3745, 11, 13829, 198, 19357, 25, 6303, 3745, 11, 13829, 151645]}
+{"i": 13, "l": "C00", "k": 0, "text": "Initial: blue box, study\nFinal: black box, hall", "tokens": [6341, 25, 6303, 3745, 11, 3920, 198, 19357, 25, 3691, 3745, 11, 13994, 151645]}
+{"i": 13, "l": "C01", "k": 0, "text": "Initial: red box, bedroom\nFinal: black box, hall", "tokens": [6341, 25, 2518, 3745, 11, 13829, 198, 19357, 25, 3691, 3745, 11, 13994, 151645]}
+{"i": 13, "l": "C10", "k": 0, "text": "Initial: blue box, study\nFinal: red box, bedroom\nFinal Answer: bedroom", "tokens": [6341, 25, 6303, 3745, 11, 3920, 198, 19357, 25, 2518, 3745, 11, 13829, 198, 19357, 21806, 25, 13829, 151645]}
+{"i": 13, "l": "C11", "k": 0, "text": "Initial: red box, bedroom\nFinal: red box, bedroom\nFinal Answer: bedroom", "tokens": [6341, 25, 2518, 3745, 11, 13829, 198, 19357, 25, 2518, 3745, 11, 13829, 198, 19357, 21806, 25, 13829, 151645]}
+{"i": 14, "l": "C00", "k": 0, "text": "Initial: red box, bedroom\nFinal: black box, kitchen", "tokens": [6341, 25, 2518, 3745, 11, 13829, 198, 19357, 25, 3691, 3745, 11, 9780, 151645]}
+{"i": 14, "l": "C01", "k": 0, "text": "Initial: blue box, study\nFinal: black box, kitchen", "tokens": [6341, 25, 6303, 3745, 11, 3920, 198, 19357, 25, 3691, 3745, 11, 9780, 151645]}
+{"i": 14, "l": "C10", "k": 0, "text": "Initial: red box, bedroom\nFinal: black box, kitchen", "tokens": [6341, 25, 2518, 3745, 11, 13829, 198, 19357, 25, 3691, 3745, 11, 9780, 151645]}
+{"i": 14, "l": "C11", "k": 0, "text": "Initial: blue box, study\nFinal: black box, kitchen", "tokens": [6341, 25, 6303, 3745, 11, 3920, 198, 19357, 25, 3691, 3745, 11, 9780, 151645]}
+{"i": 15, "l": "C00", "k": 0, "text": "Initial: blue box, kitchen.", "tokens": [6341, 25, 6303, 3745, 11, 9780, 13, 151645]}
+{"i": 15, "l": "C01", "k": 0, "text": "Initial: green box, study\nFinal: black box, bedroom", "tokens": [6341, 25, 6176, 3745, 11, 3920, 198, 19357, 25, 3691, 3745, 11, 13829, 151645]}
+{"i": 15, "l": "C10", "k": 0, "text": "Initial: green box, study\nFinal: black box, bedroom", "tokens": [6341, 25, 6176, 3745, 11, 3920, 198, 19357, 25, 3691, 3745, 11, 13829, 151645]}
+{"i": 15, "l": "C11", "k": 0, "text": "Initial: green box, study\nFinal: black box, bedroom\nFinal Answer: bedroom", "tokens": [6341, 25, 6176, 3745, 11, 3920, 198, 19357, 25, 3691, 3745, 11, 13829, 198, 19357, 21806, 25, 13829, 151645]}
+{"i": 1, "l": "C00", "k": 1, "text": "Final: blue, kitchen.", "tokens": [19357, 25, 6303, 11, 9780, 13, 151645]}
+{"i": 1, "l": "C01", "k": 1, "text": "Final: blue, kitchen.", "tokens": [19357, 25, 6303, 11, 9780, 13, 151645]}
+{"i": 1, "l": "C10", "k": 1, "text": "Final: blue box, hall.", "tokens": [19357, 25, 6303, 3745, 11, 13994, 13, 151645]}
+{"i": 1, "l": "C11", "k": 1, "text": "Final: blue, hall.", "tokens": [19357, 25, 6303, 11, 13994, 13, 151645]}
+{"i": 2, "l": "C00", "k": 1, "text": "Final: blue, study.", "tokens": [19357, 25, 6303, 11, 3920, 13, 151645]}
+{"i": 2, "l": "C01", "k": 1, "text": "Final: blue, study.", "tokens": [19357, 25, 6303, 11, 3920, 13, 151645]}
+{"i": 2, "l": "C10", "k": 1, "text": "Final: blue, kitchen.", "tokens": [19357, 25, 6303, 11, 9780, 13, 151645]}
+{"i": 2, "l": "C11", "k": 1, "text": "Final: blue, kitchen.", "tokens": [19357, 25, 6303, 11, 9780, 13, 151645]}
+{"i": 3, "l": "C00", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 3, "l": "C01", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 3, "l": "C10", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 3, "l": "C11", "k": 1, "text": "Final: blue, bedroom.", "tokens": [19357, 25, 6303, 11, 13829, 13, 151645]}
+{"i": 4, "l": "C00", "k": 1, "text": "Final: red, study.", "tokens": [19357, 25, 2518, 11, 3920, 13, 151645]}
+{"i": 4, "l": "C01", "k": 1, "text": "Final: red, study.", "tokens": [19357, 25, 2518, 11, 3920, 13, 151645]}
+{"i": 4, "l": "C10", "k": 1, "text": "Final: green box, hall.", "tokens": [19357, 25, 6176, 3745, 11, 13994, 13, 151645]}
+{"i": 4, "l": "C11", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 5, "l": "C00", "k": 1, "text": "Final: red, hall.", "tokens": [19357, 25, 2518, 11, 13994, 13, 151645]}
+{"i": 5, "l": "C01", "k": 1, "text": "Final: red, hall.", "tokens": [19357, 25, 2518, 11, 13994, 13, 151645]}
+{"i": 5, "l": "C10", "k": 1, "text": "Final: red, hall.", "tokens": [19357, 25, 2518, 11, 13994, 13, 151645]}
+{"i": 5, "l": "C11", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 7, "l": "C00", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 7, "l": "C01", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 7, "l": "C10", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 7, "l": "C11", "k": 1, "text": "Final: red, bedroom.", "tokens": [19357, 25, 2518, 11, 13829, 13, 151645]}
+{"i": 8, "l": "C00", "k": 1, "text": "Final: green, study.", "tokens": [19357, 25, 6176, 11, 3920, 13, 151645]}
+{"i": 8, "l": "C01", "k": 1, "text": "Final: green, study.", "tokens": [19357, 25, 6176, 11, 3920, 13, 151645]}
+{"i": 8, "l": "C10", "k": 1, "text": "Final: green box, study.", "tokens": [19357, 25, 6176, 3745, 11, 3920, 13, 151645]}
+{"i": 8, "l": "C11", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 10, "l": "C00", "k": 1, "text": "Final: green box, bedroom.", "tokens": [19357, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 10, "l": "C01", "k": 1, "text": "Final: green box, kitchen.", "tokens": [19357, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 10, "l": "C10", "k": 1, "text": "Final: green box, kitchen.", "tokens": [19357, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 10, "l": "C11", "k": 1, "text": "Final: green box, kitchen.", "tokens": [19357, 25, 6176, 3745, 11, 9780, 13, 151645]}
+{"i": 11, "l": "C00", "k": 1, "text": "Final: green box.", "tokens": [19357, 25, 6176, 3745, 13, 151645]}
+{"i": 11, "l": "C01", "k": 1, "text": "Final: green box, bedroom.", "tokens": [19357, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 11, "l": "C10", "k": 1, "text": "Final: green, bedroom.", "tokens": [19357, 25, 6176, 11, 13829, 13, 151645]}
+{"i": 11, "l": "C11", "k": 1, "text": "Final: green box, bedroom.", "tokens": [19357, 25, 6176, 3745, 11, 13829, 13, 151645]}
+{"i": 12, "l": "C00", "k": 1, "text": "Final: black, study.", "tokens": [19357, 25, 3691, 11, 3920, 13, 151645]}
+{"i": 12, "l": "C01", "k": 1, "text": "Final: black, study.", "tokens": [19357, 25, 3691, 11, 3920, 13, 151645]}
+{"i": 12, "l": "C10", "k": 1, "text": "Final: blue box, bedroom.", "tokens": [19357, 25, 6303, 3745, 11, 13829, 13, 151645]}
+{"i": 12, "l": "C11", "k": 1, "text": "Final: black, study.", "tokens": [19357, 25, 3691, 11, 3920, 13, 151645]}
+{"i": 13, "l": "C00", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 13, "l": "C01", "k": 1, "text": "Final: black, hall.", "tokens": [19357, 25, 3691, 11, 13994, 13, 151645]}
+{"i": 13, "l": "C10", "k": 1, "text": "Final: black box, bedroom.", "tokens": [19357, 25, 3691, 3745, 11, 13829, 13, 151645]}
+{"i": 13, "l": "C11", "k": 1, "text": "Final: blue box, study.", "tokens": [19357, 25, 6303, 3745, 11, 3920, 13, 151645]}
+{"i": 14, "l": "C00", "k": 1, "text": "Final: black, kitchen.", "tokens": [19357, 25, 3691, 11, 9780, 13, 151645]}
+{"i": 14, "l": "C01", "k": 1, "text": "Final: black, kitchen.", "tokens": [19357, 25, 3691, 11, 9780, 13, 151645]}
+{"i": 14, "l": "C10", "k": 1, "text": "Final: black, kitchen.", "tokens": [19357, 25, 3691, 11, 9780, 13, 151645]}
+{"i": 14, "l": "C11", "k": 1, "text": "Final: black box, kitchen.", "tokens": [19357, 25, 3691, 3745, 11, 9780, 13, 151645]}
+{"i": 15, "l": "C00", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 15, "l": "C01", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 15, "l": "C10", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}
+{"i": 15, "l": "C11", "k": 1, "text": "Final: black, bedroom.", "tokens": [19357, 25, 3691, 11, 13829, 13, 151645]}

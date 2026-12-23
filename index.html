@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Entity Trackers Give the Destination Twice</title>
+<meta name="description" content="How English questions separate an object’s initial location from its destination. A study of temporal reference, entity tracking and list order.">
+<style>
+:root{--ink:#15282d;--accent:#005d57;--pale:#ddf0e9;--muted:#47595e}
+*{box-sizing:border-box}body{margin:0;background:#fffefb;color:var(--ink);font:20px/1.55 Georgia,'Times New Roman',serif}
+main{width:min(850px,89vw);margin:auto;padding:40px 0 54px}
+nav,footer,.meta,.authors,.links,table,caption,small,summary{font-family:Arial,Helvetica,sans-serif}
+nav,.links,footer{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav,footer{border-top:2px solid var(--ink);padding-top:13px;font-size:15px}
+nav span{font-size:12px;letter-spacing:.13em;font-weight:bold;text-transform:uppercase}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}a:hover,a:focus-visible{text-decoration-thickness:2px}
+h1,h2{font-weight:normal;text-wrap:balance;line-height:1.07}
+h1{font-size:clamp(39px,6vw,70px);letter-spacing:-.045em;margin:54px 0 23px}
+h2{font-size:clamp(27px,4vw,35px);letter-spacing:-.025em;margin:48px 0 19px}
+.authors{display:flex;gap:8px 24px;flex-wrap:wrap;font-size:18px;color:var(--ink)}
+sup{font:11px Arial,sans-serif;padding-left:2px}
+.meta{font-size:14px;line-height:1.5;color:var(--muted);margin:10px 0 24px}
+.links{justify-content:flex-start;gap:12px 26px;font-size:16px;border-bottom:1px solid var(--ink);padding-bottom:26px}
+.lead{font-size:clamp(21px,3vw,26px);line-height:1.43;letter-spacing:-.01em;margin-top:32px;text-wrap:pretty}
+p{max-width:74ch;margin:12px 0;text-wrap:pretty}
+mark{background:var(--pale);color:#111;padding:0 .13em}
+table{width:100%;font-size:16px;border-collapse:collapse;border-block:2px solid var(--ink);margin:23px 0 13px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:10px 7px;color:#141b1e}th:first-child,td:first-child{text-align:left;padding-left:0}
+th:last-child,td:last-child{padding-right:0}thead{border-bottom:1px solid var(--ink)}tbody th{font-weight:400}
+td mark{padding:4px 5px;font-weight:bold}small{display:block;font-size:14px;line-height:1.55;color:var(--muted)}
+footer{margin-top:46px}details{margin-top:20px}summary{font-size:16px;cursor:pointer;color:var(--accent)}
+pre{font-size:14px;line-height:1.8;overflow:auto}
+@media(max-width:650px){main{padding-top:23px}body{font-size:18px}nav{font-size:14px}nav span{font-size:10px}h1{margin-top:39px}.authors{font-size:16px}.links{font-size:15px;gap:12px 18px}table{font-size:14px}th,td{padding:10px 4px}.wide{display:none}td mark{padding:4px 2px}h2{margin-top:36px}footer{font-size:14px}}
+</style>
+</head>
+<body><main>
+<nav aria-label="Project"><span>Semantics &amp; entity tracking</span><a href="https://github.com/rachael1216/entity-tracking-at-first">GitHub ↗</a></nav>
+<header>
+<h1>When Entity Trackers Give the Destination Twice</h1>
+<div class="authors"><span>Ruiqi Liu<sup>1,2,3</sup></span><span>Yanlan Kang<sup>1,2</sup></span><span>William Cheng-Chung Chu<sup>1</sup></span></div>
+<div class="meta">¹ School of Computing and Artificial Intelligence, Fuyao University of Science and Technology<br>² Institute for Medical Philosophy and Future Artificial Intelligence (IMPF-AI)<br>³ Shanghai Medical College, Fudan University</div>
+<div class="links"><a href="appendix/Table_A14.pdf">Table A14 (PDF)</a><a href="https://github.com/rachael1216/entity-tracking-at-first/tree/main/data">Data</a><a href="https://github.com/rachael1216/entity-tracking-at-first/tree/main/analysis">Analysis code</a><a href="results/original.csv">Eight cases (CSV)</a></div>
+</header>
+<p class="lead">A ring moves from the bedroom to the study. Where was it <em>at first</em>? <span style="white-space:nowrap">FLAN-T5-large</span> chooses <mark>the study</mark>. Qwen 7B chooses <mark>the hall</mark>, where the cup has been all along.</p>
+<p>Both models can identify the ring’s starting box and the room that contains it. The ring did occupy the study, but later. The hall is correct for the time in question, but for a different object.</p>
+<h2>Which order matters?</h2>
+<p>In “the ring, the cup and the watch went into the green, red and black boxes, respectively”, list order fixes the pairings. The order in which the rooms are described has no such force. Switching two sentences about the other boxes nevertheless brings Qwen back to the bedroom. FLAN-large still chooses the study.</p>
+<p>Across 294 matched two-object stories where FLAN-large answered every component question correctly in both wordings, 86 changed from two correct answers to two mentions of the destination. None changed in the opposite direction.</p>
+<h2>What a perfect final score conceals</h2>
+<p>On a separate comparison of free responses, three readers and Tülu 3 8B got every final question right. The difference appears when the same story has to yield two answers.</p>
+<table aria-label="Free responses to the same 48 stories" aria-describedby="note">
+<thead><tr><th scope="col">Source</th><th class="wide" scope="col">Initial</th><th scope="col">Final</th><th scope="col">Both</th><th scope="col">Both (%)</th><th class="wide" scope="col">Goal twice</th><th class="wide" scope="col">Invalid</th></tr></thead>
+<tbody>
+<tr><th scope="row">FLAN-T5-large</th><td class="wide">8/48</td><td>12/48</td><td>3/48</td><td>6.25</td><td class="wide">8/48</td><td class="wide">47/96</td></tr>
+<tr><th scope="row">Qwen2.5 7B</th><td class="wide">22/48</td><td>43/48</td><td>19/48</td><td>39.58</td><td class="wide">3/48</td><td class="wide">12/96</td></tr>
+<tr><th scope="row">Mistral 7B</th><td class="wide">24/48</td><td>42/48</td><td>19/48</td><td>39.58</td><td class="wide">4/48</td><td class="wide">4/96</td></tr>
+<tr><th scope="row">Tülu 3 8B</th><td class="wide">21/48</td><td><mark>48/48</mark></td><td><mark>21/48</mark></td><td>43.75</td><td class="wide">3/48</td><td class="wide">14/96</td></tr>
+<tr><th scope="row">Human readers</th><td class="wide">142/144</td><td><mark>144/144</mark></td><td><mark>142/144</mark></td><td>98.61</td><td class="wide">1/144</td><td class="wide">1/288</td></tr>
+</tbody></table>
+<small id="note">Each reader answered two questions about each of 48 stories. The human row pools 144 pairs over those same stories. Invalid responses count as errors. <a href="appendix/reader_counts.csv">Counts by condition</a></small>
+<p>Tülu gave no unique room in 14 initial answers. In the other 34 stories it repeated the destination three times and named a room the object never occupied ten times. The readers repeated the destination once in 144 pairs.</p>
+<details><summary>Reproduce the results</summary>
+<p>Download the <a href="https://github.com/rachael1216/entity-tracking-at-first/archive/refs/heads/main.zip">repository</a> and run the following commands from its root with Python 3.12.</p>
+<pre>python -m pip install -r requirements.txt
+python -B replay.py</pre>
+<p>The public data include model responses and pooled human counts. The reader comparison covers the 48 main stories. The eight sentence-order cases are a separate model experiment.</p></details>
+<footer><a href="Table_A14.zip">Table A14 with LaTeX source</a><a href="https://github.com/rachael1216/entity-tracking-at-first/blob/main/data/README.md">Data guide</a></footer>
+</main></body></html>

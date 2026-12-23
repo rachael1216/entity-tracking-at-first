@@ -1,0 +1,150 @@
+{
+  "large": {
+    "counts": {
+      "C0": {
+        "invalid": 228,
+        "same_original": 512,
+        "text_exact": 512,
+        "correct": 90,
+        "mixed": 97,
+        "goal": 93,
+        "first_box": 4
+      },
+      "C1": {
+        "invalid": 247,
+        "correct": 92,
+        "mixed": 91,
+        "goal": 76,
+        "first_box": 6
+      },
+      "L0": {
+        "mixed": 59,
+        "same_original": 512,
+        "text_exact": 512,
+        "goal": 246,
+        "invalid": 200,
+        "first_box": 6,
+        "correct": 1
+      },
+      "L1": {
+        "mixed": 68,
+        "goal": 250,
+        "invalid": 187,
+        "first_box": 5,
+        "correct": 2
+      }
+    },
+    "effects": {
+      "first_box": {
+        "at_first": [
+          0.39062,
+          -0.97656,
+          1.75781
+        ],
+        "initially": [
+          -0.19531,
+          -1.75781,
+          1.17188
+        ],
+        "cue_in_lists": [
+          -0.19531,
+          -0.58594,
+          0.0
+        ],
+        "interaction": [
+          -0.58594,
+          -1.36719,
+          0.0
+        ]
+      },
+      "first_partner": {
+        "at_first": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "initially": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cue_in_lists": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interaction": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "correct": {
+        "at_first": [
+          -17.38281,
+          -21.48438,
+          -13.47656
+        ],
+        "initially": [
+          -17.57812,
+          -21.67969,
+          -13.67188
+        ],
+        "cue_in_lists": [
+          0.19531,
+          0.0,
+          0.58594
+        ],
+        "interaction": [
+          -0.19531,
+          -1.5625,
+          0.97656
+        ]
+      },
+      "goal": {
+        "at_first": [
+          29.88281,
+          23.24219,
+          36.52344
+        ],
+        "initially": [
+          33.98438,
+          27.14844,
+          41.01562
+        ],
+        "cue_in_lists": [
+          0.78125,
+          -1.95312,
+          3.71094
+        ],
+        "interaction": [
+          4.10156,
+          0.78125,
+          7.8125
+        ]
+      },
+      "invalid": {
+        "at_first": [
+          -5.46875,
+          -11.52344,
+          0.58594
+        ],
+        "initially": [
+          -11.71875,
+          -17.77344,
+          -5.85938
+        ],
+        "cue_in_lists": [
+          -2.53906,
+          -5.27344,
+          -0.19043
+        ],
+        "interaction": [
+          -6.25,
+          -9.76562,
+          -3.125
+        ]
+      }
+    }
+  }
+}

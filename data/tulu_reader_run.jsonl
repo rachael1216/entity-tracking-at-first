@@ -1,0 +1,53 @@
+{"kind": "triple", "i": 0, "l": "C11", "k": 0, "text": "Red Box", "tokens": [6161, 8425, 128001]}
+{"kind": "triple", "i": 0, "l": "C11", "k": 1, "text": "Study", "tokens": [49812, 128001]}
+{"kind": "triple", "i": 5, "l": "C00", "k": 0, "text": "Bedroom", "tokens": [16061, 3039, 128001]}
+{"kind": "triple", "i": 5, "l": "C00", "k": 1, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "triple", "i": 9, "l": "L20", "k": 0, "text": "Black Box", "tokens": [14755, 8425, 128001]}
+{"kind": "triple", "i": 9, "l": "L20", "k": 1, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "triple", "i": 10, "l": "C21", "k": 0, "text": "Red Box", "tokens": [6161, 8425, 128001]}
+{"kind": "triple", "i": 10, "l": "C21", "k": 1, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 13, "l": "C20", "k": 0, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 13, "l": "C20", "k": 1, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "triple", "i": 23, "l": "C20", "k": 0, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 23, "l": "C20", "k": 1, "text": "Bedroom", "tokens": [16061, 3039, 128001]}
+{"kind": "triple", "i": 25, "l": "L01", "k": 0, "text": "Study", "tokens": [49812, 128001]}
+{"kind": "triple", "i": 25, "l": "L01", "k": 1, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "triple", "i": 28, "l": "L10", "k": 0, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 28, "l": "L10", "k": 1, "text": "Study", "tokens": [49812, 128001]}
+{"kind": "triple", "i": 30, "l": "L21", "k": 0, "text": "Green Box", "tokens": [20147, 8425, 128001]}
+{"kind": "triple", "i": 30, "l": "L21", "k": 1, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 34, "l": "L10", "k": 0, "text": "Green Box", "tokens": [20147, 8425, 128001]}
+{"kind": "triple", "i": 34, "l": "L10", "k": 1, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 52, "l": "C01", "k": 0, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "triple", "i": 52, "l": "C01", "k": 1, "text": "Study", "tokens": [49812, 128001]}
+{"kind": "triple", "i": 73, "l": "L00", "k": 0, "text": "bedroom", "tokens": [2788, 3039, 128001]}
+{"kind": "triple", "i": 73, "l": "L00", "k": 1, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "triple", "i": 75, "l": "L11", "k": 0, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 75, "l": "L11", "k": 1, "text": "Bedroom", "tokens": [16061, 3039, 128001]}
+{"kind": "triple", "i": 80, "l": "L20", "k": 0, "text": "Bedroom", "tokens": [16061, 3039, 128001]}
+{"kind": "triple", "i": 80, "l": "L20", "k": 1, "text": "Study", "tokens": [49812, 128001]}
+{"kind": "triple", "i": 85, "l": "C10", "k": 0, "text": "Study", "tokens": [49812, 128001]}
+{"kind": "triple", "i": 85, "l": "C10", "k": 1, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "triple", "i": 88, "l": "C11", "k": 0, "text": "Blue Box", "tokens": [10544, 8425, 128001]}
+{"kind": "triple", "i": 88, "l": "C11", "k": 1, "text": "Study", "tokens": [49812, 128001]}
+{"kind": "triple", "i": 95, "l": "L21", "k": 0, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "triple", "i": 95, "l": "L21", "k": 1, "text": "Bedroom", "tokens": [16061, 3039, 128001]}
+{"kind": "triple", "i": 100, "l": "C00", "k": 0, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 100, "l": "C00", "k": 1, "text": "Study", "tokens": [49812, 128001]}
+{"kind": "triple", "i": 110, "l": "C10", "k": 0, "text": "Blue Box", "tokens": [10544, 8425, 128001]}
+{"kind": "triple", "i": 110, "l": "C10", "k": 1, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 112, "l": "L01", "k": 0, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 112, "l": "L01", "k": 1, "text": "Study", "tokens": [49812, 128001]}
+{"kind": "triple", "i": 113, "l": "L00", "k": 0, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "triple", "i": 113, "l": "L00", "k": 1, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "triple", "i": 114, "l": "C21", "k": 0, "text": "Black Box", "tokens": [14755, 8425, 128001]}
+{"kind": "triple", "i": 114, "l": "C21", "k": 1, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 123, "l": "L11", "k": 0, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "triple", "i": 123, "l": "L11", "k": 1, "text": "Bedroom", "tokens": [16061, 3039, 128001]}
+{"kind": "triple", "i": 125, "l": "C01", "k": 0, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "triple", "i": 125, "l": "C01", "k": 1, "text": "Hall", "tokens": [72945, 128001]}
+{"kind": "pair", "i": 3, "l": "C10", "k": 0, "text": "Green Box", "tokens": [20147, 8425, 128001]}
+{"kind": "pair", "i": 3, "l": "C10", "k": 1, "text": "Bedroom", "tokens": [16061, 3039, 128001]}
+{"kind": "pair", "i": 8, "l": "L00", "k": 0, "text": "Kitchen", "tokens": [85683, 128001]}
+{"kind": "pair", "i": 8, "l": "L00", "k": 1, "text": "Study", "tokens": [49812, 128001]}
+{"kind": "pair", "i": 20, "l": "L11", "k": 0, "text": "Kitchen", "tokens": [85683, 128001]}

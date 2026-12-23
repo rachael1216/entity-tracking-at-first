@@ -1,0 +1,36 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=546pt,paperheight=241pt,left=24pt,right=24pt,top=20pt,bottom=12pt]{geometry}
+\usepackage{times,booktabs,xcolor,graphicx}
+\usepackage[T1]{fontenc}
+\pagestyle{empty}
+\setlength\parindent{0pt}
+\definecolor{finding}{HTML}{DDF0E9}
+\newcommand{\keyval}[1]{\begingroup\setlength{\fboxsep}{1.15pt}\colorbox{finding}{\color{black}\hspace{0.65pt}\textbf{#1}\hspace{0.65pt}}\endgroup}
+\newcommand{\marklogo}[1]{\raisebox{-1.1pt}{\includegraphics[width=9.2pt]{marks/#1.pdf}}\,}
+\newcommand{\flan}{\marklogo{google}FLAN}
+\newcommand{\qwen}{\marklogo{qwen}Qwen}
+\newcommand{\tulu}{\marklogo{ai2}T\"ulu}
+\newcommand{\mistral}{\marklogo{mistral}Mistral}
+\begin{document}
+{\large\bfseries Table A14.\quad Initial and final locations in 48 stories}\par
+\vspace{10pt}
+\begingroup
+
+\centering\normalsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Source & Initial & Final & Both & Both (\%) & Goal twice & Invalid \\
+\midrule
+\csname @@input\endcsname all_readers.tex 
+\bottomrule
+\end{tabular*}
+\par
+\endgroup
+\vspace{10pt}
+\small
+Initial and Final count correct answers. Both counts pairs with two correct answers. Goal twice counts pairs giving the destination for both times. Invalid counts responses without a unique room. These remain in the denominators.\par
+\vspace{4pt}
+Three readers answered the same 96 questions independently. Each model generated one answer per question. The shaded cells compare joint accuracy where final accuracy was perfect.
+\end{document}

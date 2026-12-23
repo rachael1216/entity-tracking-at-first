@@ -1,0 +1,145 @@
+{
+  "large_pair_A": {
+    "goal": 122,
+    "missed_final": 4,
+    "first_box": 3,
+    "other_partner": 2
+  },
+  "large_pair_C": {
+    "goal": 48,
+    "missed_final": 16,
+    "other_partner": 1
+  },
+  "large_triple_A": {
+    "goal": 219,
+    "first_box": 1,
+    "missed_final": 4,
+    "other_partner": 3
+  },
+  "large_triple_C": {
+    "goal": 74,
+    "missed_final": 11,
+    "first_box": 1,
+    "invalid": 1
+  },
+  "large_twice_A": {
+    "intermediate": 57,
+    "goal": 29,
+    "other_partner": 6,
+    "first_box": 16,
+    "missed_final": 5
+  },
+  "large_twice_C": {
+    "invalid": 6,
+    "missed_final": 13,
+    "intermediate": 16,
+    "other_partner": 1,
+    "first_box": 2
+  },
+  "q7_pair_A": {
+    "goal": 7,
+    "missed_final": 7,
+    "unused": 15,
+    "first_box": 7,
+    "other_partner": 4
+  },
+  "q7_pair_C": {
+    "missed_final": 6,
+    "first_box": 12,
+    "unused": 2,
+    "invalid": 5,
+    "other_partner": 1
+  },
+  "q7_triple_A": {
+    "other_partner": 71,
+    "first_box": 28,
+    "goal": 32,
+    "missed_final": 1
+  },
+  "q7_triple_C": {
+    "other_partner": 22,
+    "invalid": 17,
+    "first_box": 80,
+    "missed_final": 16,
+    "goal": 1
+  },
+  "q7_twice_A": {
+    "missed_final": 10,
+    "intermediate": 14,
+    "first_box": 2,
+    "goal": 3,
+    "other_partner": 6
+  },
+  "q7_twice_C": {
+    "missed_final": 12,
+    "intermediate": 8,
+    "invalid": 1,
+    "first_box": 11,
+    "other_partner": 4,
+    "goal": 2
+  },
+  "mis_pair_A": {
+    "goal": 18,
+    "first_box": 16,
+    "unused": 20,
+    "other_partner": 3
+  },
+  "mis_pair_C": {
+    "first_box": 12,
+    "other_partner": 3,
+    "missed_final": 11,
+    "goal": 7,
+    "unused": 8
+  },
+  "mis_triple_A": {
+    "other_partner": 45,
+    "goal": 30,
+    "first_box": 41
+  },
+  "mis_triple_C": {
+    "other_partner": 18,
+    "missed_final": 15,
+    "first_box": 30,
+    "goal": 14,
+    "invalid": 1
+  },
+  "mis_twice_A": {
+    "first_box": 23,
+    "goal": 25,
+    "intermediate": 10,
+    "missed_final": 1,
+    "other_partner": 5
+  },
+  "mis_twice_C": {
+    "first_box": 16,
+    "missed_final": 37,
+    "other_partner": 3,
+    "goal": 7,
+    "invalid": 1
+  },
+  "tulu_pair_A": {
+    "unused": 9,
+    "goal": 20,
+    "missed_final": 3,
+    "first_box": 4
+  },
+  "tulu_pair_C": {
+    "goal": 9,
+    "other_partner": 5,
+    "invalid": 2,
+    "first_box": 2,
+    "unused": 5
+  },
+  "tulu_triple_A": {
+    "other_partner": 88,
+    "first_box": 29,
+    "goal": 33,
+    "missed_final": 7
+  },
+  "tulu_twice_A": {
+    "goal": 9,
+    "first_box": 14,
+    "other_partner": 1,
+    "intermediate": 3
+  }
+}
