@@ -38,6 +38,12 @@ Three university students gave informed consent and answered independently, blin
 
 Of the 86 rewrites on which FLAN-large shifted from two correct answers to two mentions of the destination, GLM-4 passes all eight component checks on 83. Only two reproduce the shift. On the complete set of 512 pairs, 461 pass all component checks. Among these, 17 change in the predicted direction and two in reverse.
 
+## Matched questions
+
+The three readers and Tülu 3 all recovered every final room on the 48 stories. The readers gave both correct rooms on 142 of 144 trials and Tülu on 21 of 48. The [paired analysis](results/paired.json) resamples stories within four conditions. A uniform T4 run reproduced all 48 three-object answers from the original CPU run.
+
+In a separate [three-line task](results/placement_lines.json), both Qwen 7B and Tülu recorded both correct placements on the same 45 trials. Qwen gave the destination on the initial question 16 times and Tülu did so zero times. The [9B free answers](results/glm_answers.json) use the same 48 stories as the readers in a separate evaluation.
+
 ## Scope
 
-This release covers the matched English placement studies, the sentence-order intervention, the DROP mention-order control and the 48-story comparison. The [coverage log](data/coverage.json) records 50 completed batches of the extension and lists 19 unavailable batches. Earlier responses and subsequent targeted checks are stored separately from those totals. [File digests](SHA256SUMS) identify the published inputs and outputs.
+This release covers the matched English placement studies, the sentence-order intervention, the DROP mention-order control and the 48-story comparison. The [coverage log](data/coverage.json) covers all 69 batches of the extension (194,688 prompts). Earlier responses and subsequent targeted checks are stored separately from those totals. [File digests](SHA256SUMS) identify the published inputs and outputs.

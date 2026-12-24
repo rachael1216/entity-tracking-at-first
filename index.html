@@ -59,7 +59,10 @@ pre{font-size:14px;line-height:1.8;overflow:auto}
 <tr><th scope="row">Human readers</th><td class="wide">142/144</td><td><mark>144/144</mark></td><td><mark>142/144</mark></td><td>98.61</td><td class="wide">1/144</td><td class="wide">1/288</td></tr>
 </tbody></table>
 <small id="note">Each reader answered two questions about each of 48 stories. The human row pools 144 pairs over those same stories. Invalid responses count as errors. <a href="appendix/reader_counts.csv">Counts by condition</a></small>
-<p>Tülu gave no unique room in 14 initial answers. In the other 34 stories it repeated the destination three times and named a room the object never occupied ten times. The readers repeated the destination once in 144 pairs.</p>
+<p>Tülu gave no unique room in 14 initial answers. In the other 34 stories it repeated the destination three times and named a room the object never occupied ten times. The readers repeated the destination once in 144 pairs. Among the same 34 stories where all four sources gave rooms, the readers got both answers right on 101 of 102 trials, Tülu on 21 of 34. Across all 48 stories, the <a href="results/paired.json">paired difference</a> was 54.86 percentage points (95% interval 40.97 to 68.75).</p>
+<p>In a separate <a href="results/glm_answers.json">free response test</a> GLM-4 9B got both rooms right on 7 of the same 48 stories. All 50 invalid answers named a box. On 36 of those occasions, it was the right box.</p>
+<h2>When the answer is already on the page</h2>
+<p>Asked to list the two placements before answering, Qwen and Tülu both wrote them correctly on <a href="results/placement_lines.json">45 shared trials</a>. Which room came first? Qwen named the destination <mark>16 times</mark>. Tülu always chose the initial room. The response heading <i>Final Answer</i> may itself invite the last room.</p>
 <details><summary>Reproduce the results</summary>
 <p>Download the <a href="https://github.com/rachael1216/entity-tracking-at-first/archive/refs/heads/main.zip">repository</a> and run the following commands from its root with Python 3.12.</p>
 <pre>python -m pip install -r requirements.txt

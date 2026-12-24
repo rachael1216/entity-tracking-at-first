@@ -14,5 +14,7 @@ for name in ['estimates', 'attribution', 'opportunities', 'map_analysis', 'map_m
     subprocess.run([sys.executable, '-B', 'analysis/' + name + '.py'], check=True)
 
 ### Human comparison
+for name in ['record_check', 'paired', 'glm_answers']:
+    subprocess.run([sys.executable, '-B', 'analysis/' + name + '.py'], check=True)
 subprocess.run([sys.executable, '-B', 'analysis/readers.py'], check=True)
 subprocess.run([sys.executable, '-B', 'appendix/verify.py'], check=True)

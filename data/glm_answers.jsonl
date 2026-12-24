@@ -1,0 +1,96 @@
+{"id": "T12", "k": 0, "tokens": [198, 13242, 3745, 151336], "text": "\ngreen box"}
+{"id": "T13", "k": 0, "tokens": [198, 12197, 3745, 151336], "text": "\nblue box"}
+{"id": "T14", "k": 0, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T18", "k": 0, "tokens": [198, 74, 7454, 151336], "text": "\nkitchen"}
+{"id": "T30", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T39", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T46", "k": 0, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T12", "k": 1, "tokens": [198, 12197, 3745, 151336], "text": "\nblue box"}
+{"id": "T13", "k": 1, "tokens": [198, 42000, 151336], "text": "\nhall"}
+{"id": "T14", "k": 1, "tokens": [198, 42000, 151336], "text": "\nhall"}
+{"id": "T18", "k": 1, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T30", "k": 1, "tokens": [198, 12197, 3745, 151336], "text": "\nblue box"}
+{"id": "T39", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T46", "k": 1, "tokens": [198, 74, 7454, 151336], "text": "\nkitchen"}
+{"id": "T03", "k": 0, "tokens": [198, 11448, 3745, 151336], "text": "\nblack box"}
+{"id": "T21", "k": 0, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T25", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T40", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T02", "k": 0, "tokens": [198, 42000, 151336], "text": "\nhall"}
+{"id": "T03", "k": 1, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T16", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T21", "k": 1, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T23", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T25", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T28", "k": 0, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T36", "k": 0, "tokens": [198, 13242, 3745, 151336], "text": "\ngreen box"}
+{"id": "T40", "k": 1, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T02", "k": 1, "tokens": [198, 83888, 151336], "text": "\nKitchen"}
+{"id": "T16", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T23", "k": 1, "tokens": [198, 74, 7454, 151336], "text": "\nkitchen"}
+{"id": "T28", "k": 1, "tokens": [198, 83888, 151336], "text": "\nKitchen"}
+{"id": "T36", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T06", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T10", "k": 0, "tokens": [198, 12197, 3745, 151336], "text": "\nblue box"}
+{"id": "T15", "k": 0, "tokens": [198, 11448, 3745, 151336], "text": "\nblack box"}
+{"id": "T24", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T31", "k": 0, "tokens": [198, 13242, 3745, 151336], "text": "\ngreen box"}
+{"id": "T42", "k": 0, "tokens": [198, 11448, 3745, 151336], "text": "\nblack box"}
+{"id": "T43", "k": 0, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T48", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T06", "k": 1, "tokens": [198, 13242, 3745, 151336], "text": "\ngreen box"}
+{"id": "T10", "k": 1, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T15", "k": 1, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T24", "k": 1, "tokens": [198, 42000, 151336], "text": "\nhall"}
+{"id": "T31", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T42", "k": 1, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T43", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T48", "k": 1, "tokens": [198, 42000, 151336], "text": "\nhall"}
+{"id": "T05", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T07", "k": 0, "tokens": [198, 12197, 3745, 151336], "text": "\nblue box"}
+{"id": "T09", "k": 0, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T20", "k": 0, "tokens": [198, 74, 7454, 151336], "text": "\nkitchen"}
+{"id": "T22", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T45", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T05", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T07", "k": 1, "tokens": [198, 11448, 3745, 151336], "text": "\nblack box"}
+{"id": "T09", "k": 1, "tokens": [198, 42000, 151336], "text": "\nhall"}
+{"id": "T20", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T22", "k": 1, "tokens": [198, 11448, 3745, 151336], "text": "\nblack box"}
+{"id": "T45", "k": 1, "tokens": [198, 74, 7454, 151336], "text": "\nkitchen"}
+{"id": "T04", "k": 0, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T08", "k": 0, "tokens": [198, 11448, 3745, 151336], "text": "\nblack box"}
+{"id": "T19", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T26", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T27", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T29", "k": 0, "tokens": [198, 11448, 3745, 151336], "text": "\nblack box"}
+{"id": "T33", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T35", "k": 0, "tokens": [198, 12197, 3745, 151336], "text": "\nblue box"}
+{"id": "T38", "k": 0, "tokens": [198, 12197, 3745, 151336], "text": "\nblue box"}
+{"id": "T47", "k": 0, "tokens": [198, 11448, 3745, 151336], "text": "\nblack box"}
+{"id": "T04", "k": 1, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T08", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T19", "k": 1, "tokens": [198, 12197, 3745, 151336], "text": "\nblue box"}
+{"id": "T26", "k": 1, "tokens": [198, 13242, 3745, 151336], "text": "\ngreen box"}
+{"id": "T27", "k": 1, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T29", "k": 1, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T33", "k": 1, "tokens": [198, 11448, 3745, 151336], "text": "\nblack box"}
+{"id": "T35", "k": 1, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T38", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T47", "k": 1, "tokens": [198, 12197, 3745, 151336], "text": "\nblue box"}
+{"id": "T01", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T11", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T17", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T32", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T34", "k": 0, "tokens": [198, 12197, 3745, 151336], "text": "\nblue box"}
+{"id": "T37", "k": 0, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T41", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T44", "k": 0, "tokens": [198, 1151, 3745, 151336], "text": "\nred box"}
+{"id": "T01", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T11", "k": 1, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T17", "k": 1, "tokens": [198, 83888, 151336], "text": "\nKitchen"}
+{"id": "T32", "k": 1, "tokens": [198, 2721, 2966, 151336], "text": "\nbedroom"}
+{"id": "T34", "k": 1, "tokens": [198, 42000, 151336], "text": "\nhall"}
+{"id": "T37", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}
+{"id": "T41", "k": 1, "tokens": [198, 12197, 3745, 151336], "text": "\nblue box"}
+{"id": "T44", "k": 1, "tokens": [198, 54596, 151336], "text": "\nstudy"}

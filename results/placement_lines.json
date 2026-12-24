@@ -1,0 +1,536 @@
+{
+  "q7": {
+    "total": {
+      "questions": 896,
+      "both_fields": 59,
+      "initial_field": 90,
+      "repeat": 366,
+      "repeat_initial": 24,
+      "repeat_both": 24,
+      "strict": 59,
+      "strict_repeat": 24,
+      "strict_goal": 28,
+      "strict_first": 31,
+      "strict_direct_hit": 26,
+      "strict_direct_hit_repeat": 10,
+      "strict_other": 0,
+      "invalid_initial": 160,
+      "invalid_final": 119
+    },
+    "cells": {
+      "pair_C": {
+        "questions": 128,
+        "both_fields": 13,
+        "initial_field": 15,
+        "repeat": 62,
+        "repeat_initial": 5,
+        "repeat_both": 5,
+        "strict": 13,
+        "strict_repeat": 5,
+        "strict_goal": 5,
+        "strict_first": 8,
+        "strict_direct_hit": 5,
+        "strict_direct_hit_repeat": 2,
+        "strict_other": 0,
+        "invalid_initial": 13,
+        "invalid_final": 5
+      },
+      "pair_L": {
+        "questions": 128,
+        "both_fields": 13,
+        "initial_field": 13,
+        "repeat": 80,
+        "repeat_initial": 8,
+        "repeat_both": 8,
+        "strict": 13,
+        "strict_repeat": 8,
+        "strict_goal": 8,
+        "strict_first": 5,
+        "strict_direct_hit": 4,
+        "strict_direct_hit_repeat": 3,
+        "strict_other": 0,
+        "invalid_initial": 19,
+        "invalid_final": 13
+      },
+      "triple_C": {
+        "questions": 192,
+        "both_fields": 19,
+        "initial_field": 29,
+        "repeat": 59,
+        "repeat_initial": 2,
+        "repeat_both": 2,
+        "strict": 19,
+        "strict_repeat": 2,
+        "strict_goal": 3,
+        "strict_first": 16,
+        "strict_direct_hit": 7,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 17,
+        "invalid_final": 4
+      },
+      "triple_L": {
+        "questions": 192,
+        "both_fields": 2,
+        "initial_field": 2,
+        "repeat": 107,
+        "repeat_initial": 1,
+        "repeat_both": 1,
+        "strict": 2,
+        "strict_repeat": 1,
+        "strict_goal": 1,
+        "strict_first": 1,
+        "strict_direct_hit": 2,
+        "strict_direct_hit_repeat": 1,
+        "strict_other": 0,
+        "invalid_initial": 24,
+        "invalid_final": 10
+      },
+      "twice_C": {
+        "questions": 128,
+        "both_fields": 4,
+        "initial_field": 15,
+        "repeat": 34,
+        "repeat_initial": 4,
+        "repeat_both": 4,
+        "strict": 4,
+        "strict_repeat": 4,
+        "strict_goal": 4,
+        "strict_first": 0,
+        "strict_direct_hit": 2,
+        "strict_direct_hit_repeat": 2,
+        "strict_other": 0,
+        "invalid_initial": 35,
+        "invalid_final": 37
+      },
+      "twice_L": {
+        "questions": 128,
+        "both_fields": 8,
+        "initial_field": 16,
+        "repeat": 24,
+        "repeat_initial": 4,
+        "repeat_both": 4,
+        "strict": 8,
+        "strict_repeat": 4,
+        "strict_goal": 7,
+        "strict_first": 1,
+        "strict_direct_hit": 6,
+        "strict_direct_hit_repeat": 2,
+        "strict_other": 0,
+        "invalid_initial": 52,
+        "invalid_final": 50
+      }
+    },
+    "strict_repetitions": [
+      [
+        "pair",
+        6,
+        "C01"
+      ],
+      [
+        "pair",
+        22,
+        "C11"
+      ],
+      [
+        "pair",
+        28,
+        "C00"
+      ],
+      [
+        "pair",
+        31,
+        "C00"
+      ],
+      [
+        "pair",
+        31,
+        "C01"
+      ],
+      [
+        "pair",
+        6,
+        "L01"
+      ],
+      [
+        "pair",
+        6,
+        "L11"
+      ],
+      [
+        "pair",
+        22,
+        "L11"
+      ],
+      [
+        "pair",
+        25,
+        "L10"
+      ],
+      [
+        "pair",
+        28,
+        "L10"
+      ],
+      [
+        "pair",
+        31,
+        "L00"
+      ],
+      [
+        "pair",
+        31,
+        "L01"
+      ],
+      [
+        "pair",
+        31,
+        "L10"
+      ],
+      [
+        "triple",
+        28,
+        "C00"
+      ],
+      [
+        "triple",
+        31,
+        "C01"
+      ],
+      [
+        "triple",
+        31,
+        "L00"
+      ],
+      [
+        "twice",
+        6,
+        "C01"
+      ],
+      [
+        "twice",
+        28,
+        "C00"
+      ],
+      [
+        "twice",
+        31,
+        "C00"
+      ],
+      [
+        "twice",
+        31,
+        "C01"
+      ],
+      [
+        "twice",
+        28,
+        "L10"
+      ],
+      [
+        "twice",
+        31,
+        "L00"
+      ],
+      [
+        "twice",
+        31,
+        "L01"
+      ],
+      [
+        "twice",
+        31,
+        "L10"
+      ]
+    ]
+  },
+  "mis": {
+    "total": {
+      "questions": 896,
+      "both_fields": 148,
+      "initial_field": 268,
+      "repeat": 125,
+      "repeat_initial": 40,
+      "repeat_both": 1,
+      "strict": 125,
+      "strict_repeat": 0,
+      "strict_goal": 0,
+      "strict_first": 125,
+      "strict_direct_hit": 92,
+      "strict_direct_hit_repeat": 0,
+      "strict_other": 0,
+      "invalid_initial": 92,
+      "invalid_final": 27
+    },
+    "cells": {
+      "pair_C": {
+        "questions": 128,
+        "both_fields": 40,
+        "initial_field": 60,
+        "repeat": 16,
+        "repeat_initial": 12,
+        "repeat_both": 1,
+        "strict": 38,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 38,
+        "strict_direct_hit": 29,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 8,
+        "invalid_final": 0
+      },
+      "pair_L": {
+        "questions": 128,
+        "both_fields": 24,
+        "initial_field": 43,
+        "repeat": 20,
+        "repeat_initial": 11,
+        "repeat_both": 0,
+        "strict": 23,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 23,
+        "strict_direct_hit": 17,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 9,
+        "invalid_final": 3
+      },
+      "triple_C": {
+        "questions": 192,
+        "both_fields": 31,
+        "initial_field": 49,
+        "repeat": 28,
+        "repeat_initial": 6,
+        "repeat_both": 0,
+        "strict": 25,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 25,
+        "strict_direct_hit": 17,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 22,
+        "invalid_final": 5
+      },
+      "triple_L": {
+        "questions": 192,
+        "both_fields": 18,
+        "initial_field": 31,
+        "repeat": 42,
+        "repeat_initial": 7,
+        "repeat_both": 0,
+        "strict": 14,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 14,
+        "strict_direct_hit": 8,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 23,
+        "invalid_final": 0
+      },
+      "twice_C": {
+        "questions": 128,
+        "both_fields": 21,
+        "initial_field": 47,
+        "repeat": 11,
+        "repeat_initial": 2,
+        "repeat_both": 0,
+        "strict": 14,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 14,
+        "strict_direct_hit": 12,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 16,
+        "invalid_final": 4
+      },
+      "twice_L": {
+        "questions": 128,
+        "both_fields": 14,
+        "initial_field": 38,
+        "repeat": 8,
+        "repeat_initial": 2,
+        "repeat_both": 0,
+        "strict": 11,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 11,
+        "strict_direct_hit": 9,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 14,
+        "invalid_final": 15
+      }
+    },
+    "strict_repetitions": []
+  },
+  "tulu": {
+    "total": {
+      "questions": 896,
+      "both_fields": 354,
+      "initial_field": 358,
+      "repeat": 93,
+      "repeat_initial": 0,
+      "repeat_both": 0,
+      "strict": 354,
+      "strict_repeat": 0,
+      "strict_goal": 0,
+      "strict_first": 354,
+      "strict_direct_hit": 180,
+      "strict_direct_hit_repeat": 0,
+      "strict_other": 0,
+      "invalid_initial": 104,
+      "invalid_final": 43
+    },
+    "cells": {
+      "pair_C": {
+        "questions": 128,
+        "both_fields": 59,
+        "initial_field": 59,
+        "repeat": 8,
+        "repeat_initial": 0,
+        "repeat_both": 0,
+        "strict": 59,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 59,
+        "strict_direct_hit": 36,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 15,
+        "invalid_final": 1
+      },
+      "pair_L": {
+        "questions": 128,
+        "both_fields": 33,
+        "initial_field": 33,
+        "repeat": 22,
+        "repeat_initial": 0,
+        "repeat_both": 0,
+        "strict": 33,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 33,
+        "strict_direct_hit": 25,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 10,
+        "invalid_final": 4
+      },
+      "triple_C": {
+        "questions": 192,
+        "both_fields": 113,
+        "initial_field": 113,
+        "repeat": 12,
+        "repeat_initial": 0,
+        "repeat_both": 0,
+        "strict": 113,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 113,
+        "strict_direct_hit": 48,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 14,
+        "invalid_final": 10
+      },
+      "triple_L": {
+        "questions": 192,
+        "both_fields": 39,
+        "initial_field": 39,
+        "repeat": 31,
+        "repeat_initial": 0,
+        "repeat_both": 0,
+        "strict": 39,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 39,
+        "strict_direct_hit": 21,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 35,
+        "invalid_final": 19
+      },
+      "twice_C": {
+        "questions": 128,
+        "both_fields": 70,
+        "initial_field": 74,
+        "repeat": 5,
+        "repeat_initial": 0,
+        "repeat_both": 0,
+        "strict": 70,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 70,
+        "strict_direct_hit": 23,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 12,
+        "invalid_final": 2
+      },
+      "twice_L": {
+        "questions": 128,
+        "both_fields": 40,
+        "initial_field": 40,
+        "repeat": 15,
+        "repeat_initial": 0,
+        "repeat_both": 0,
+        "strict": 40,
+        "strict_repeat": 0,
+        "strict_goal": 0,
+        "strict_first": 40,
+        "strict_direct_hit": 27,
+        "strict_direct_hit_repeat": 0,
+        "strict_other": 0,
+        "invalid_initial": 18,
+        "invalid_final": 7
+      }
+    },
+    "strict_repetitions": []
+  },
+  "common": {
+    "q7_tulu": {
+      "questions": 45,
+      "q7_A0": 29,
+      "q7_dest": 16,
+      "q7_R": 13,
+      "tulu_A0": 45,
+      "tulu_dest": 0,
+      "tulu_R": 0
+    },
+    "q7_mis": {
+      "questions": 19,
+      "q7_A0": 13,
+      "q7_dest": 6,
+      "q7_R": 6,
+      "mis_A0": 19,
+      "mis_dest": 0,
+      "mis_R": 0
+    },
+    "mis_tulu": {
+      "questions": 79,
+      "mis_A0": 79,
+      "mis_dest": 0,
+      "mis_R": 0,
+      "tulu_A0": 79,
+      "tulu_dest": 0,
+      "tulu_R": 0
+    },
+    "q7_mis_tulu": {
+      "questions": 17,
+      "q7_A0": 12,
+      "q7_dest": 5,
+      "q7_R": 5,
+      "mis_A0": 17,
+      "mis_dest": 0,
+      "mis_R": 0,
+      "tulu_A0": 17,
+      "tulu_dest": 0,
+      "tulu_R": 0
+    }
+  }
+}

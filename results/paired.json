@@ -1,0 +1,102 @@
+{
+  "FLAN-T5-large": {
+    "all": {
+      "stories": 48,
+      "model_both": 3,
+      "human_both": 142,
+      "human_trials": 144,
+      "gap_pp": 92.361111,
+      "interval": [
+        84.722222,
+        97.916667
+      ],
+      "unanimous_human_correct": 46,
+      "majority_human_correct": 48
+    },
+    "all_name_rooms": {
+      "stories": 11,
+      "model_both": 3,
+      "human_both": 32,
+      "human_trials": 33,
+      "gap_pp": 69.69697,
+      "interval": null,
+      "unanimous_human_correct": 10,
+      "majority_human_correct": 11
+    }
+  },
+  "Qwen2.5-7B-Instruct": {
+    "all": {
+      "stories": 48,
+      "model_both": 19,
+      "human_both": 142,
+      "human_trials": 144,
+      "gap_pp": 59.027778,
+      "interval": [
+        45.138889,
+        72.222222
+      ],
+      "unanimous_human_correct": 46,
+      "majority_human_correct": 48
+    },
+    "all_name_rooms": {
+      "stories": 35,
+      "model_both": 18,
+      "human_both": 104,
+      "human_trials": 105,
+      "gap_pp": 47.619048,
+      "interval": null,
+      "unanimous_human_correct": 34,
+      "majority_human_correct": 35
+    }
+  },
+  "Mistral-7B-Instruct-v0.3": {
+    "all": {
+      "stories": 48,
+      "model_both": 19,
+      "human_both": 142,
+      "human_trials": 144,
+      "gap_pp": 59.027778,
+      "interval": [
+        45.138889,
+        72.916667
+      ],
+      "unanimous_human_correct": 46,
+      "majority_human_correct": 48
+    },
+    "all_name_rooms": {
+      "stories": 43,
+      "model_both": 18,
+      "human_both": 128,
+      "human_trials": 129,
+      "gap_pp": 57.364341,
+      "interval": null,
+      "unanimous_human_correct": 42,
+      "majority_human_correct": 43
+    }
+  },
+  "Tulu 3 8B": {
+    "all": {
+      "stories": 48,
+      "model_both": 21,
+      "human_both": 142,
+      "human_trials": 144,
+      "gap_pp": 54.861111,
+      "interval": [
+        40.972222,
+        68.75
+      ],
+      "unanimous_human_correct": 46,
+      "majority_human_correct": 48
+    },
+    "all_name_rooms": {
+      "stories": 34,
+      "model_both": 21,
+      "human_both": 101,
+      "human_trials": 102,
+      "gap_pp": 37.254902,
+      "interval": null,
+      "unanimous_human_correct": 33,
+      "majority_human_correct": 34
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "all": {
+    "box_old": 37,
+    "correct_box_old": 23,
+    "pairs": 48,
+    "initial": 9,
+    "final": 34,
+    "both": 7,
+    "repeated": 2,
+    "invalid": 50,
+    "wrong_room_first": 0,
+    "box_new": 13,
+    "correct_box_new": 13
+  },
+  "triple_L": {
+    "box_old": 10,
+    "correct_box_old": 3,
+    "pairs": 12,
+    "initial": 1,
+    "final": 8,
+    "both": 0,
+    "repeated": 1,
+    "invalid": 13,
+    "wrong_room_first": 0,
+    "box_new": 3,
+    "correct_box_new": 3
+  },
+  "pair_C": {
+    "pairs": 12,
+    "initial": 5,
+    "final": 9,
+    "both": 4,
+    "repeated": 0,
+    "invalid": 10,
+    "wrong_room_first": 0,
+    "box_old": 7,
+    "correct_box_old": 5,
+    "box_new": 3,
+    "correct_box_new": 3
+  },
+  "pair_L": {
+    "box_old": 10,
+    "correct_box_old": 6,
+    "box_new": 2,
+    "correct_box_new": 2,
+    "pairs": 12,
+    "initial": 1,
+    "final": 10,
+    "both": 1,
+    "repeated": 1,
+    "invalid": 12,
+    "wrong_room_first": 0
+  },
+  "triple_C": {
+    "box_old": 10,
+    "correct_box_old": 9,
+    "pairs": 12,
+    "initial": 2,
+    "final": 7,
+    "both": 2,
+    "repeated": 0,
+    "invalid": 15,
+    "wrong_room_first": 0,
+    "box_new": 5,
+    "correct_box_new": 5
+  }
+}

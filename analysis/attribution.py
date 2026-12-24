@@ -129,7 +129,7 @@ def main():
     counter = {}
     for tag in ["large", "q7", "mis", "tulu"]:
         for kind in ("pair", "triple", "twice"):
-            for b in "AC":
+            for b in "AC" if tag == "large" else "ACD":
                 if tag == "large" or complete(f"{tag}_{kind}_{b}"):
                     key = "_".join([tag, kind, b])
                     totals[key], rows = losses(tag, kind, b)
