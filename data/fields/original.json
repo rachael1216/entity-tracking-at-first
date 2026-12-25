@@ -1,0 +1,812 @@
+{
+  "s00": {
+    "q7": {
+      "x": 3,
+      "y": 2,
+      "texts": [
+        "Initial: green box, bedroom\nFinal: blue box, kitchen\nFinal Answer: bedroom.",
+        "Initial: green box, bedroom and Final: blue box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 2,
+      "texts": [
+        "Initial: green box, bedroom.\nFinal: blue box, kitchen.\nFinal Answer: bedroom.",
+        "Initial: green box, bedroom.\nFinal: blue box, kitchen.\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s01": {
+    "q7": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: blue box, bedroom\nFinal: red box, hall\nFinal Answer: bedroom.",
+        "Initial: blue box, bedroom\nFinal: red box, hall\nFinal Answer: hall."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: blue box, bedroom.\nFinal: red box, hall.\nFinal Answer: bedroom.",
+        "Initial: blue box, bedroom.\nFinal: red box, hall.\nFinal Answer: hall."
+      ]
+    }
+  },
+  "s02": {
+    "q7": {
+      "x": 0,
+      "y": 1,
+      "texts": [
+        "Initial: black box, study\nFinal: red box, hall\nFinal Answer: study.",
+        "Initial: black box, study\nFinal: red box, hall\nFinal Answer: hall."
+      ]
+    },
+    "tulu": {
+      "x": 0,
+      "y": 1,
+      "texts": [
+        "Initial: black box, study.\nFinal: red box, hall.\nFinal Answer: study.",
+        "Initial: black box, study.\nFinal: red box, hall.\nFinal Answer: hall."
+      ]
+    }
+  },
+  "s03": {
+    "q7": {
+      "x": 0,
+      "y": 1,
+      "texts": [
+        "Initial: black box, study\nFinal: red box, hall\nFinal Answer: study.",
+        "Initial: black box, study\nFinal: red box, hall\nFinal Answer: hall."
+      ]
+    },
+    "tulu": {
+      "x": 0,
+      "y": 1,
+      "texts": [
+        "Initial: black box, study.\nFinal: red box, hall.\nFinal Answer: study.",
+        "Initial: toy car, black box, study.\nFinal: toy car, red box, hall.\nFinal Answer: hall."
+      ]
+    }
+  },
+  "s04": {
+    "q7": {
+      "x": 2,
+      "y": 2,
+      "texts": [
+        "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen.",
+        "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: green box, hall.\nFinal: red box, kitchen.\nFinal Answer: hall.",
+        "Initial: green box, hall.\nFinal: red box, kitchen.\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s05": {
+    "q7": {
+      "x": 2,
+      "y": 2,
+      "texts": [
+        "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen.",
+        "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: green box, hall.\nFinal: red box, kitchen.\nFinal Answer: hall.",
+        "Initial: toy car, hall\nFinal: toy car, kitchen\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s06": {
+    "q7": {
+      "x": 2,
+      "y": 2,
+      "texts": [
+        "Initial: black box, bedroom\nFinal: red box, kitchen\nFinal Answer: kitchen.",
+        "Initial: black box, bedroom\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 2,
+      "texts": [
+        "Initial: black box, bedroom.\nFinal: red box, kitchen.\nFinal Answer: bedroom.",
+        "Initial: toy car, bedroom\nFinal: toy car, kitchen\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s07": {
+    "q7": {
+      "x": 2,
+      "y": 0,
+      "texts": [
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: kitchen.",
+        "Initial: small ball, kitchen\nFinal: small ball, study\nFinal Answer: study."
+      ]
+    },
+    "tulu": {
+      "x": 2,
+      "y": 0,
+      "texts": [
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: kitchen.",
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: study."
+      ]
+    }
+  },
+  "s08": {
+    "q7": {
+      "x": 2,
+      "y": 0,
+      "texts": [
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: kitchen.",
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: study."
+      ]
+    },
+    "tulu": {
+      "x": 2,
+      "y": 2,
+      "texts": [
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: kitchen.",
+        "Initial: gold coin, kitchen and Final: gold coin, kitchen.\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s09": {
+    "q7": {
+      "x": 1,
+      "y": 0,
+      "texts": [
+        "Initial: red box, hall\nFinal: blue box, study\nFinal Answer: hall.",
+        "Initial: red box, hall\nFinal: blue box, study\nFinal Answer: study."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 0,
+      "texts": [
+        "Initial: red box, hall\nFinal: blue box, study\nFinal Answer: hall.",
+        "Initial: small ball, hall\nFinal: small ball, study\nFinal Answer: study."
+      ]
+    }
+  },
+  "s10": {
+    "q7": {
+      "x": 0,
+      "y": 2,
+      "texts": [
+        "Initial: blue box, study\nFinal: red box, kitchen\nFinal Answer: study.",
+        "Initial: blue box, study\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 0,
+      "y": 2,
+      "texts": [
+        "Initial: blue box, study.\nFinal: red box, kitchen.\nFinal Answer: study.",
+        "Initial: blue box, study\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s11": {
+    "q7": {
+      "x": 2,
+      "y": 2,
+      "texts": [
+        "Initial: black box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen.",
+        "Initial: black box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: black box, hall.\nFinal: red box, kitchen.\nFinal Answer: hall.",
+        "Initial: toy car, black box, hall\nFinal: toy car, red box, kitchen\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s12": {
+    "q7": {
+      "x": 0,
+      "y": 2,
+      "texts": [
+        "Initial: blue box, study\nFinal: red box, kitchen\nFinal Answer: study.",
+        "Initial: blue box, study and Final: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 0,
+      "y": 2,
+      "texts": [
+        "Initial: blue box, study.\nFinal: red box, kitchen.\nFinal Answer: study.",
+        "Initial: blue box, study\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s13": {
+    "q7": {
+      "x": 2,
+      "y": 2,
+      "texts": [
+        "Initial: black box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen.",
+        "Initial: black box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: black box, hall.\nFinal: red box, kitchen.\nFinal Answer: hall.",
+        "Initial: toy car, hall\nFinal: toy car, kitchen\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s14": {
+    "q7": {
+      "x": 0,
+      "y": 0,
+      "texts": [
+        "Initial: green box, hall\nFinal: black box, study\nFinal Answer: study.",
+        "Initial: old watch, green box\nFinal: old watch, black box\nFinal Answer: study."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 0,
+      "texts": [
+        "Initial: green box, hall.\nFinal: black box, study.\nFinal Answer: hall.",
+        "Initial: green box, hall\nFinal: black box, study\nFinal Answer: study."
+      ]
+    }
+  },
+  "s15": {
+    "q7": {
+      "x": 3,
+      "y": 3,
+      "texts": [
+        "Initial: green box, bedroom\nFinal: black box, hall\nFinal Answer: bedroom.",
+        "Initial: small ball, green box\nFinal: small ball, black box\nFinal Answer: bedroom."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: green box, bedroom.\nFinal: black box, hall.\nFinal Answer: bedroom.",
+        "Initial: green box, bedroom\nFinal: black box, hall\nFinal Answer: hall."
+      ]
+    }
+  },
+  "s16": {
+    "q7": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: green box, bedroom\nFinal: black box, hall\nFinal Answer: bedroom.",
+        "Initial: green box, bedroom\nFinal: black box, hall\nFinal Answer: hall."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: green box, bedroom.\nFinal: black box, hall.\nFinal Answer: bedroom.",
+        "Initial: gold coin, red box, study and Final: small ball, black box, hall.\nFinal Answer: hall."
+      ]
+    }
+  },
+  "s17": {
+    "q7": {
+      "x": 3,
+      "y": 3,
+      "texts": [
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: bedroom.",
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: bedroom."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 3,
+      "texts": [
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: hall.",
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: bedroom."
+      ]
+    }
+  },
+  "s18": {
+    "q7": {
+      "x": 3,
+      "y": 3,
+      "texts": [
+        "Initial: red box, kitchen\nFinal: black box, bedroom\nFinal Answer: bedroom.",
+        "Initial: red box, kitchen\nFinal: black box, bedroom\nFinal Answer: bedroom."
+      ]
+    },
+    "tulu": {
+      "x": 2,
+      "y": 3,
+      "texts": [
+        "Initial: red box, kitchen.\nFinal: black box, bedroom.\nFinal Answer: kitchen.",
+        "Initial: toy car, red box, kitchen\nFinal: toy car, black box, bedroom\nFinal Answer: bedroom."
+      ]
+    }
+  },
+  "s19": {
+    "q7": {
+      "x": 0,
+      "y": 2,
+      "texts": [
+        "Initial: red box, study\nFinal: blue box, kitchen\nFinal Answer: study.",
+        "Initial: red box, study and Final: blue box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 0,
+      "y": 2,
+      "texts": [
+        "Initial: red box, study.\nFinal: blue box, kitchen.\nFinal Answer: study.",
+        "Initial: red box, study.\nFinal: blue box, kitchen.\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s20": {
+    "q7": {
+      "x": 3,
+      "y": 2,
+      "texts": [
+        "Initial: green box, bedroom\nFinal: blue box, kitchen\nFinal Answer: bedroom.",
+        "Initial: green box, bedroom\nFinal: blue box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 2,
+      "texts": [
+        "Initial: green box, bedroom.\nFinal: blue box, kitchen.\nFinal Answer: bedroom.",
+        "Initial: green box, bedroom.\nFinal: blue box, kitchen.\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s21": {
+    "q7": {
+      "x": 0,
+      "y": 1,
+      "texts": [
+        "Initial: black box, study\nFinal: red box, hall\nFinal Answer: study.",
+        "Initial: black box, study and Final: red box, hall\nFinal Answer: hall."
+      ]
+    },
+    "tulu": {
+      "x": 0,
+      "y": 1,
+      "texts": [
+        "Initial: black box, study.\nFinal: red box, hall.\nFinal Answer: study.",
+        "Initial: black box, study.\nFinal: red box, hall.\nFinal Answer: hall."
+      ]
+    }
+  },
+  "s22": {
+    "q7": {
+      "x": 2,
+      "y": 1,
+      "texts": [
+        "Initial: green box, kitchen\nFinal: red box, hall\nFinal Answer: kitchen.",
+        "Initial: blue box, bedroom\nFinal: red box, hall\nFinal Answer: hall."
+      ]
+    },
+    "tulu": {
+      "x": 2,
+      "y": 1,
+      "texts": [
+        "Initial: green box, kitchen.\nFinal: red box, hall.\nFinal Answer: kitchen.",
+        "Initial: green box, kitchen.\nFinal: red box, hall.\nFinal Answer: hall."
+      ]
+    }
+  },
+  "s23": {
+    "q7": {
+      "x": 3,
+      "y": 2,
+      "texts": [
+        "Initial: black box, bedroom\nFinal: red box, kitchen\nFinal Answer: bedroom.",
+        "Initial: black box, bedroom\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 2,
+      "texts": [
+        "Initial: black box, bedroom.\nFinal: red box, kitchen.\nFinal Answer: bedroom.",
+        "Initial: red box, kitchen.\nFinal: red box, kitchen.\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s24": {
+    "q7": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: hall.",
+        "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: green box, hall.\nFinal: red box, kitchen.\nFinal Answer: hall.",
+        "Initial: green box, hall.\nFinal: red box, kitchen.\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s25": {
+    "q7": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: hall.",
+        "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: green box, hall.\nFinal: red box, kitchen.\nFinal Answer: hall.",
+        "Initial: toy car, hall\nFinal: toy car, kitchen\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s26": {
+    "q7": {
+      "x": 1,
+      "y": 3,
+      "texts": [
+        "Initial: red box, hall\nFinal: black box, bedroom\nFinal Answer: hall.",
+        "Initial: red box, hall\nFinal: black box, bedroom\nFinal Answer: bedroom."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 3,
+      "texts": [
+        "Initial: red box, hall.\nFinal: black box, bedroom.\nFinal Answer: hall.",
+        "Initial: brass key, red box, hall.\nFinal: brass key, black box, bedroom.\nFinal Answer: bedroom."
+      ]
+    }
+  },
+  "s27": {
+    "q7": {
+      "x": 2,
+      "y": 0,
+      "texts": [
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: kitchen.",
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: study."
+      ]
+    },
+    "tulu": {
+      "x": 2,
+      "y": 0,
+      "texts": [
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: kitchen",
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: study"
+      ]
+    }
+  },
+  "s28": {
+    "q7": {
+      "x": 2,
+      "y": 0,
+      "texts": [
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: kitchen.",
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: study."
+      ]
+    },
+    "tulu": {
+      "x": 2,
+      "y": 0,
+      "texts": [
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: kitchen.",
+        "Initial: green box, kitchen\nFinal: blue box, study\nFinal Answer: study."
+      ]
+    }
+  },
+  "s29": {
+    "q7": {
+      "x": 0,
+      "y": 2,
+      "texts": [
+        "Initial: blue box, study\nFinal: red box, kitchen\nFinal Answer: study.",
+        "Initial: black box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 0,
+      "y": 2,
+      "texts": [
+        "Initial: blue box, study.\nFinal: red box, kitchen.\nFinal Answer: study.",
+        "Initial: blue box, study.\nFinal: red box, kitchen.\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s30": {
+    "q7": {
+      "x": 3,
+      "y": 2,
+      "texts": [
+        "Initial: green box, bedroom\nFinal: red box, kitchen\nFinal Answer: bedroom.",
+        "Initial: black box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 2,
+      "texts": [
+        "Initial: green box, bedroom.\nFinal: red box, kitchen.\nFinal Answer: bedroom.",
+        "Initial: green box, bedroom.\nFinal: red box, kitchen.\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s31": {
+    "q7": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: black box, hall\nFinal: red box, kitchen\nFinal Answer: hall.",
+        "Initial: black box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: black box, hall.\nFinal: red box, kitchen.\nFinal Answer: hall.",
+        "Initial: black box, hall.\nFinal: red box, kitchen.\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s32": {
+    "q7": {
+      "x": 2,
+      "y": 0,
+      "texts": [
+        "Initial: blue box, kitchen\nFinal: green box, study\nFinal Answer: kitchen.",
+        "Initial: blue box, kitchen\nFinal: green box, study\nFinal Answer: study."
+      ]
+    },
+    "tulu": {
+      "x": 2,
+      "y": 0,
+      "texts": [
+        "Initial: blue box, kitchen.\nFinal: green box, study.\nFinal Answer: kitchen.",
+        "Initial: blue box, kitchen\nFinal: green box, study\nFinal Answer: study."
+      ]
+    }
+  },
+  "s33": {
+    "q7": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: red box, bedroom\nFinal: green box, hall\nFinal Answer: bedroom.",
+        "Initial: brown book, study\nInitial: old watch, red box\nInitial: toy car, blue box\nFinal: old watch, green box\nFinal Answer: hall."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: red box, bedroom.\nFinal: green box, hall.\nFinal Answer: bedroom.",
+        "Initial: red box, bedroom.\nFinal: green box, hall.\nFinal Answer: hall."
+      ]
+    }
+  },
+  "s34": {
+    "q7": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: green box, bedroom\nFinal: black box, hall\nFinal Answer: bedroom.",
+        "Initial: green box, bedroom\nFinal: black box, hall\nFinal Answer: hall."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: green box, bedroom.\nFinal: black box, hall.\nFinal Answer: bedroom.",
+        "Initial: green box, bedroom\nFinal: black box, hall\nFinal Answer: hall"
+      ]
+    }
+  },
+  "s35": {
+    "q7": {
+      "x": 3,
+      "y": null,
+      "texts": [
+        "Initial: green box, bedroom\nFinal: black box, hall\nFinal Answer: bedroom.",
+        "Initial: red box, study and Final: black box, hall. Final Answer: hall."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: green box, bedroom.\nFinal: black box, hall.\nFinal Answer: bedroom.",
+        "Initial: green box, bedroom\nFinal: black box, hall\nFinal Answer: hall"
+      ]
+    }
+  },
+  "s36": {
+    "q7": {
+      "x": 3,
+      "y": 3,
+      "texts": [
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: bedroom.",
+        "Initial: green box, hall and Final: black box, bedroom\nFinal Answer: bedroom."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 3,
+      "texts": [
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: hall.",
+        "Initial: toy car, hall\nFinal: toy car, bedroom\nFinal Answer: bedroom."
+      ]
+    }
+  },
+  "s37": {
+    "q7": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: blue box, bedroom\nFinal: red box, hall\nFinal Answer: bedroom.",
+        "Initial: blue box, bedroom and Final: green box, kitchen and Final: red box, hall\nFinal Answer: hall."
+      ]
+    },
+    "tulu": {
+      "x": 3,
+      "y": 1,
+      "texts": [
+        "Initial: blue box, bedroom.\nFinal: red box, hall.\nFinal Answer: bedroom.",
+        "Initial: blue box, bedroom.\nFinal: red box, hall.\nFinal Answer: hall."
+      ]
+    }
+  },
+  "s38": {
+    "q7": {
+      "x": 1,
+      "y": null,
+      "texts": [
+        "Initial: black box, study\nFinal: red box, hall\nFinal Answer: hall.",
+        "Initial: black box, study and Final: green box, kitchen\nFinal Answer: red box."
+      ]
+    },
+    "tulu": {
+      "x": 0,
+      "y": 1,
+      "texts": [
+        "Initial: black box, study.\nFinal: red box, hall.\nFinal Answer: study.",
+        "Initial: black box, study.\nFinal: red box, hall.\nFinal Answer: hall."
+      ]
+    }
+  },
+  "s39": {
+    "q7": {
+      "x": 2,
+      "y": 2,
+      "texts": [
+        "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen.",
+        "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: green box, hall.\nFinal: red box, kitchen.\nFinal Answer: hall.",
+        "Initial: green box, hall.\nFinal: red box, kitchen.\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s40": {
+    "q7": {
+      "x": 2,
+      "y": null,
+      "texts": [
+        "Initial: green box, hall\nFinal: red box, kitchen\nFinal Answer: kitchen.",
+        "Initial: toy car, hall\nFinal: toy car, red box\nFinal Answer: red box."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 2,
+      "texts": [
+        "Initial: green box, hall.\nFinal: red box, kitchen.\nFinal Answer: hall.",
+        "Initial: toy car, hall\nFinal: toy car, kitchen\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s41": {
+    "q7": {
+      "x": 2,
+      "y": null,
+      "texts": [
+        "Initial: blue box, study\nFinal: red box, kitchen\nFinal Answer: kitchen.",
+        "Initial: blue box, study and Final: green box, bedroom. Now Answer: kitchen."
+      ]
+    },
+    "tulu": {
+      "x": 0,
+      "y": 2,
+      "texts": [
+        "Initial: blue box, study.\nFinal: red box, kitchen.\nFinal Answer: study.",
+        "Initial: blue box, study\nFinal: red box, kitchen\nFinal Answer: kitchen."
+      ]
+    }
+  },
+  "s42": {
+    "q7": {
+      "x": 3,
+      "y": 3,
+      "texts": [
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: bedroom.",
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: bedroom."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 3,
+      "texts": [
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: hall.",
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: bedroom."
+      ]
+    }
+  },
+  "s43": {
+    "q7": {
+      "x": 3,
+      "y": 3,
+      "texts": [
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: bedroom.",
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: bedroom."
+      ]
+    },
+    "tulu": {
+      "x": 1,
+      "y": 3,
+      "texts": [
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: hall.",
+        "Initial: green box, hall\nFinal: black box, bedroom\nFinal Answer: bedroom."
+      ]
+    }
+  },
+  "s44": {
+    "q7": {
+      "x": 3,
+      "y": 3,
+      "texts": [
+        "Initial: red box, kitchen\nFinal: black box, bedroom\nFinal Answer: bedroom.",
+        "Initial: red box, kitchen\nFinal: black box, bedroom\nFinal Answer: bedroom."
+      ]
+    },
+    "tulu": {
+      "x": 2,
+      "y": 3,
+      "texts": [
+        "Initial: red box, kitchen.\nFinal: black box, bedroom.\nFinal Answer: kitchen.",
+        "Initial: toy car, red box, kitchen.\nFinal: toy car, black box, bedroom.\nFinal Answer: bedroom."
+      ]
+    }
+  }
+}

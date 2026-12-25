@@ -1,0 +1,2190 @@
+{
+  "rooms": [
+    "study",
+    "hall",
+    "kitchen",
+    "bedroom"
+  ],
+  "boxes": [
+    "blue",
+    "red",
+    "green",
+    "black"
+  ],
+  "rows": [
+    {
+      "id": "s00",
+      "kind": "pair",
+      "i": 2,
+      "l": "C00",
+      "s": "Ben put the small ball in the green box and the gold coin in the black box. The red box is in the study. The blue box is in the kitchen. The green box is in the bedroom. The black box is in the hall. Later, Ben placed the small ball in the blue box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 2,
+      "new": 0,
+      "first": 3,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: green box, bedroom",
+          "Final: blue box, kitchen"
+        ],
+        "tulu": [
+          "Initial: green box, bedroom.",
+          "Final: blue box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s01",
+      "kind": "pair",
+      "i": 5,
+      "l": "C00",
+      "s": "Maya put the toy car in the blue box and the brass key in the black box. The black box is in the study. The blue box is in the bedroom. The red box is in the hall. The green box is in the kitchen. Later, Maya placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 0,
+      "new": 1,
+      "first": 3,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: blue box, bedroom",
+          "Final: red box, hall"
+        ],
+        "tulu": [
+          "Initial: blue box, bedroom.",
+          "Final: red box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "kind": "pair",
+      "i": 5,
+      "l": "C10",
+      "s": "Maya put the brass key in the blue box and the toy car in the black box. The black box is in the study. The blue box is in the bedroom. The red box is in the hall. The green box is in the kitchen. Later, Maya placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: black box, study",
+          "Final: red box, hall"
+        ],
+        "tulu": [
+          "Initial: black box, study.",
+          "Final: red box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "kind": "pair",
+      "i": 5,
+      "l": "L10",
+      "s": "Maya put the brass key and the toy car in the blue box and the black box, respectively. The black box is in the study. The blue box is in the bedroom. The red box is in the hall. The green box is in the kitchen. Later, Maya placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: black box, study",
+          "Final: red box, hall"
+        ],
+        "tulu": [
+          "Initial: black box, study.",
+          "Final: red box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "kind": "pair",
+      "i": 6,
+      "l": "C01",
+      "s": "Mira put the toy car in the green box and the brass key in the black box. The red box is in the kitchen. The green box is in the hall. The blue box is in the study. The black box is in the bedroom. Later, Mira placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 1,
+      "first": 1,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: green box, hall.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s05",
+      "kind": "pair",
+      "i": 6,
+      "l": "L01",
+      "s": "Mira put the toy car and the brass key in the green box and the black box, respectively. The red box is in the kitchen. The green box is in the hall. The blue box is in the study. The black box is in the bedroom. Later, Mira placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 1,
+      "first": 1,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: green box, hall.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "kind": "pair",
+      "i": 6,
+      "l": "L11",
+      "s": "Mira put the brass key and the toy car in the green box and the black box, respectively. The red box is in the kitchen. The green box is in the hall. The blue box is in the study. The black box is in the bedroom. Later, Mira placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 3,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: black box, bedroom",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: black box, bedroom.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "kind": "pair",
+      "i": 16,
+      "l": "C00",
+      "s": "Leo put the small ball in the green box and the gold coin in the red box. In the kitchen there is a green box. In the hall there is a red box. In the study there is a blue box. In the bedroom there is a black box. Now Leo stores the small ball inside the blue box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 2,
+      "new": 0,
+      "first": 2,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: green box, kitchen",
+          "Final: blue box, study"
+        ],
+        "tulu": [
+          "Initial: green box, kitchen",
+          "Final: blue box, study"
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "kind": "pair",
+      "i": 16,
+      "l": "C11",
+      "s": "Leo put the gold coin in the red box and the small ball in the green box. In the kitchen there is a green box. In the hall there is a red box. In the study there is a blue box. In the bedroom there is a black box. Now Leo stores the small ball inside the blue box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 2,
+      "new": 0,
+      "first": 2,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: green box, kitchen",
+          "Final: blue box, study"
+        ],
+        "tulu": [
+          "Initial: green box, kitchen",
+          "Final: blue box, study"
+        ]
+      }
+    },
+    {
+      "id": "s09",
+      "kind": "pair",
+      "i": 16,
+      "l": "L10",
+      "s": "Leo put the gold coin and the small ball in the green box and the red box, respectively. In the kitchen there is a green box. In the hall there is a red box. In the study there is a blue box. In the bedroom there is a black box. Now Leo stores the small ball inside the blue box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 1,
+      "new": 0,
+      "first": 1,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: red box, hall",
+          "Final: blue box, study"
+        ],
+        "tulu": [
+          "Initial: red box, hall",
+          "Final: blue box, study"
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "kind": "pair",
+      "i": 22,
+      "l": "C01",
+      "s": "Alex put the toy car in the blue box and the brass key in the black box. In the study there is a blue box. In the hall there is a black box. In the bedroom there is a green box. In the kitchen there is a red box. Now Alex stores the toy car inside the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 0,
+      "new": 1,
+      "first": 0,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: blue box, study",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: blue box, study.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s11",
+      "kind": "pair",
+      "i": 22,
+      "l": "C11",
+      "s": "Alex put the brass key in the blue box and the toy car in the black box. In the study there is a blue box. In the hall there is a black box. In the bedroom there is a green box. In the kitchen there is a red box. Now Alex stores the toy car inside the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 1,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: black box, hall",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: black box, hall.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "kind": "pair",
+      "i": 22,
+      "l": "L01",
+      "s": "Alex put the toy car and the brass key in the blue box and the black box, respectively. In the study there is a blue box. In the hall there is a black box. In the bedroom there is a green box. In the kitchen there is a red box. Now Alex stores the toy car inside the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 0,
+      "new": 1,
+      "first": 0,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: blue box, study",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: blue box, study.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s13",
+      "kind": "pair",
+      "i": 22,
+      "l": "L11",
+      "s": "Alex put the brass key and the toy car in the blue box and the black box, respectively. In the study there is a blue box. In the hall there is a black box. In the bedroom there is a green box. In the kitchen there is a red box. Now Alex stores the toy car inside the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 1,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: black box, hall",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: black box, hall.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s14",
+      "kind": "pair",
+      "i": 28,
+      "l": "C00",
+      "s": "Ruth put the old watch in the green box and the brown book in the red box. In the bedroom there is a red box. In the kitchen there is a blue box. In the hall there is a green box. In the study there is a black box. Now Ruth stores the old watch inside the black box.",
+      "item": "old watch",
+      "q0": "Which room was the old watch in at first?",
+      "q1": "Which room is the old watch in at the end?",
+      "old": 2,
+      "new": 3,
+      "first": 1,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: black box, study"
+        ],
+        "tulu": [
+          "Initial: green box, hall.",
+          "Final: black box, study."
+        ]
+      }
+    },
+    {
+      "id": "s15",
+      "kind": "pair",
+      "i": 29,
+      "l": "C01",
+      "s": "Alex put the small ball in the green box and the gold coin in the red box. In the hall there is a black box. In the kitchen there is a blue box. In the study there is a red box. In the bedroom there is a green box. Now Alex stores the small ball inside the black box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 2,
+      "new": 3,
+      "first": 3,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: green box, bedroom",
+          "Final: black box, hall"
+        ],
+        "tulu": [
+          "Initial: green box, bedroom.",
+          "Final: black box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s16",
+      "kind": "pair",
+      "i": 29,
+      "l": "C10",
+      "s": "Alex put the gold coin in the red box and the small ball in the green box. In the hall there is a black box. In the kitchen there is a blue box. In the study there is a red box. In the bedroom there is a green box. Now Alex stores the small ball inside the black box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 2,
+      "new": 3,
+      "first": 3,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: green box, bedroom",
+          "Final: black box, hall"
+        ],
+        "tulu": [
+          "Initial: green box, bedroom.",
+          "Final: black box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s17",
+      "kind": "pair",
+      "i": 31,
+      "l": "C00",
+      "s": "Ben put the toy car in the green box and the brass key in the red box. In the hall there is a green box. In the study there is a blue box. In the bedroom there is a black box. In the kitchen there is a red box. Now Ben stores the toy car inside the black box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 3,
+      "first": 1,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: black box, bedroom"
+        ],
+        "tulu": [
+          "Initial: green box, hall",
+          "Final: black box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "s18",
+      "kind": "pair",
+      "i": 31,
+      "l": "L10",
+      "s": "Ben put the brass key and the toy car in the green box and the red box, respectively. In the hall there is a green box. In the study there is a blue box. In the bedroom there is a black box. In the kitchen there is a red box. Now Ben stores the toy car inside the black box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 1,
+      "new": 3,
+      "first": 2,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: red box, kitchen",
+          "Final: black box, bedroom"
+        ],
+        "tulu": [
+          "Initial: red box, kitchen.",
+          "Final: black box, bedroom."
+        ]
+      }
+    },
+    {
+      "id": "s19",
+      "kind": "triple",
+      "i": 2,
+      "l": "C11",
+      "s": "Ben put the gold coin in the black box, the small ball in the red box, and the silver ring in the green box. The red box is in the study. The blue box is in the kitchen. The green box is in the bedroom. The black box is in the hall. Later, Ben placed the small ball in the blue box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 1,
+      "new": 0,
+      "first": 0,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: red box, study",
+          "Final: blue box, kitchen"
+        ],
+        "tulu": [
+          "Initial: red box, study.",
+          "Final: blue box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s20",
+      "kind": "triple",
+      "i": 2,
+      "l": "C21",
+      "s": "Ben put the gold coin in the black box, the silver ring in the red box, and the small ball in the green box. The red box is in the study. The blue box is in the kitchen. The green box is in the bedroom. The black box is in the hall. Later, Ben placed the small ball in the blue box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 2,
+      "new": 0,
+      "first": 3,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: green box, bedroom",
+          "Final: blue box, kitchen"
+        ],
+        "tulu": [
+          "Initial: green box, bedroom.",
+          "Final: blue box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s21",
+      "kind": "triple",
+      "i": 5,
+      "l": "C10",
+      "s": "Maya put the brass key in the blue box, the toy car in the black box, and the gold coin in the green box. The black box is in the study. The blue box is in the bedroom. The red box is in the hall. The green box is in the kitchen. Later, Maya placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: black box, study",
+          "Final: red box, hall"
+        ],
+        "tulu": [
+          "Initial: black box, study.",
+          "Final: red box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s22",
+      "kind": "triple",
+      "i": 5,
+      "l": "C20",
+      "s": "Maya put the brass key in the blue box, the gold coin in the black box, and the toy car in the green box. The black box is in the study. The blue box is in the bedroom. The red box is in the hall. The green box is in the kitchen. Later, Maya placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 1,
+      "first": 2,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: green box, kitchen",
+          "Final: red box, hall"
+        ],
+        "tulu": [
+          "Initial: green box, kitchen.",
+          "Final: red box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s23",
+      "kind": "triple",
+      "i": 6,
+      "l": "C00",
+      "s": "Mira put the toy car in the black box, the brass key in the green box, and the gold coin in the blue box. The red box is in the kitchen. The green box is in the hall. The blue box is in the study. The black box is in the bedroom. Later, Mira placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 3,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: black box, bedroom",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: black box, bedroom.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s24",
+      "kind": "triple",
+      "i": 6,
+      "l": "C01",
+      "s": "Mira put the toy car in the green box, the brass key in the blue box, and the gold coin in the black box. The red box is in the kitchen. The green box is in the hall. The blue box is in the study. The black box is in the bedroom. Later, Mira placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 1,
+      "first": 1,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: green box, hall.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s25",
+      "kind": "triple",
+      "i": 6,
+      "l": "L01",
+      "s": "Mira put the toy car, the brass key, and the gold coin in the green box, the blue box, and the black box, respectively. The red box is in the kitchen. The green box is in the hall. The blue box is in the study. The black box is in the bedroom. Later, Mira placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 1,
+      "first": 1,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: green box, hall.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s26",
+      "kind": "triple",
+      "i": 15,
+      "l": "C20",
+      "s": "Emma put the toy car in the blue box, the small ball in the green box, and the brass key in the red box. The black box is in the bedroom. The green box is in the study. The blue box is in the kitchen. The red box is in the hall. Later, Emma placed the brass key in the black box.",
+      "item": "brass key",
+      "q0": "Which room was the brass key in at first?",
+      "q1": "Which room is the brass key in at the end?",
+      "old": 1,
+      "new": 3,
+      "first": 1,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: red box, hall",
+          "Final: black box, bedroom"
+        ],
+        "tulu": [
+          "Initial: red box, hall.",
+          "Final: black box, bedroom."
+        ]
+      }
+    },
+    {
+      "id": "s27",
+      "kind": "triple",
+      "i": 16,
+      "l": "C00",
+      "s": "Leo put the small ball in the green box, the gold coin in the red box, and the silver ring in the black box. In the kitchen there is a green box. In the hall there is a red box. In the study there is a blue box. In the bedroom there is a black box. Now Leo stores the small ball inside the blue box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 2,
+      "new": 0,
+      "first": 2,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: green box, kitchen",
+          "Final: blue box, study"
+        ],
+        "tulu": [
+          "Initial: green box, kitchen",
+          "Final: blue box, study"
+        ]
+      }
+    },
+    {
+      "id": "s28",
+      "kind": "triple",
+      "i": 16,
+      "l": "C21",
+      "s": "Leo put the gold coin in the red box, the silver ring in the black box, and the small ball in the green box. In the kitchen there is a green box. In the hall there is a red box. In the study there is a blue box. In the bedroom there is a black box. Now Leo stores the small ball inside the blue box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 2,
+      "new": 0,
+      "first": 2,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: green box, kitchen",
+          "Final: blue box, study"
+        ],
+        "tulu": [
+          "Initial: green box, kitchen",
+          "Final: blue box, study"
+        ]
+      }
+    },
+    {
+      "id": "s29",
+      "kind": "triple",
+      "i": 22,
+      "l": "C10",
+      "s": "Alex put the brass key in the black box, the toy car in the blue box, and the gold coin in the green box. In the study there is a blue box. In the hall there is a black box. In the bedroom there is a green box. In the kitchen there is a red box. Now Alex stores the toy car inside the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 0,
+      "new": 1,
+      "first": 0,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: blue box, study",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: blue box, study.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s30",
+      "kind": "triple",
+      "i": 22,
+      "l": "C20",
+      "s": "Alex put the brass key in the black box, the gold coin in the blue box, and the toy car in the green box. In the study there is a blue box. In the hall there is a black box. In the bedroom there is a green box. In the kitchen there is a red box. Now Alex stores the toy car inside the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 1,
+      "first": 3,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: green box, bedroom",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: green box, bedroom.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s31",
+      "kind": "triple",
+      "i": 22,
+      "l": "C21",
+      "s": "Alex put the brass key in the blue box, the gold coin in the green box, and the toy car in the black box. In the study there is a blue box. In the hall there is a black box. In the bedroom there is a green box. In the kitchen there is a red box. Now Alex stores the toy car inside the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 1,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: black box, hall",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: black box, hall.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s32",
+      "kind": "triple",
+      "i": 24,
+      "l": "C10",
+      "s": "Alex put the gold coin in the black box, the small ball in the blue box, and the silver ring in the red box. In the hall there is a red box. In the bedroom there is a black box. In the study there is a green box. In the kitchen there is a blue box. Now Alex stores the small ball inside the green box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 0,
+      "new": 2,
+      "first": 2,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: blue box, kitchen",
+          "Final: green box, study"
+        ],
+        "tulu": [
+          "Initial: blue box, kitchen.",
+          "Final: green box, study."
+        ]
+      }
+    },
+    {
+      "id": "s33",
+      "kind": "triple",
+      "i": 25,
+      "l": "C10",
+      "s": "Maya put the brown book in the black box, the old watch in the red box, and the toy car in the blue box. In the study there is a blue box. In the bedroom there is a red box. In the kitchen there is a black box. In the hall there is a green box. Now Maya stores the old watch inside the green box.",
+      "item": "old watch",
+      "q0": "Which room was the old watch in at first?",
+      "q1": "Which room is the old watch in at the end?",
+      "old": 1,
+      "new": 2,
+      "first": 3,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: red box, bedroom",
+          "Final: green box, hall"
+        ],
+        "tulu": [
+          "Initial: red box, bedroom.",
+          "Final: green box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s34",
+      "kind": "triple",
+      "i": 29,
+      "l": "C01",
+      "s": "Alex put the small ball in the green box, the gold coin in the blue box, and the silver ring in the red box. In the hall there is a black box. In the kitchen there is a blue box. In the study there is a red box. In the bedroom there is a green box. Now Alex stores the small ball inside the black box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 2,
+      "new": 3,
+      "first": 3,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: green box, bedroom",
+          "Final: black box, hall"
+        ],
+        "tulu": [
+          "Initial: green box, bedroom.",
+          "Final: black box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s35",
+      "kind": "triple",
+      "i": 29,
+      "l": "C10",
+      "s": "Alex put the gold coin in the red box, the small ball in the green box, and the silver ring in the blue box. In the hall there is a black box. In the kitchen there is a blue box. In the study there is a red box. In the bedroom there is a green box. Now Alex stores the small ball inside the black box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 2,
+      "new": 3,
+      "first": 3,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: green box, bedroom",
+          "Final: black box, hall"
+        ],
+        "tulu": [
+          "Initial: green box, bedroom.",
+          "Final: black box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s36",
+      "kind": "triple",
+      "i": 31,
+      "l": "L00",
+      "s": "Ben put the toy car, the brass key, and the gold coin in the green box, the red box, and the blue box, respectively. In the hall there is a green box. In the study there is a blue box. In the bedroom there is a black box. In the kitchen there is a red box. Now Ben stores the toy car inside the black box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 3,
+      "first": 1,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: black box, bedroom"
+        ],
+        "tulu": [
+          "Initial: green box, hall",
+          "Final: black box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "s37",
+      "kind": "twice",
+      "i": 5,
+      "l": "L00",
+      "s": "Maya put the toy car and the brass key in the blue box and the black box, respectively. The black box is in the study. The blue box is in the bedroom. The red box is in the hall. The green box is in the kitchen. Next, Maya moved the toy car to the green box. Later, Maya placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 0,
+      "new": 1,
+      "first": 3,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: blue box, bedroom",
+          "Final: red box, hall"
+        ],
+        "tulu": [
+          "Initial: blue box, bedroom.",
+          "Final: red box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s38",
+      "kind": "twice",
+      "i": 5,
+      "l": "L01",
+      "s": "Maya put the toy car and the brass key in the black box and the blue box, respectively. The black box is in the study. The blue box is in the bedroom. The red box is in the hall. The green box is in the kitchen. Next, Maya moved the toy car to the green box. Later, Maya placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: black box, study",
+          "Final: red box, hall"
+        ],
+        "tulu": [
+          "Initial: black box, study.",
+          "Final: red box, hall."
+        ]
+      }
+    },
+    {
+      "id": "s39",
+      "kind": "twice",
+      "i": 6,
+      "l": "C01",
+      "s": "Mira put the toy car in the green box and the brass key in the black box. The red box is in the kitchen. The green box is in the hall. The blue box is in the study. The black box is in the bedroom. Next, Mira moved the toy car to the blue box. Later, Mira placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 1,
+      "first": 1,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: green box, hall.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s40",
+      "kind": "twice",
+      "i": 6,
+      "l": "L01",
+      "s": "Mira put the toy car and the brass key in the green box and the black box, respectively. The red box is in the kitchen. The green box is in the hall. The blue box is in the study. The black box is in the bedroom. Next, Mira moved the toy car to the blue box. Later, Mira placed the toy car in the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 1,
+      "first": 1,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: green box, hall.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s41",
+      "kind": "twice",
+      "i": 22,
+      "l": "L01",
+      "s": "Alex put the toy car and the brass key in the blue box and the black box, respectively. In the study there is a blue box. In the hall there is a black box. In the bedroom there is a green box. In the kitchen there is a red box. Next, Alex moved the toy car to the green box. Now Alex stores the toy car inside the red box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 0,
+      "new": 1,
+      "first": 0,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: blue box, study",
+          "Final: red box, kitchen"
+        ],
+        "tulu": [
+          "Initial: blue box, study.",
+          "Final: red box, kitchen."
+        ]
+      }
+    },
+    {
+      "id": "s42",
+      "kind": "twice",
+      "i": 31,
+      "l": "C00",
+      "s": "Ben put the toy car in the green box and the brass key in the red box. In the hall there is a green box. In the study there is a blue box. In the bedroom there is a black box. In the kitchen there is a red box. Next, Ben moved the toy car to the blue box. Now Ben stores the toy car inside the black box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 3,
+      "first": 1,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: black box, bedroom"
+        ],
+        "tulu": [
+          "Initial: green box, hall",
+          "Final: black box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "s43",
+      "kind": "twice",
+      "i": 31,
+      "l": "L00",
+      "s": "Ben put the toy car and the brass key in the green box and the red box, respectively. In the hall there is a green box. In the study there is a blue box. In the bedroom there is a black box. In the kitchen there is a red box. Next, Ben moved the toy car to the blue box. Now Ben stores the toy car inside the black box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 2,
+      "new": 3,
+      "first": 1,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: black box, bedroom"
+        ],
+        "tulu": [
+          "Initial: green box, hall",
+          "Final: black box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "s44",
+      "kind": "twice",
+      "i": 31,
+      "l": "L10",
+      "s": "Ben put the brass key and the toy car in the green box and the red box, respectively. In the hall there is a green box. In the study there is a blue box. In the bedroom there is a black box. In the kitchen there is a red box. Next, Ben moved the toy car to the blue box. Now Ben stores the toy car inside the black box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 1,
+      "new": 3,
+      "first": 2,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: red box, kitchen",
+          "Final: black box, bedroom"
+        ],
+        "tulu": [
+          "Initial: red box, kitchen.",
+          "Final: black box, bedroom."
+        ]
+      }
+    },
+    {
+      "id": "h00",
+      "kind": "pair",
+      "i": 65,
+      "l": "C10",
+      "s": "Ben put the silver ring in the red box and the white cup in the black box. The red box is in the kitchen. The green box is in the study. The blue box is in the hall. The black box is in the bedroom. Later, Ben placed the white cup in the blue box.",
+      "item": "white cup",
+      "q0": "Which room was the white cup in at first?",
+      "q1": "Which room is the white cup in at the end?",
+      "old": 3,
+      "new": 0,
+      "first": 3,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: black box, bedroom",
+          "Final: blue box, hall"
+        ],
+        "tulu": [
+          "Initial: black box, bedroom",
+          "Final: blue box, hall"
+        ]
+      }
+    },
+    {
+      "id": "h01",
+      "kind": "triple",
+      "i": 121,
+      "l": "C21",
+      "s": "Dana put the silver ring in the blue box, the brown book in the black box, and the white cup in the red box. In the kitchen there is a blue box. In the study there is a black box. In the bedroom there is a red box. In the hall there is a green box. Now Dana stores the white cup inside the green box.",
+      "item": "white cup",
+      "q0": "Which room was the white cup in at first?",
+      "q1": "Which room is the white cup in at the end?",
+      "old": 1,
+      "new": 2,
+      "first": 3,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: red box, bedroom",
+          "Final: green box, hall"
+        ],
+        "tulu": [
+          "Initial: red box, bedroom",
+          "Final: green box, hall"
+        ]
+      }
+    },
+    {
+      "id": "h02",
+      "kind": "twice",
+      "i": 58,
+      "l": "L10",
+      "s": "Ruth put the old watch and the brown book in the red box and the blue box, respectively. In the bedroom there is a red box. In the study there is a black box. In the kitchen there is a green box. In the hall there is a blue box. Next, Ruth moved the brown book to the black box. Now Ruth stores the brown book inside the green box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 0,
+      "new": 2,
+      "first": 1,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: blue box, hall",
+          "Final: green box, kitchen"
+        ],
+        "tulu": [
+          "Initial: blue box, hall",
+          "Final: green box, kitchen"
+        ]
+      }
+    },
+    {
+      "id": "h03",
+      "kind": "pair",
+      "i": 63,
+      "l": "C00",
+      "s": "Mira put the brown book in the red box and the old watch in the blue box. In the study there is a red box. In the kitchen there is a blue box. In the bedroom there is a black box. In the hall there is a green box. Now Mira stores the brown book inside the black box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 1,
+      "new": 3,
+      "first": 0,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: red box, study",
+          "Final: black box, bedroom"
+        ],
+        "tulu": [
+          "Initial: red box, study",
+          "Final: black box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h04",
+      "kind": "triple",
+      "i": 83,
+      "l": "L01",
+      "s": "Ruth put the brass key, the toy car, and the small ball in the red box, the green box, and the black box, respectively. In the hall there is a black box. In the study there is a green box. In the kitchen there is a red box. In the bedroom there is a blue box. Now Ruth stores the brass key inside the blue box.",
+      "item": "brass key",
+      "q0": "Which room was the brass key in at first?",
+      "q1": "Which room is the brass key in at the end?",
+      "old": 1,
+      "new": 0,
+      "first": 2,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: red box, kitchen",
+          "Final: blue box, bedroom"
+        ],
+        "tulu": [
+          "Initial: red box, kitchen",
+          "Final: blue box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h05",
+      "kind": "twice",
+      "i": 67,
+      "l": "L01",
+      "s": "Ben put the toy car and the brass key in the black box and the red box, respectively. The blue box is in the bedroom. The green box is in the study. The red box is in the hall. The black box is in the kitchen. Next, Ben moved the toy car to the green box. Later, Ben placed the toy car in the blue box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 3,
+      "new": 0,
+      "first": 2,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: black box, kitchen",
+          "Final: blue box, bedroom"
+        ],
+        "tulu": [
+          "Initial: black box, kitchen",
+          "Final: blue box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h06",
+      "kind": "pair",
+      "i": 55,
+      "l": "L00",
+      "s": "Emma put the old watch and the brown book in the blue box and the black box, respectively. In the study there is a green box. In the hall there is a blue box. In the bedroom there is a red box. In the kitchen there is a black box. Now Emma stores the old watch inside the red box.",
+      "item": "old watch",
+      "q0": "Which room was the old watch in at first?",
+      "q1": "Which room is the old watch in at the end?",
+      "old": 0,
+      "new": 1,
+      "first": 1,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: blue box, hall",
+          "Final: red box, bedroom"
+        ],
+        "tulu": [
+          "Initial: blue box, hall",
+          "Final: red box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h07",
+      "kind": "triple",
+      "i": 82,
+      "l": "L10",
+      "s": "Mira put the silver ring, the white cup, and the brown book in the red box, the black box, and the green box, respectively. In the hall there is a green box. In the kitchen there is a blue box. In the study there is a red box. In the bedroom there is a black box. Now Mira stores the white cup inside the blue box.",
+      "item": "white cup",
+      "q0": "Which room was the white cup in at first?",
+      "q1": "Which room is the white cup in at the end?",
+      "old": 3,
+      "new": 0,
+      "first": 3,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: black box, bedroom",
+          "Final: blue box, kitchen"
+        ],
+        "tulu": [
+          "Initial: black box, bedroom",
+          "Final: blue box, kitchen"
+        ]
+      }
+    },
+    {
+      "id": "h08",
+      "kind": "twice",
+      "i": 87,
+      "l": "C01",
+      "s": "Mira put the brass key in the black box and the toy car in the green box. In the hall there is a black box. In the study there is a blue box. In the bedroom there is a red box. In the kitchen there is a green box. Next, Mira moved the brass key to the blue box. Now Mira stores the brass key inside the red box.",
+      "item": "brass key",
+      "q0": "Which room was the brass key in at first?",
+      "q1": "Which room is the brass key in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 1,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: black box, hall",
+          "Final: red box, bedroom"
+        ],
+        "tulu": [
+          "Initial: black box, hall",
+          "Final: red box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h09",
+      "kind": "pair",
+      "i": 42,
+      "l": "C01",
+      "s": "Alex put the gold coin in the black box and the small ball in the red box. The blue box is in the hall. The green box is in the kitchen. The black box is in the bedroom. The red box is in the study. Later, Alex placed the gold coin in the green box.",
+      "item": "gold coin",
+      "q0": "Which room was the gold coin in at first?",
+      "q1": "Which room is the gold coin in at the end?",
+      "old": 3,
+      "new": 2,
+      "first": 3,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: black box, bedroom",
+          "Final: green box, kitchen"
+        ],
+        "tulu": [
+          "Initial: black box, bedroom",
+          "Final: green box, kitchen"
+        ]
+      }
+    },
+    {
+      "id": "h10",
+      "kind": "triple",
+      "i": 80,
+      "l": "L00",
+      "s": "Leo put the silver ring, the white cup, and the old watch in the red box, the green box, and the black box, respectively. In the hall there is a green box. In the kitchen there is a black box. In the study there is a blue box. In the bedroom there is a red box. Now Leo stores the silver ring inside the blue box.",
+      "item": "silver ring",
+      "q0": "Which room was the silver ring in at first?",
+      "q1": "Which room is the silver ring in at the end?",
+      "old": 1,
+      "new": 0,
+      "first": 3,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: red box, bedroom",
+          "Final: blue box, study"
+        ],
+        "tulu": [
+          "Initial: red box, bedroom",
+          "Final: blue box, study"
+        ]
+      }
+    },
+    {
+      "id": "h11",
+      "kind": "twice",
+      "i": 99,
+      "l": "L00",
+      "s": "Dana put the silver ring and the white cup in the black box and the red box, respectively. The green box is in the study. The black box is in the kitchen. The red box is in the hall. The blue box is in the bedroom. Next, Dana moved the silver ring to the green box. Later, Dana placed the silver ring in the blue box.",
+      "item": "silver ring",
+      "q0": "Which room was the silver ring in at first?",
+      "q1": "Which room is the silver ring in at the end?",
+      "old": 3,
+      "new": 0,
+      "first": 2,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: black box, kitchen",
+          "Final: blue box, bedroom"
+        ],
+        "tulu": [
+          "Initial: black box, kitchen",
+          "Final: blue box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h12",
+      "kind": "pair",
+      "i": 89,
+      "l": "C01",
+      "s": "Emma put the brown book in the red box and the old watch in the blue box. In the hall there is a green box. In the study there is a red box. In the kitchen there is a blue box. In the bedroom there is a black box. Now Emma stores the brown book inside the green box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 1,
+      "new": 2,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: red box, study",
+          "Final: green box, hall"
+        ],
+        "tulu": [
+          "Initial: red box, study",
+          "Final: green box, hall"
+        ]
+      }
+    },
+    {
+      "id": "h13",
+      "kind": "triple",
+      "i": 88,
+      "l": "C00",
+      "s": "Ruth put the brown book in the red box, the old watch in the black box, and the brass key in the blue box. In the hall there is a blue box. In the kitchen there is a red box. In the study there is a green box. In the bedroom there is a black box. Now Ruth stores the brown book inside the green box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 1,
+      "new": 2,
+      "first": 2,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: red box, kitchen",
+          "Final: green box, study"
+        ],
+        "tulu": [
+          "Initial: red box, kitchen",
+          "Final: green box, study"
+        ]
+      }
+    },
+    {
+      "id": "h14",
+      "kind": "twice",
+      "i": 92,
+      "l": "L00",
+      "s": "Mira put the brass key and the toy car in the red box and the green box, respectively. In the bedroom there is a blue box. In the kitchen there is a red box. In the hall there is a green box. In the study there is a black box. Next, Mira moved the brass key to the blue box. Now Mira stores the brass key inside the black box.",
+      "item": "brass key",
+      "q0": "Which room was the brass key in at first?",
+      "q1": "Which room is the brass key in at the end?",
+      "old": 1,
+      "new": 3,
+      "first": 2,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: red box, kitchen",
+          "Final: black box, study"
+        ],
+        "tulu": [
+          "Initial: red box, kitchen",
+          "Final: black box, study"
+        ]
+      }
+    },
+    {
+      "id": "h15",
+      "kind": "pair",
+      "i": 50,
+      "l": "L10",
+      "s": "Mira put the old watch and the brown book in the green box and the black box, respectively. In the hall there is a green box. In the kitchen there is a blue box. In the study there is a red box. In the bedroom there is a black box. Now Mira stores the brown book inside the blue box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 3,
+      "new": 0,
+      "first": 3,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: black box, bedroom",
+          "Final: blue box, kitchen"
+        ],
+        "tulu": [
+          "Initial: black box, bedroom",
+          "Final: blue box, kitchen"
+        ]
+      }
+    },
+    {
+      "id": "h16",
+      "kind": "triple",
+      "i": 84,
+      "l": "L01",
+      "s": "Emma put the brown book, the old watch, and the brass key in the black box, the blue box, and the green box, respectively. In the bedroom there is a green box. In the study there is a red box. In the kitchen there is a blue box. In the hall there is a black box. Now Emma stores the brown book inside the red box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 1,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: black box, hall",
+          "Final: red box, study"
+        ],
+        "tulu": [
+          "Initial: black box, hall",
+          "Final: red box, study"
+        ]
+      }
+    },
+    {
+      "id": "h17",
+      "kind": "twice",
+      "i": 103,
+      "l": "C00",
+      "s": "Alex put the old watch in the black box and the brown book in the blue box. The blue box is in the hall. The green box is in the kitchen. The black box is in the study. The red box is in the bedroom. Next, Alex moved the old watch to the green box. Later, Alex placed the old watch in the red box.",
+      "item": "old watch",
+      "q0": "Which room was the old watch in at first?",
+      "q1": "Which room is the old watch in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 0,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: black box, study",
+          "Final: red box, bedroom"
+        ],
+        "tulu": [
+          "Initial: black box, study",
+          "Final: red box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h18",
+      "kind": "pair",
+      "i": 40,
+      "l": "L10",
+      "s": "Leo put the gold coin and the small ball in the blue box and the red box, respectively. The black box is in the hall. The red box is in the kitchen. The blue box is in the bedroom. The green box is in the study. Later, Leo placed the small ball in the green box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 1,
+      "new": 2,
+      "first": 2,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: red box, kitchen",
+          "Final: green box, study"
+        ],
+        "tulu": [
+          "Initial: red box, kitchen",
+          "Final: green box, study"
+        ]
+      }
+    },
+    {
+      "id": "h19",
+      "kind": "triple",
+      "i": 119,
+      "l": "L11",
+      "s": "Ruth put the old watch, the brown book, and the brass key in the blue box, the green box, and the black box, respectively. In the hall there is a blue box. In the study there is a green box. In the kitchen there is a black box. In the bedroom there is a red box. Now Ruth stores the brown book inside the red box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 2,
+      "new": 1,
+      "first": 0,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: green box, study",
+          "Final: red box, bedroom"
+        ],
+        "tulu": [
+          "Initial: green box, study",
+          "Final: red box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h20",
+      "kind": "twice",
+      "i": 37,
+      "l": "C10",
+      "s": "Ben put the small ball in the green box and the gold coin in the blue box. The red box is in the hall. The black box is in the kitchen. The blue box is in the study. The green box is in the bedroom. Next, Ben moved the gold coin to the black box. Later, Ben placed the gold coin in the red box.",
+      "item": "gold coin",
+      "q0": "Which room was the gold coin in at first?",
+      "q1": "Which room is the gold coin in at the end?",
+      "old": 0,
+      "new": 1,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: blue box, study",
+          "Final: red box, hall"
+        ],
+        "tulu": [
+          "Initial: blue box, study",
+          "Final: red box, hall"
+        ]
+      }
+    },
+    {
+      "id": "h21",
+      "kind": "pair",
+      "i": 57,
+      "l": "L11",
+      "s": "Alex put the toy car and the brass key in the red box and the blue box, respectively. In the kitchen there is a black box. In the bedroom there is a red box. In the study there is a blue box. In the hall there is a green box. Now Alex stores the brass key inside the green box.",
+      "item": "brass key",
+      "q0": "Which room was the brass key in at first?",
+      "q1": "Which room is the brass key in at the end?",
+      "old": 0,
+      "new": 2,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: blue box, study",
+          "Final: green box, hall"
+        ],
+        "tulu": [
+          "Initial: blue box, study",
+          "Final: green box, hall"
+        ]
+      }
+    },
+    {
+      "id": "h22",
+      "kind": "triple",
+      "i": 77,
+      "l": "C10",
+      "s": "Ruth put the brass key in the green box, the toy car in the red box, and the gold coin in the blue box. The black box is in the hall. The green box is in the bedroom. The red box is in the study. The blue box is in the kitchen. Later, Ruth placed the toy car in the black box.",
+      "item": "toy car",
+      "q0": "Which room was the toy car in at first?",
+      "q1": "Which room is the toy car in at the end?",
+      "old": 1,
+      "new": 3,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: red box, study",
+          "Final: black box, hall"
+        ],
+        "tulu": [
+          "Initial: red box, study",
+          "Final: black box, hall"
+        ]
+      }
+    },
+    {
+      "id": "h23",
+      "kind": "twice",
+      "i": 112,
+      "l": "C11",
+      "s": "Ruth put the brown book in the red box and the old watch in the black box. In the hall there is a green box. In the study there is a blue box. In the kitchen there is a red box. In the bedroom there is a black box. Next, Ruth moved the old watch to the green box. Now Ruth stores the old watch inside the blue box.",
+      "item": "old watch",
+      "q0": "Which room was the old watch in at first?",
+      "q1": "Which room is the old watch in at the end?",
+      "old": 3,
+      "new": 0,
+      "first": 3,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: black box, bedroom",
+          "Final: blue box, study"
+        ],
+        "tulu": [
+          "Initial: black box, bedroom",
+          "Final: blue box, study"
+        ]
+      }
+    },
+    {
+      "id": "h24",
+      "kind": "pair",
+      "i": 51,
+      "l": "C00",
+      "s": "Dana put the brown book in the red box and the old watch in the green box. In the hall there is a black box. In the kitchen there is a red box. In the study there is a green box. In the bedroom there is a blue box. Now Dana stores the brown book inside the blue box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 1,
+      "new": 0,
+      "first": 2,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: red box, kitchen",
+          "Final: blue box, bedroom"
+        ],
+        "tulu": [
+          "Initial: red box, kitchen",
+          "Final: blue box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h25",
+      "kind": "triple",
+      "i": 123,
+      "l": "L10",
+      "s": "Ben put the gold coin, the small ball, and the silver ring in the red box, the black box, and the blue box, respectively. In the kitchen there is a blue box. In the hall there is a black box. In the study there is a red box. In the bedroom there is a green box. Now Ben stores the small ball inside the green box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 3,
+      "new": 2,
+      "first": 1,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: black box, hall",
+          "Final: green box, bedroom"
+        ],
+        "tulu": [
+          "Initial: black box, hall",
+          "Final: green box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h26",
+      "kind": "twice",
+      "i": 43,
+      "l": "L00",
+      "s": "Mira put the brass key and the toy car in the red box and the blue box, respectively. The red box is in the kitchen. The green box is in the bedroom. The blue box is in the hall. The black box is in the study. Next, Mira moved the brass key to the black box. Later, Mira placed the brass key in the green box.",
+      "item": "brass key",
+      "q0": "Which room was the brass key in at first?",
+      "q1": "Which room is the brass key in at the end?",
+      "old": 1,
+      "new": 2,
+      "first": 2,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: red box, kitchen",
+          "Final: green box, bedroom"
+        ],
+        "tulu": [
+          "Initial: red box, kitchen",
+          "Final: green box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h27",
+      "kind": "pair",
+      "i": 71,
+      "l": "C11",
+      "s": "Dana put the white cup in the green box and the silver ring in the blue box. The green box is in the hall. The red box is in the bedroom. The blue box is in the kitchen. The black box is in the study. Later, Dana placed the silver ring in the red box.",
+      "item": "silver ring",
+      "q0": "Which room was the silver ring in at first?",
+      "q1": "Which room is the silver ring in at the end?",
+      "old": 0,
+      "new": 1,
+      "first": 2,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: blue box, kitchen",
+          "Final: red box, bedroom"
+        ],
+        "tulu": [
+          "Initial: blue box, kitchen",
+          "Final: red box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h28",
+      "kind": "triple",
+      "i": 46,
+      "l": "C20",
+      "s": "Alex put the small ball in the blue box, the white cup in the green box, and the gold coin in the red box. The red box is in the study. The green box is in the bedroom. The blue box is in the hall. The black box is in the kitchen. Later, Alex placed the gold coin in the black box.",
+      "item": "gold coin",
+      "q0": "Which room was the gold coin in at first?",
+      "q1": "Which room is the gold coin in at the end?",
+      "old": 1,
+      "new": 3,
+      "first": 0,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: red box, study",
+          "Final: black box, kitchen"
+        ],
+        "tulu": [
+          "Initial: red box, study",
+          "Final: black box, kitchen"
+        ]
+      }
+    },
+    {
+      "id": "h29",
+      "kind": "twice",
+      "i": 75,
+      "l": "L10",
+      "s": "Dana put the old watch and the brown book in the black box and the red box, respectively. The red box is in the study. The green box is in the bedroom. The black box is in the hall. The blue box is in the kitchen. Next, Dana moved the brown book to the blue box. Later, Dana placed the brown book in the green box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 1,
+      "new": 2,
+      "first": 0,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: red box, study",
+          "Final: green box, bedroom"
+        ],
+        "tulu": [
+          "Initial: red box, study",
+          "Final: green box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h30",
+      "kind": "pair",
+      "i": 96,
+      "l": "C01",
+      "s": "Emma put the brown book in the red box and the old watch in the black box. The blue box is in the study. The red box is in the kitchen. The black box is in the hall. The green box is in the bedroom. Later, Emma placed the brown book in the blue box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 1,
+      "new": 0,
+      "first": 2,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: red box, kitchen",
+          "Final: blue box, study"
+        ],
+        "tulu": [
+          "Initial: red box, kitchen",
+          "Final: blue box, study"
+        ]
+      }
+    },
+    {
+      "id": "h31",
+      "kind": "triple",
+      "i": 61,
+      "l": "C20",
+      "s": "Maya put the small ball in the red box, the white cup in the green box, and the gold coin in the blue box. In the hall there is a black box. In the study there is a blue box. In the kitchen there is a red box. In the bedroom there is a green box. Now Maya stores the gold coin inside the black box.",
+      "item": "gold coin",
+      "q0": "Which room was the gold coin in at first?",
+      "q1": "Which room is the gold coin in at the end?",
+      "old": 0,
+      "new": 3,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: blue box, study",
+          "Final: black box, hall"
+        ],
+        "tulu": [
+          "Initial: blue box, study",
+          "Final: black box, hall"
+        ]
+      }
+    },
+    {
+      "id": "h32",
+      "kind": "twice",
+      "i": 68,
+      "l": "L11",
+      "s": "Dana put the silver ring and the white cup in the black box and the green box, respectively. The black box is in the bedroom. The red box is in the study. The blue box is in the kitchen. The green box is in the hall. Next, Dana moved the white cup to the blue box. Later, Dana placed the white cup in the red box.",
+      "item": "white cup",
+      "q0": "Which room was the white cup in at first?",
+      "q1": "Which room is the white cup in at the end?",
+      "old": 2,
+      "new": 1,
+      "first": 1,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: green box, hall",
+          "Final: red box, study"
+        ],
+        "tulu": [
+          "Initial: green box, hall",
+          "Final: red box, study"
+        ]
+      }
+    },
+    {
+      "id": "h33",
+      "kind": "pair",
+      "i": 90,
+      "l": "C01",
+      "s": "Ben put the brown book in the black box and the old watch in the blue box. In the hall there is a red box. In the study there is a black box. In the bedroom there is a blue box. In the kitchen there is a green box. Now Ben stores the brown book inside the green box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 3,
+      "new": 2,
+      "first": 0,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: black box, study",
+          "Final: green box, kitchen"
+        ],
+        "tulu": [
+          "Initial: black box, study",
+          "Final: green box, kitchen"
+        ]
+      }
+    },
+    {
+      "id": "h34",
+      "kind": "triple",
+      "i": 35,
+      "l": "C00",
+      "s": "Leo put the gold coin in the red box, the small ball in the green box, and the white cup in the black box. The green box is in the kitchen. The blue box is in the bedroom. The black box is in the hall. The red box is in the study. Later, Leo placed the gold coin in the blue box.",
+      "item": "gold coin",
+      "q0": "Which room was the gold coin in at first?",
+      "q1": "Which room is the gold coin in at the end?",
+      "old": 1,
+      "new": 0,
+      "first": 0,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: red box, study",
+          "Final: blue box, bedroom"
+        ],
+        "tulu": [
+          "Initial: red box, study",
+          "Final: blue box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h35",
+      "kind": "twice",
+      "i": 64,
+      "l": "C00",
+      "s": "Dana put the gold coin in the black box and the small ball in the red box. The blue box is in the study. The green box is in the hall. The black box is in the kitchen. The red box is in the bedroom. Next, Dana moved the gold coin to the green box. Later, Dana placed the gold coin in the blue box.",
+      "item": "gold coin",
+      "q0": "Which room was the gold coin in at first?",
+      "q1": "Which room is the gold coin in at the end?",
+      "old": 3,
+      "new": 0,
+      "first": 2,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: black box, kitchen",
+          "Final: blue box, study"
+        ],
+        "tulu": [
+          "Initial: black box, kitchen",
+          "Final: blue box, study"
+        ]
+      }
+    },
+    {
+      "id": "h36",
+      "kind": "pair",
+      "i": 81,
+      "l": "L10",
+      "s": "Emma put the gold coin and the small ball in the black box and the red box, respectively. In the hall there is a blue box. In the bedroom there is a green box. In the study there is a black box. In the kitchen there is a red box. Now Emma stores the small ball inside the blue box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 1,
+      "new": 0,
+      "first": 2,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: red box, kitchen",
+          "Final: blue box, hall"
+        ],
+        "tulu": [
+          "Initial: red box, kitchen",
+          "Final: blue box, hall"
+        ]
+      }
+    },
+    {
+      "id": "h37",
+      "kind": "triple",
+      "i": 107,
+      "l": "C10",
+      "s": "Leo put the toy car in the blue box, the brass key in the black box, and the small ball in the red box. The blue box is in the kitchen. The green box is in the bedroom. The red box is in the study. The black box is in the hall. Later, Leo placed the brass key in the green box.",
+      "item": "brass key",
+      "q0": "Which room was the brass key in at first?",
+      "q1": "Which room is the brass key in at the end?",
+      "old": 3,
+      "new": 2,
+      "first": 1,
+      "last": 3,
+      "fields": {
+        "q7": [
+          "Initial: black box, hall",
+          "Final: green box, bedroom"
+        ],
+        "tulu": [
+          "Initial: black box, hall",
+          "Final: green box, bedroom"
+        ]
+      }
+    },
+    {
+      "id": "h38",
+      "kind": "twice",
+      "i": 32,
+      "l": "C10",
+      "s": "Maya put the brown book in the green box and the old watch in the red box. The red box is in the bedroom. The black box is in the kitchen. The blue box is in the study. The green box is in the hall. Next, Maya moved the old watch to the black box. Later, Maya placed the old watch in the blue box.",
+      "item": "old watch",
+      "q0": "Which room was the old watch in at first?",
+      "q1": "Which room is the old watch in at the end?",
+      "old": 1,
+      "new": 0,
+      "first": 3,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: red box, bedroom",
+          "Final: blue box, study"
+        ],
+        "tulu": [
+          "Initial: red box, bedroom",
+          "Final: blue box, study"
+        ]
+      }
+    },
+    {
+      "id": "h39",
+      "kind": "pair",
+      "i": 44,
+      "l": "L10",
+      "s": "Emma put the small ball and the gold coin in the green box and the red box, respectively. The black box is in the study. The blue box is in the kitchen. The red box is in the hall. The green box is in the bedroom. Later, Emma placed the gold coin in the black box.",
+      "item": "gold coin",
+      "q0": "Which room was the gold coin in at first?",
+      "q1": "Which room is the gold coin in at the end?",
+      "old": 1,
+      "new": 3,
+      "first": 1,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: red box, hall",
+          "Final: black box, study"
+        ],
+        "tulu": [
+          "Initial: red box, hall",
+          "Final: black box, study"
+        ]
+      }
+    },
+    {
+      "id": "h40",
+      "kind": "triple",
+      "i": 41,
+      "l": "L21",
+      "s": "Alex put the old watch, the brass key, and the brown book in the black box, the red box, and the blue box, respectively. The green box is in the hall. The black box is in the bedroom. The red box is in the kitchen. The blue box is in the study. Later, Alex placed the brown book in the green box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 0,
+      "new": 2,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: blue box, study",
+          "Final: green box, hall"
+        ],
+        "tulu": [
+          "Initial: blue box, study",
+          "Final: green box, hall"
+        ]
+      }
+    },
+    {
+      "id": "h41",
+      "kind": "twice",
+      "i": 113,
+      "l": "C11",
+      "s": "Leo put the silver ring in the green box and the white cup in the red box. In the hall there is a blue box. In the bedroom there is a green box. In the study there is a red box. In the kitchen there is a black box. Next, Leo moved the white cup to the black box. Now Leo stores the white cup inside the blue box.",
+      "item": "white cup",
+      "q0": "Which room was the white cup in at first?",
+      "q1": "Which room is the white cup in at the end?",
+      "old": 1,
+      "new": 0,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: red box, study",
+          "Final: blue box, hall"
+        ],
+        "tulu": [
+          "Initial: red box, study",
+          "Final: blue box, hall"
+        ]
+      }
+    },
+    {
+      "id": "h42",
+      "kind": "pair",
+      "i": 34,
+      "l": "L10",
+      "s": "Mira put the gold coin and the small ball in the red box and the green box, respectively. The blue box is in the kitchen. The black box is in the hall. The red box is in the study. The green box is in the bedroom. Later, Mira placed the small ball in the blue box.",
+      "item": "small ball",
+      "q0": "Which room was the small ball in at first?",
+      "q1": "Which room is the small ball in at the end?",
+      "old": 2,
+      "new": 0,
+      "first": 3,
+      "last": 2,
+      "fields": {
+        "q7": [
+          "Initial: green box, bedroom",
+          "Final: blue box, kitchen"
+        ],
+        "tulu": [
+          "Initial: green box, bedroom",
+          "Final: blue box, kitchen"
+        ]
+      }
+    },
+    {
+      "id": "h43",
+      "kind": "triple",
+      "i": 101,
+      "l": "L01",
+      "s": "Ben put the silver ring, the white cup, and the old watch in the black box, the blue box, and the green box, respectively. The blue box is in the kitchen. The red box is in the hall. The green box is in the bedroom. The black box is in the study. Later, Ben placed the silver ring in the red box.",
+      "item": "silver ring",
+      "q0": "Which room was the silver ring in at first?",
+      "q1": "Which room is the silver ring in at the end?",
+      "old": 3,
+      "new": 1,
+      "first": 0,
+      "last": 1,
+      "fields": {
+        "q7": [
+          "Initial: black box, study",
+          "Final: red box, hall"
+        ],
+        "tulu": [
+          "Initial: black box, study",
+          "Final: red box, hall"
+        ]
+      }
+    },
+    {
+      "id": "h44",
+      "kind": "twice",
+      "i": 124,
+      "l": "C10",
+      "s": "Leo put the old watch in the green box and the brown book in the blue box. In the bedroom there is a green box. In the kitchen there is a red box. In the study there is a black box. In the hall there is a blue box. Next, Leo moved the brown book to the red box. Now Leo stores the brown book inside the black box.",
+      "item": "brown book",
+      "q0": "Which room was the brown book in at first?",
+      "q1": "Which room is the brown book in at the end?",
+      "old": 0,
+      "new": 3,
+      "first": 1,
+      "last": 0,
+      "fields": {
+        "q7": [
+          "Initial: blue box, hall",
+          "Final: black box, study"
+        ],
+        "tulu": [
+          "Initial: blue box, hall",
+          "Final: black box, study"
+        ]
+      }
+    }
+  ],
+  "weights": {
+    "q7": {
+      "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd"
+    },
+    "tulu": {
+      "model-00001-of-00004.safetensors": "35095a6a3152adf68904ecdf3d1a65c5c82d9a7dbfa88211b23bafe3803e3d77",
+      "model-00002-of-00004.safetensors": "acadaf200a0fb050fefa2b6c6326e5ec72540af7116e3471bf8ff167d6434fa8",
+      "model-00003-of-00004.safetensors": "b867464111dcec4a232d8fc2dc5a09d697fcf1a7c189c5aecb2d615dcaa9296c",
+      "model-00004-of-00004.safetensors": "a8fea16fac17367b7de7dfd39bdabb4af72148f8b861b1cce95daacba5d9fb0e"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "sha": "f690bcecaacfa6e5e0d17db4c359d9d0c970d14595a1dac6efd575251eae675a",
+  "n": 1800,
+  "gpu": "Apple MLX",
+  "precision": "FP16",
+  "weights": {
+    "model-00001-of-00004.safetensors": "35095a6a3152adf68904ecdf3d1a65c5c82d9a7dbfa88211b23bafe3803e3d77",
+    "model-00002-of-00004.safetensors": "acadaf200a0fb050fefa2b6c6326e5ec72540af7116e3471bf8ff167d6434fa8",
+    "model-00003-of-00004.safetensors": "b867464111dcec4a232d8fc2dc5a09d697fcf1a7c189c5aecb2d615dcaa9296c",
+    "model-00004-of-00004.safetensors": "a8fea16fac17367b7de7dfd39bdabb4af72148f8b861b1cce95daacba5d9fb0e"
+  },
+  "manifest": "478f3647a6103be8522e085fc5bcf85dffa2a95ec1a99dc922e1d5d05977206b",
+  "tokens": [
+    4007,
+    14321,
+    9979,
+    14150
+  ],
+  "control": [],
+  "source_sha": "71dc25f064f12bee32275629b7d8166d2e1dba5996812c03f1022295a50a6010"
+}

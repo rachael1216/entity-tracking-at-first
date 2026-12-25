@@ -38,3 +38,7 @@ J means both answers are correct. R means the destination is given twice. O mean
 [Joint score frequencies](frequencies.json) group stories by condition, the model's joint success (0 or 1), the number of readers who got both questions right (0 to 3), and whether all four respondents named rooms on both questions (0 or 1). The last field gives the number of stories with those scores. [Paired gaps](../results/paired.json) use 10,000 draws of 12 stories per condition, with the readers fixed. The resulting intervals refer to variation across stories.
 
 [GLM free responses](glm_answers.jsonl) come from a separate FP16 run on the same 48 stories. The user prompt asked for only the exact room name. The counts for box_old and box_new refer to box names given instead of rooms on initial and final questions. The corresponding correct_box counts require the color to match the object at that time. A box response earns no credit for the room. Decoding was greedy with a 16-token limit. [Placement records](../results/placement_lines.json) check whether the response gives both placements correctly on the first two lines and names only a room on the third. Each question in these two studies uses its own context.
+
+### Answer heading and record order
+
+[Fields](fields/README.md) describes the paired heading and order interventions, with separate initial and final questions. These comparisons are outside the original 69 batches.

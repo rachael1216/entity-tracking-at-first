@@ -1,0 +1,20 @@
+{
+  "files": {
+    "stories.json": "71c10924c30db8ce2e092c0baee26eba3c937aa664bb420bf5dec756006c7afb",
+    "engine.py": "f08a877b398adcdd9399e8b9fcdde7b64fb13d4d336ad2d60398b66065fe0b46",
+    "conditions.py": "e210b0ec95c066a0561c5282507fd116594707cb613156c1341f9d467a85f32a",
+    "install_models.py": "42420d984ee7bc2da33ea756b141fe74b7672569f8134891f8ac86350b176ce7",
+    "run.py": "2c502fac26beaf775e8d89d385d1d6a4d82a7d0bda9dd2fe1fb8b53ecca81309",
+    "PLAN.md": "8239beb13655da67b98eae487df152136b79fd036c05a9e562916afb5631dd68"
+  },
+  "fixed": {
+    "q7": "bd8d855b4ac5de425f5be2dbf57a9afca8989bc1e90b9494b8c54c13614480dd",
+    "n": 1800,
+    "tulu": "f8374d81b9f4f10f155b0c9557b7da632ebc64a07b067a08388cde4bed4461fc"
+  },
+  "free": {
+    "q7": "7518cead8d36e9c129196cebc0bd6116c542e83aa5b91b67636db02f788ad126",
+    "n": 720,
+    "tulu": "7518cead8d36e9c129196cebc0bd6116c542e83aa5b91b67636db02f788ad126"
+  }
+}

@@ -44,6 +44,14 @@ The three readers and Tülu 3 all recovered every final room on the 48 stories. 
 
 In a separate [three-line task](results/placement_lines.json), both Qwen 7B and Tülu recorded both correct placements on the same 45 trials. Qwen gave the destination on the initial question 16 times and Tülu did so zero times. The [9B free answers](results/glm_answers.json) use the same 48 stories as the readers in a separate evaluation.
 
+## What does *final* modify?
+
+Qwen originally wrote both correct placement records but named the destination on 16 of the 45 shared initial questions. We supplied the same two records and independently varied their order and the answer heading. On the 16 errors in chronological order, replacing *Final Answer* with *Answer* changed all 16 initial choices to the right room without changing any final choice. In reverse order, the destination won 11 initial questions under *Final Answer* and one under *Answer*. These are FP32 room rankings on a Colab CPU. The 16 cases come from five frames.
+
+On the full 45, an independent FP16 run gave 15 errors in each order under *Final Answer*. Four errors disappeared and four appeared. With *Answer* the count fell to zero. Replacing *Initial* and *Final* as well with *Start* and *End* left four reverse-order errors, all list variants of a single frame. On 45 further frames, changing just the heading restored the initial room in at least one order for 30, with no losses.
+
+The [data dictionary](data/fields/README.md) distinguishes the original generated answers, the fixed-record decisions, and the separate frame sample. [Analysis](analysis/score_fields.py) · [Item-level results](results/field_cases.csv) · [Paired contrasts](results/field_results.json)
+
 ## Scope
 
 This release covers the matched English placement studies, the sentence-order intervention, the DROP mention-order control and the 48-story comparison. The [coverage log](data/coverage.json) covers all 69 batches of the extension (194,688 prompts). Earlier responses and subsequent targeted checks are stored separately from those totals. [File digests](SHA256SUMS) identify the published inputs and outputs.
