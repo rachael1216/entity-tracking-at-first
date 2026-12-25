@@ -1,0 +1,15 @@
+{
+  "files": {
+    "LABELS.md": "4db484f5bf966907cb1116f9f074a588d5b4e129238101e236172e8bcf4a529c",
+    "conditions.py": "e210b0ec95c066a0561c5282507fd116594707cb613156c1341f9d467a85f32a",
+    "lexical.py": "b225f66093fc61fc25f56978eb96865733b9736d655d8bde722b73ebbf219b1a",
+    "stories.json": "71c10924c30db8ce2e092c0baee26eba3c937aa664bb420bf5dec756006c7afb",
+    "label_run.py": "969e2147c6af1a3b06d4f9c407f9a5bb558a190de300674ce6f03e48bdf6db5a",
+    "engine.py": "f08a877b398adcdd9399e8b9fcdde7b64fb13d4d336ad2d60398b66065fe0b46",
+    "install_models.py": "42420d984ee7bc2da33ea756b141fe74b7672569f8134891f8ac86350b176ce7"
+  },
+  "prompts": {
+    "q7": "aa6db2864e6dd3fb2e0034571682611ad7670a2c1c945cf9ca13ac66fea3690c",
+    "tulu": "76f7cad432198dfa7c3c32083c6d1278877a6ad96f9f0543902c3dce8eb63c75"
+  }
+}

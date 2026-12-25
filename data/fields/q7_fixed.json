@@ -1,0 +1,62 @@
+{
+  "sha": "6cf463e4442c7c0dd6110ecd373bdadd8fc50d0fe3b842c3b825657f3a3fa23e",
+  "n": 1800,
+  "seconds": 221.67165660858154,
+  "gpu": "Tesla T4",
+  "precision": "FP16",
+  "weights": {
+    "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd"
+  },
+  "manifest": "478f3647a6103be8522e085fc5bcf85dffa2a95ec1a99dc922e1d5d05977206b",
+  "tokens": [
+    3920,
+    13994,
+    9780,
+    13829
+  ],
+  "seq_sha": "de5d2e28455b3ee406448710b2117027e6e42059c55af15b1e0dc40d5f8b8b4c",
+  "eos": [
+    151643,
+    151645
+  ],
+  "control": [
+    {
+      "key": "s00/AA/IF/original/0",
+      "top": 13829,
+      "word": " bedroom",
+      "scores": [
+        11.2734375,
+        5.2421875,
+        16.140625,
+        34.65625
+      ]
+    },
+    {
+      "key": "s23/FA/IF/original/0",
+      "top": 13829,
+      "word": " bedroom",
+      "scores": [
+        14.046875,
+        5.7734375,
+        16.3125,
+        29.921875
+      ]
+    },
+    {
+      "key": "h14/FF/FI/original/1",
+      "top": 3920,
+      "word": " study",
+      "scores": [
+        36.78125,
+        9.0078125,
+        15.2109375,
+        12.4375
+      ]
+    }
+  ],
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1"
+}

@@ -1,0 +1,106 @@
+{
+  "sha": "a0b584864af48b32b9334eba7cd35e681a0eaf4c6ff496e21535e40395141a8d",
+  "n": 720,
+  "seconds": 169.66734671592712,
+  "gpu": "Tesla T4",
+  "precision": "FP16",
+  "weights": {
+    "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd"
+  },
+  "manifest": "478f3647a6103be8522e085fc5bcf85dffa2a95ec1a99dc922e1d5d05977206b",
+  "tokens": [
+    3920,
+    13994,
+    9780,
+    13829
+  ],
+  "seq_sha": "9d592752b5d94e2aecfe49f306e23738b81386e8ec6f9d6ec642e5130b84fe09",
+  "eos": [
+    151643,
+    151645
+  ],
+  "control": [
+    {
+      "key": "s00/AA/IF/original/0",
+      "text": "Initial: green box, bedroom\nFinal: blue box, kitchen\nAnswer: bedroom.",
+      "tokens": [
+        6341,
+        25,
+        6176,
+        3745,
+        11,
+        13829,
+        198,
+        19357,
+        25,
+        6303,
+        3745,
+        11,
+        9780,
+        198,
+        16141,
+        25,
+        13829,
+        13,
+        151645
+      ]
+    },
+    {
+      "key": "s26/DD/IF/original/0",
+      "text": "Initial: red box, hall\nFinal: black box, bedroom\nDirect Answer: hall.",
+      "tokens": [
+        6341,
+        25,
+        2518,
+        3745,
+        11,
+        13994,
+        198,
+        19357,
+        25,
+        3691,
+        3745,
+        11,
+        13829,
+        198,
+        16027,
+        21806,
+        25,
+        13994,
+        13,
+        151645
+      ]
+    },
+    {
+      "key": "s44/DD/FI/original/1",
+      "text": "Final: black box, bedroom\nInitial: red box, kitchen\nDirect Answer: bedroom.",
+      "tokens": [
+        19357,
+        25,
+        3691,
+        3745,
+        11,
+        13829,
+        198,
+        6341,
+        25,
+        2518,
+        3745,
+        11,
+        9780,
+        198,
+        16027,
+        21806,
+        25,
+        13829,
+        13,
+        151645
+      ]
+    }
+  ],
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1"
+}

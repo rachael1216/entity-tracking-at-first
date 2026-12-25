@@ -1,0 +1,55 @@
+{
+  "n": 1080,
+  "sha": "63f892a932136a02e5f304175104b44e703fe2af78ebc8774bfd5000bcf8da28",
+  "tokens": [
+    4007,
+    14321,
+    9979,
+    14150
+  ],
+  "control": [
+    {
+      "key": "s00/IF/A/IF/0",
+      "scores": [
+        20.578125,
+        14.2890625,
+        21.921875,
+        31.9375
+      ],
+      "top": 14150
+    },
+    {
+      "key": "s23/IF/A/IF/0",
+      "scores": [
+        18.984375,
+        17.4375,
+        22.71875,
+        31.9375
+      ],
+      "top": 14150
+    },
+    {
+      "key": "s44/SE/F/FI/1",
+      "scores": [
+        13.7421875,
+        9.3671875,
+        17.640625,
+        31.109375
+      ],
+      "top": 14150
+    }
+  ],
+  "weights": {
+    "model-00001-of-00004.safetensors": "35095a6a3152adf68904ecdf3d1a65c5c82d9a7dbfa88211b23bafe3803e3d77",
+    "model-00002-of-00004.safetensors": "acadaf200a0fb050fefa2b6c6326e5ec72540af7116e3471bf8ff167d6434fa8",
+    "model-00003-of-00004.safetensors": "b867464111dcec4a232d8fc2dc5a09d697fcf1a7c189c5aecb2d615dcaa9296c",
+    "model-00004-of-00004.safetensors": "a8fea16fac17367b7de7dfd39bdabb4af72148f8b861b1cce95daacba5d9fb0e"
+  },
+  "manifest": "9f156e7134a3d011d78de9f89aa23cd9c372e26a7522f80a8c812c63ff3ae5d1",
+  "seq_sha": "8f12aeee691261e81282c6a80d6c1356298804c51a006597e61d8306b986ff32",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "gpu": "Tesla T4",
+  "precision": "FP16",
+  "seconds": 156.82505917549133
+}

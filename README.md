@@ -46,11 +46,15 @@ In a separate [three-line task](results/placement_lines.json), both Qwen 7B and 
 
 ## What does *final* modify?
 
-Qwen originally wrote both correct placement records but named the destination on 16 of the 45 shared initial questions. We supplied the same two records and independently varied their order and the answer heading. On the 16 errors in chronological order, replacing *Final Answer* with *Answer* changed all 16 initial choices to the right room without changing any final choice. In reverse order, the destination won 11 initial questions under *Final Answer* and one under *Answer*. These are FP32 room rankings on a Colab CPU. The 16 cases come from five frames.
+Qwen originally wrote both correct placement records but named the destination on 16 of the 45 shared initial questions. We supplied the same two records and independently varied their order and the answer heading. On the 16 errors in chronological order, replacing *Final Answer* with *Answer* changed all 16 initial choices to the right room without changing any final choice. In reverse order, the destination won 11 initial questions under *Final Answer* and one under *Answer*. These are FP32 room rankings on a Colab CPU. The 16 cases come from five frames. The T4 and CPU agreed on all 244 comparisons, covering the initial question for all 45 stories and both questions on the 16 original errors under all four formats.
 
-On the full 45, an independent FP16 run gave 15 errors in each order under *Final Answer*. Four errors disappeared and four appeared. With *Answer* the count fell to zero. Replacing *Initial* and *Final* as well with *Start* and *End* left four reverse-order errors, all list variants of a single frame. On 45 further frames, changing just the heading restored the initial room in at least one order for 30, with no losses.
+On all 45 questions with the two records supplied, the T4 run gave 16 destination errors in chronological order and 15 in reverse under *Final Answer*. Reversal corrected five and introduced four. Under *Answer* the corresponding counts were zero and one. Replacing *Initial* and *Final* as well with *Start* and *End* left four reverse-order errors, all list variants of a single frame. On 45 further frames, changing just the heading restored the initial room in at least one order for 30, with no losses.
 
-The [data dictionary](data/fields/README.md) distinguishes the original generated answers, the fixed-record decisions, and the separate frame sample. [Analysis](analysis/score_fields.py) · [Item-level results](results/field_cases.csv) · [Paired contrasts](results/field_results.json)
+In free generation, Qwen reproduced all 90 original replies. Changing the heading to *Answer* in chronological order restored 15 of the 16 initial rooms, ten with both records unchanged. Three previously correct answers went wrong. Qwen now followed its own initial record on all 45 questions, including the four on which the record described a different object. Each of the four named the first object's box and room.
+
+Does *Final Answer* require a record also called *Final*? Keeping the heading and calling the record *Last* instead cut the original 16 errors to four. All four involved two moves in two frames. The mean heading effect fell from 33.3 to 7.8 percentage points. [Record label comparison](data/fields/LABELS.md)
+
+The [data dictionary](data/fields/README.md) distinguishes the original replies, fresh generations, fixed-record decisions, and the separate frame sample. [Analysis](analysis/score_fields.py) · [45 stories side by side](results/cases45.csv) · [All decisions](results/field_cases.csv) · [Paired contrasts](results/field_results.json)
 
 ## Scope
 
