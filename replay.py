@@ -27,3 +27,7 @@ for step in ['build', 'analyze', 'crossed', 'resolver', 'audit', 'cases', 'paire
 subprocess.run([sys.executable, '-B', 'reanalysis/order.py'], check=True)
 for step in ['build', 'audit', 'verify', 'checks', 'contrast']:
     subprocess.run([sys.executable, '-B', step + '.py'], cwd=root / 'analysis' / 'chron26', check=True)
+
+### Clause position and reference
+for step in ['build', 'analyze', 'shared', 'verify']:
+    subprocess.run([sys.executable, '-B', step + '.py'], cwd=root / 'analysis' / 'syntax26', check=True)

@@ -4,6 +4,26 @@ Ruiqi Liu, Yanlan Kang and William Cheng-Chung Chu
 
 [Project page](https://rachael1216.github.io/entity-tracking-at-first/) · [Reader table, archival A14](appendix/Table_A14.pdf) · [Reader counts](appendix/reader_counts.csv) · [Eight cases](results/original.csv) · [Data guide](data/README.md)
 
+## When the same wrong room means different things
+
+A book leaves the kitchen, visits the bedroom and ends up in the study. Alex says that the book went to the study after it went to the bedroom. Asked where it was before either move, all three models give the bedroom in this example. Asked where it was between moves, Qwen and Tülu give the bedroom again. FLAN gives the study.
+
+| Model | Before either move | Between moves | Opposed preferences |
+|---|---:|---:|---:|
+| FLAN-large | 429 | 296 | 430 / 512 |
+| Qwen 7B | 433 | 882 | 0 / 512 |
+| Tülu 8B | 55 | 983 | 0 / 512 |
+
+Each of 1,024 passages mentions the later visit first. We count how often the earlier visit wins among four rooms. It is wrong for the opening and correct for the interval between moves. FLAN and Qwen give the earlier visit for the opening on 152 passages in common. Asked about the interval, FLAN gives that room on 74 of those passages and Qwen on 147.
+
+The last column asks a different question. Within each of 512 openings we average both assignments of rooms. Does the earlier visit outrank the later one on the opening question but lose on the intervening question? A different room can still win both times.
+
+Changing the question to “prior to either move” preserves 425 of FLAN’s 430 reversals. Recasting “X after Y” as “Before X, Y” leaves 0 reversals in 512 openings. Reversed clock times yield 13. In all 430 original cases the intervening question now favours the earlier visit. In 374 the opening question continues to favour that visit. The two moves retain their printed order and the visits retain their times in the recast sentence. The connective changes along with the event that the main clause describes.
+
+Across all four arrangements of connective and clause, FLAN’s mean preference on the opening question follows the earlier visit. On the intervening question it follows the main clause. Qwen and Tülu favour the earlier visit on the intervening question with both reverse wordings. A rule combining the connective with clause position can itself recover event order in these sentences. Better performance on one interval can obscure a loss on another. With Tülu, recasting raises correct intervening replies from 983 to 1,004 but reduces correct final replies from 925 to 414.
+
+[Design](analysis/syntax26/PLAN.md) · [Data guide](analysis/syntax26/README.md) · [Paired data](analysis/syntax26/paired.csv) · [Results](analysis/syntax26/summary.json) · [Same passages](analysis/syntax26/shared.json) · [Verification](analysis/syntax26/verify.py)
+
 ## Which visit comes first?
 
 A book starts in the kitchen. It goes to the study at nine and the bedroom at eleven. Asked where the book was before either move, FLAN-T5-large gives the study. Tell the eleven o’clock visit first and it gives the bedroom. Only the telling has changed.
@@ -17,7 +37,7 @@ We independently vary which room the object visits first and which move the text
 
 The middle two columns count openings out of 512. A gain is a positive mean logit margin over the other visit across both assignments of rooms. The last two columns count passages out of 1,024 with both the intervening and the final room correct. A change of rank between the two visits need not change the winning room.
 
-Under reverse narration with after, the initial question favours the earlier event while the intervening question favours the first mention in 430 of the same 512 openings. With times of day this happens in only 13. The paired difference is 81.45 percentage points (frame interval 75.78 to 86.72). These are directions of the margin between the two visits. The full four-way choices follow these respective roles across all four versions in 17 connective openings and no clock opening. This intersection was examined after the runs.
+Under reverse narration with after, the initial question favours the earlier event while the intervening question favours the first mention in 430 of the same 512 openings. With times of day this happens in only 13. The paired difference is 81.45 percentage points (frame interval 75.59 to 86.72). These are directions of the margin between the two visits. The full four-way choices follow these respective roles across all four versions in 17 connective openings and no clock opening. This intersection was examined after the runs.
 
 In the original chronological texts, 233 passages have an initial answer naming the first stop and both subsequent answers correct. Holding the encoder and the decoder state after block 18 fixed, we block attention to one destination colour. Blocking the first repairs one passage. Blocking the second repairs two, including the same one. The shared case began with a tie. In the 230 cases with unique baseline winners, blocking the first repairs none.
 

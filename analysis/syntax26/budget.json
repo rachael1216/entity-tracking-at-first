@@ -1,0 +1,23 @@
+{
+  "prior_bound": 37411,
+  "unallocated_tpu_allowance": 300,
+  "unallocated_L4_allowance": 160,
+  "t4_start": 1798296915,
+  "t4_stop": 1798299180,
+  "t4_bound": 2265,
+  "cumulative_bound": 40136,
+  "cap": 43200,
+  "reserve": 3064,
+  "released": true,
+  "elapsed_until_save_s_by_model": {
+    "large_C": 184.45264720916748,
+    "large_F": 447.30669236183167,
+    "large_K": 104.23975872993469,
+    "q7_C": 629.2299377918243,
+    "q7_F": 824.8301074504852,
+    "q7_K": 434.4053542613983,
+    "tulu_C": 573.7890532016754,
+    "tulu_F": 778.7911961078644,
+    "tulu_K": 357.2913455963135
+  }
+}
