@@ -22,3 +22,8 @@ subprocess.run([sys.executable, '-B', 'appendix/verify.py'], check=True)
 ### Two moves
 for step in ['build', 'analyze', 'crossed', 'resolver', 'audit', 'cases', 'paired', 'overview']:
     subprocess.run([sys.executable, '-B', step + '.py'], cwd=root / 'analysis' / 'roles26', check=True)
+
+### Visit and mention order
+subprocess.run([sys.executable, '-B', 'reanalysis/order.py'], check=True)
+for step in ['build', 'audit', 'verify', 'checks', 'contrast']:
+    subprocess.run([sys.executable, '-B', step + '.py'], cwd=root / 'analysis' / 'chron26', check=True)

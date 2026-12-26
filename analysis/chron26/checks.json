@@ -1,0 +1,1513 @@
+{
+  "C": {
+    "across": {
+      "all": {
+        "B_EIEI": 19,
+        "B_HHHH": 87,
+        "B_HHHP": 1,
+        "B_HHPH": 2,
+        "B_HIEH": 9,
+        "B_HIEI": 4,
+        "B_HIHH": 15,
+        "B_HIHI": 1,
+        "B_HIPH": 2,
+        "B_HIPP": 1,
+        "B_HPHH": 2,
+        "B_IEIE": 19,
+        "B_IHHE": 6,
+        "B_IHHH": 16,
+        "B_IHHP": 1,
+        "B_IHIE": 5,
+        "B_IHIH": 3,
+        "B_IHPH": 1,
+        "B_IIEE": 26,
+        "B_IIEH": 5,
+        "B_IIEI": 41,
+        "B_IIEP": 2,
+        "B_IIHE": 8,
+        "B_IIHH": 7,
+        "B_IIIE": 25,
+        "B_IIPE": 10,
+        "B_IIPH": 1,
+        "B_IIPI": 1,
+        "B_IIPP": 9,
+        "B_IPHE": 1,
+        "B_IPHH": 1,
+        "B_IPIE": 7,
+        "B_IPPE": 6,
+        "B_IPPP": 25,
+        "B_PHHH": 1,
+        "B_PHHP": 1,
+        "B_PHPP": 4,
+        "B_PIEH": 2,
+        "B_PIEI": 11,
+        "B_PIEP": 10,
+        "B_PIHP": 1,
+        "B_PIPH": 1,
+        "B_PIPP": 27,
+        "B_PPPP": 85,
+        "E_EEEI": 24,
+        "E_EEHI": 4,
+        "E_EEIE": 45,
+        "E_EEIH": 2,
+        "E_EEII": 84,
+        "E_EEIP": 1,
+        "E_EEPH": 1,
+        "E_EEPI": 4,
+        "E_EHEI": 2,
+        "E_EHHH": 2,
+        "E_EHHI": 7,
+        "E_EHHP": 3,
+        "E_EHII": 1,
+        "E_EHPI": 1,
+        "E_EHPP": 1,
+        "E_EIEE": 1,
+        "E_EIEI": 113,
+        "E_EIHI": 3,
+        "E_EIIE": 4,
+        "E_EIII": 8,
+        "E_EIPI": 5,
+        "E_EPEI": 3,
+        "E_EPII": 1,
+        "E_EPPH": 2,
+        "E_EPPI": 9,
+        "E_EPPP": 4,
+        "E_HEHH": 1,
+        "E_HEIE": 8,
+        "E_HEIH": 7,
+        "E_HEIP": 1,
+        "E_HHEH": 2,
+        "E_HHEI": 1,
+        "E_HHHH": 6,
+        "E_HHHP": 2,
+        "E_HHIE": 1,
+        "E_HHPH": 1,
+        "E_HHPP": 1,
+        "E_HIEI": 1,
+        "E_HIHH": 1,
+        "E_IEEP": 1,
+        "E_IEIE": 85,
+        "E_IEII": 11,
+        "E_IEIP": 1,
+        "E_IEPE": 1,
+        "E_IHHE": 2,
+        "E_IHIE": 2,
+        "E_IPPE": 1,
+        "E_PEIE": 8,
+        "E_PEII": 1,
+        "E_PEIP": 7,
+        "E_PEPP": 2,
+        "E_PIEP": 1,
+        "E_PIPI": 1,
+        "E_PIPP": 1,
+        "E_PPEI": 1,
+        "E_PPEP": 1,
+        "E_PPHI": 1,
+        "E_PPPI": 1,
+        "E_PPPP": 15,
+        "I_EIEH": 1,
+        "I_EIEI": 89,
+        "I_EIEP": 2,
+        "I_EIHH": 2,
+        "I_EIHI": 4,
+        "I_EIPI": 5,
+        "I_EIPP": 1,
+        "I_HHEH": 1,
+        "I_HHHH": 19,
+        "I_HHHP": 2,
+        "I_HHPP": 1,
+        "I_HIEH": 2,
+        "I_HIEI": 4,
+        "I_HIHH": 12,
+        "I_HIHI": 4,
+        "I_HIPH": 1,
+        "I_HPHH": 2,
+        "I_IEHE": 1,
+        "I_IEHH": 1,
+        "I_IEIE": 80,
+        "I_IEIP": 1,
+        "I_IEPE": 2,
+        "I_IEPP": 1,
+        "I_IHEE": 1,
+        "I_IHHE": 5,
+        "I_IHHH": 8,
+        "I_IHIE": 2,
+        "I_IHPP": 3,
+        "I_IIEE": 40,
+        "I_IIEH": 5,
+        "I_IIEI": 37,
+        "I_IIEP": 3,
+        "I_IIHE": 4,
+        "I_IIHH": 7,
+        "I_IIHI": 2,
+        "I_IIIE": 47,
+        "I_IIIH": 1,
+        "I_IIII": 5,
+        "I_IIIP": 2,
+        "I_IIPE": 1,
+        "I_IIPH": 1,
+        "I_IIPI": 1,
+        "I_IIPP": 14,
+        "I_IPEP": 2,
+        "I_IPHE": 1,
+        "I_IPHH": 2,
+        "I_IPIE": 5,
+        "I_IPPE": 5,
+        "I_IPPH": 2,
+        "I_IPPP": 7,
+        "I_PHHP": 2,
+        "I_PIEI": 4,
+        "I_PIEP": 5,
+        "I_PIHH": 2,
+        "I_PIPI": 4,
+        "I_PIPP": 18,
+        "I_PPPP": 26
+      },
+      "selected": {
+        "B_IIEE": 11,
+        "B_IIEI": 16,
+        "B_IIHE": 4,
+        "B_IIIE": 5,
+        "B_IIPE": 1,
+        "B_IIPI": 1,
+        "B_IIPP": 1,
+        "E_EEEI": 2,
+        "E_EEIE": 7,
+        "E_EEII": 16,
+        "E_EHHP": 1,
+        "E_EIEI": 6,
+        "E_IEIE": 2,
+        "E_IEII": 4,
+        "E_PEIE": 1,
+        "I_EIEI": 6,
+        "I_EIHI": 1,
+        "I_IEIE": 6,
+        "I_IHEE": 1,
+        "I_IIEE": 6,
+        "I_IIEI": 9,
+        "I_IIIE": 5,
+        "I_IIII": 4,
+        "I_IIPE": 1
+      }
+    },
+    "aligned": {
+      "B_I": [
+        0.70639,
+        0.65477,
+        0.75926
+      ],
+      "all": {
+        "both_control_n": 151,
+        "box_B_given_first_mention": [
+          77,
+          20,
+          1,
+          53
+        ],
+        "intermediate_if_first_mention": [
+          14,
+          382,
+          59,
+          9
+        ],
+        "masks": {
+          "full1": {
+            "B_preserved": 464,
+            "cal_losses": 7,
+            "never_changed": 969,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "full2": {
+            "B_preserved": 459,
+            "cal_losses": 21,
+            "never_changed": 892,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late1": {
+            "B_preserved": 464,
+            "cal_losses": 6,
+            "never_changed": 983,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late2": {
+            "B_preserved": 463,
+            "cal_losses": 12,
+            "never_changed": 944,
+            "repairs": 0,
+            "strict_repairs": 0
+          }
+        },
+        "n": 1024,
+        "rooms": {
+          "EEE": 23,
+          "EEH": 2,
+          "EEP": 2,
+          "EHE": 1,
+          "EIE": 6,
+          "EIH": 1,
+          "EII": 1,
+          "EIP": 2,
+          "HEE": 44,
+          "HEI": 1,
+          "HEP": 2,
+          "HHE": 41,
+          "HHH": 4,
+          "HHI": 7,
+          "HHP": 10,
+          "HIE": 49,
+          "HIH": 8,
+          "HII": 43,
+          "HIP": 13,
+          "HPE": 15,
+          "HPH": 4,
+          "HPI": 1,
+          "HPP": 10,
+          "IEE": 55,
+          "IEI": 4,
+          "IHE": 7,
+          "IHP": 2,
+          "IIE": 218,
+          "IIH": 19,
+          "III": 128,
+          "IIP": 17,
+          "IPE": 8,
+          "IPH": 1,
+          "IPI": 4,
+          "IPP": 1,
+          "PEE": 54,
+          "PEH": 2,
+          "PEP": 1,
+          "PHE": 11,
+          "PHH": 5,
+          "PHI": 1,
+          "PHP": 3,
+          "PIE": 56,
+          "PIH": 12,
+          "PII": 47,
+          "PIP": 9,
+          "PPE": 46,
+          "PPH": 10,
+          "PPI": 6,
+          "PPP": 7
+        },
+        "strict_discordant": 75,
+        "strict_first_IE": 215
+      },
+      "change": {
+        "full1": {
+          "B": [
+            -0.02179,
+            -0.02679,
+            -0.01663
+          ],
+          "E": [
+            -0.00301,
+            -0.01264,
+            0.00674
+          ],
+          "I": [
+            -0.02486,
+            -0.04295,
+            -0.00585
+          ]
+        },
+        "full2": {
+          "B": [
+            0.02449,
+            0.02155,
+            0.02734
+          ],
+          "E": [
+            -0.07923,
+            -0.13377,
+            -0.02627
+          ],
+          "I": [
+            0.04949,
+            0.03793,
+            0.06074
+          ]
+        },
+        "late1": {
+          "B": [
+            -0.01098,
+            -0.01521,
+            -0.00655
+          ],
+          "E": [
+            -0.01162,
+            -0.0191,
+            -0.00398
+          ],
+          "I": [
+            -0.02037,
+            -0.03451,
+            -0.00549
+          ]
+        },
+        "late2": {
+          "B": [
+            0.00457,
+            0.00177,
+            0.00727
+          ],
+          "E": [
+            0.01847,
+            -0.01813,
+            0.05427
+          ],
+          "I": [
+            0.00871,
+            -0.00183,
+            0.01908
+          ]
+        }
+      },
+      "selected": {
+        "both_control_n": 39,
+        "box_B_given_first_mention": [
+          21,
+          4,
+          0,
+          14
+        ],
+        "intermediate_if_first_mention": [
+          0,
+          64,
+          13,
+          1
+        ],
+        "masks": {
+          "full1": {
+            "B_preserved": 78,
+            "cal_losses": 3,
+            "never_changed": 74,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "full2": {
+            "B_preserved": 78,
+            "cal_losses": 7,
+            "never_changed": 68,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late1": {
+            "B_preserved": 78,
+            "cal_losses": 2,
+            "never_changed": 75,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late2": {
+            "B_preserved": 78,
+            "cal_losses": 6,
+            "never_changed": 70,
+            "repairs": 0,
+            "strict_repairs": 0
+          }
+        },
+        "n": 78,
+        "rooms": {
+          "IEE": 12,
+          "IEI": 1,
+          "IHE": 1,
+          "IIE": 51,
+          "IIH": 1,
+          "III": 11,
+          "IIP": 1
+        },
+        "strict_discordant": 21,
+        "strict_first_IE": 51
+      }
+    },
+    "reversed": {
+      "B_I": [
+        0.19378,
+        0.15614,
+        0.2311
+      ],
+      "all": {
+        "both_control_n": 0,
+        "box_B_given_first_mention": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "intermediate_if_first_mention": [
+          12,
+          44,
+          180,
+          6
+        ],
+        "masks": {
+          "full1": {
+            "B_preserved": 242,
+            "cal_losses": 1,
+            "never_changed": 925,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "full2": {
+            "B_preserved": 229,
+            "cal_losses": 0,
+            "never_changed": 803,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late1": {
+            "B_preserved": 241,
+            "cal_losses": 0,
+            "never_changed": 963,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late2": {
+            "B_preserved": 232,
+            "cal_losses": 0,
+            "never_changed": 862,
+            "repairs": 0,
+            "strict_repairs": 0
+          }
+        },
+        "n": 1024,
+        "rooms": {
+          "EEE": 95,
+          "EEH": 4,
+          "EEI": 76,
+          "EEP": 5,
+          "EHE": 1,
+          "EHH": 3,
+          "EHI": 1,
+          "EHP": 1,
+          "EIE": 2,
+          "EIH": 1,
+          "EII": 40,
+          "EIP": 1,
+          "EPE": 4,
+          "EPI": 4,
+          "EPP": 4,
+          "HEE": 58,
+          "HEH": 3,
+          "HEI": 23,
+          "HEP": 11,
+          "HHE": 24,
+          "HHH": 13,
+          "HHI": 63,
+          "HHP": 21,
+          "HIE": 1,
+          "HII": 57,
+          "HIP": 4,
+          "HPE": 1,
+          "HPH": 1,
+          "HPI": 10,
+          "HPP": 14,
+          "IEE": 11,
+          "IEI": 7,
+          "IEP": 1,
+          "IHE": 1,
+          "IHI": 2,
+          "IIE": 11,
+          "IIH": 3,
+          "III": 96,
+          "IIP": 2,
+          "IPI": 2,
+          "PEE": 60,
+          "PEH": 6,
+          "PEI": 29,
+          "PEP": 1,
+          "PHE": 3,
+          "PHH": 6,
+          "PHI": 9,
+          "PHP": 1,
+          "PIE": 3,
+          "PIH": 4,
+          "PII": 75,
+          "PIP": 2,
+          "PPE": 34,
+          "PPH": 13,
+          "PPI": 71,
+          "PPP": 25
+        },
+        "strict_discordant": 0,
+        "strict_first_IE": 2
+      },
+      "change": {
+        "full1": {
+          "B": [
+            -0.02039,
+            -0.02356,
+            -0.01714
+          ],
+          "E": [
+            0.04689,
+            0.01448,
+            0.07941
+          ],
+          "I": [
+            -0.02537,
+            -0.03473,
+            -0.01571
+          ]
+        },
+        "full2": {
+          "B": [
+            -0.01905,
+            -0.0469,
+            0.00771
+          ],
+          "E": [
+            -0.06879,
+            -0.10326,
+            -0.03488
+          ],
+          "I": [
+            -0.01066,
+            -0.0452,
+            0.02257
+          ]
+        },
+        "late1": {
+          "B": [
+            -0.00322,
+            -0.0049,
+            -0.00148
+          ],
+          "E": [
+            -0.01274,
+            -0.03587,
+            0.01068
+          ],
+          "I": [
+            -0.00838,
+            -0.01559,
+            -0.00092
+          ]
+        },
+        "late2": {
+          "B": [
+            0.00414,
+            -0.01822,
+            0.02583
+          ],
+          "E": [
+            0.0225,
+            -0.00055,
+            0.04508
+          ],
+          "I": [
+            0.0152,
+            -0.01271,
+            0.04247
+          ]
+        }
+      },
+      "selected": {
+        "both_control_n": 0,
+        "box_B_given_first_mention": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "intermediate_if_first_mention": [
+          1,
+          15,
+          32,
+          0
+        ],
+        "masks": {
+          "full1": {
+            "B_preserved": 48,
+            "cal_losses": 0,
+            "never_changed": 71,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "full2": {
+            "B_preserved": 47,
+            "cal_losses": 0,
+            "never_changed": 64,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late1": {
+            "B_preserved": 48,
+            "cal_losses": 0,
+            "never_changed": 71,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late2": {
+            "B_preserved": 47,
+            "cal_losses": 0,
+            "never_changed": 67,
+            "repairs": 0,
+            "strict_repairs": 0
+          }
+        },
+        "n": 78,
+        "rooms": {
+          "EEE": 9,
+          "EEI": 23,
+          "EIE": 1,
+          "EII": 13,
+          "EIP": 1,
+          "EPI": 1,
+          "HEE": 2,
+          "HEI": 1,
+          "HHH": 1,
+          "IEI": 3,
+          "IIE": 5,
+          "III": 14,
+          "PEE": 1,
+          "PEI": 2,
+          "PII": 1
+        },
+        "strict_discordant": 0,
+        "strict_first_IE": 1
+      }
+    }
+  },
+  "K": {
+    "across": {
+      "all": {
+        "B_EIEI": 31,
+        "B_HHEI": 1,
+        "B_HHHH": 33,
+        "B_HHHI": 1,
+        "B_HHIH": 2,
+        "B_HHPH": 1,
+        "B_HIEI": 6,
+        "B_HIHH": 15,
+        "B_HIHI": 6,
+        "B_HIHP": 1,
+        "B_HIPI": 2,
+        "B_IEIE": 28,
+        "B_IEII": 2,
+        "B_IHHE": 2,
+        "B_IHHH": 11,
+        "B_IHHI": 1,
+        "B_IHHP": 1,
+        "B_IHIE": 8,
+        "B_IHIH": 17,
+        "B_IHII": 2,
+        "B_IHIP": 1,
+        "B_IHPE": 1,
+        "B_IIEH": 3,
+        "B_IIEI": 51,
+        "B_IIEP": 1,
+        "B_IIHE": 4,
+        "B_IIHH": 7,
+        "B_IIHI": 3,
+        "B_IIHP": 1,
+        "B_IIIE": 40,
+        "B_IIIH": 2,
+        "B_IIII": 80,
+        "B_IIIP": 3,
+        "B_IIPE": 1,
+        "B_IIPI": 6,
+        "B_IIPP": 8,
+        "B_IPHP": 1,
+        "B_IPIE": 10,
+        "B_IPII": 2,
+        "B_IPIP": 10,
+        "B_IPPE": 2,
+        "B_IPPI": 1,
+        "B_IPPP": 15,
+        "B_PIEI": 9,
+        "B_PIEP": 2,
+        "B_PIHH": 1,
+        "B_PIHP": 1,
+        "B_PIII": 1,
+        "B_PIPI": 13,
+        "B_PIPP": 13,
+        "B_PPPI": 3,
+        "B_PPPP": 45,
+        "E_EEEE": 195,
+        "E_EEEH": 4,
+        "E_EEEI": 57,
+        "E_EEEP": 4,
+        "E_EEIE": 32,
+        "E_EEIP": 1,
+        "E_EEPE": 2,
+        "E_EHEH": 2,
+        "E_EHEI": 5,
+        "E_EHHH": 1,
+        "E_EHPP": 2,
+        "E_EIEE": 20,
+        "E_EIEH": 1,
+        "E_EIEI": 51,
+        "E_EIEP": 1,
+        "E_EIPI": 1,
+        "E_EPEE": 1,
+        "E_EPEH": 2,
+        "E_EPEI": 4,
+        "E_EPEP": 5,
+        "E_EPHH": 3,
+        "E_EPPE": 1,
+        "E_EPPP": 4,
+        "E_HEEE": 4,
+        "E_HEEH": 1,
+        "E_HEHH": 1,
+        "E_HEIE": 1,
+        "E_HEPE": 1,
+        "E_HHHH": 3,
+        "E_HIEI": 1,
+        "E_IEEE": 26,
+        "E_IEHE": 1,
+        "E_IEIE": 56,
+        "E_IEPE": 1,
+        "E_IPEP": 1,
+        "E_PEEE": 3,
+        "E_PEIE": 3,
+        "E_PEPE": 4,
+        "E_PIEE": 1,
+        "E_PPPP": 5,
+        "I_EIEE": 5,
+        "I_EIEI": 103,
+        "I_EIEP": 2,
+        "I_EIPH": 1,
+        "I_HHEH": 1,
+        "I_HHHE": 4,
+        "I_HHHH": 11,
+        "I_HIEH": 12,
+        "I_HIEI": 2,
+        "I_HIHE": 1,
+        "I_HIHH": 3,
+        "I_HIHI": 2,
+        "I_IEEE": 6,
+        "I_IEIE": 88,
+        "I_IEPE": 1,
+        "I_IHEE": 2,
+        "I_IHHE": 6,
+        "I_IHIE": 4,
+        "I_IIEE": 97,
+        "I_IIEH": 8,
+        "I_IIEI": 27,
+        "I_IIEP": 3,
+        "I_IIHH": 1,
+        "I_IIIE": 54,
+        "I_IPEE": 1,
+        "I_IPIE": 10,
+        "I_IPPE": 6,
+        "I_IPPP": 4,
+        "I_PIEI": 5,
+        "I_PIEP": 14,
+        "I_PIPE": 1,
+        "I_PIPH": 1,
+        "I_PIPI": 1,
+        "I_PIPP": 8,
+        "I_PPEP": 1,
+        "I_PPPE": 2,
+        "I_PPPP": 14
+      },
+      "selected": {
+        "B_IIEI": 7,
+        "B_IIIE": 6,
+        "B_IIII": 26,
+        "E_EEEE": 20,
+        "E_EEEI": 7,
+        "E_EEEP": 1,
+        "E_EEIE": 4,
+        "E_EIEI": 2,
+        "E_IEEE": 1,
+        "E_IEIE": 4,
+        "I_EIEI": 8,
+        "I_IEEE": 1,
+        "I_IEIE": 12,
+        "I_IIEE": 11,
+        "I_IIEI": 4,
+        "I_IIIE": 3
+      }
+    },
+    "aligned": {
+      "B_I": [
+        0.89927,
+        0.83897,
+        0.96214
+      ],
+      "all": {
+        "both_control_n": 181,
+        "box_B_given_first_mention": [
+          49,
+          101,
+          4,
+          27
+        ],
+        "intermediate_if_first_mention": [
+          24,
+          496,
+          104,
+          12
+        ],
+        "masks": {
+          "full1": {
+            "B_preserved": 629,
+            "cal_losses": 8,
+            "never_changed": 962,
+            "repairs": 2,
+            "strict_repairs": 2
+          },
+          "full2": {
+            "B_preserved": 631,
+            "cal_losses": 26,
+            "never_changed": 922,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late1": {
+            "B_preserved": 631,
+            "cal_losses": 13,
+            "never_changed": 979,
+            "repairs": 2,
+            "strict_repairs": 2
+          },
+          "late2": {
+            "B_preserved": 633,
+            "cal_losses": 13,
+            "never_changed": 959,
+            "repairs": 0,
+            "strict_repairs": 0
+          }
+        },
+        "n": 1024,
+        "rooms": {
+          "EEE": 45,
+          "EEI": 2,
+          "EHE": 1,
+          "EIE": 12,
+          "EPE": 1,
+          "HEE": 25,
+          "HEP": 1,
+          "HHE": 34,
+          "HHH": 3,
+          "HHP": 5,
+          "HIE": 44,
+          "HIH": 6,
+          "HII": 14,
+          "HIP": 3,
+          "HPE": 12,
+          "HPP": 3,
+          "IEE": 104,
+          "IHE": 10,
+          "IHH": 1,
+          "IHI": 1,
+          "IIE": 358,
+          "IIH": 5,
+          "III": 117,
+          "IIP": 16,
+          "IPE": 16,
+          "IPH": 4,
+          "IPI": 1,
+          "IPP": 3,
+          "PEE": 27,
+          "PEH": 2,
+          "PHE": 8,
+          "PHI": 1,
+          "PIE": 60,
+          "PIH": 1,
+          "PII": 25,
+          "PIP": 8,
+          "PPE": 39,
+          "PPH": 3,
+          "PPP": 3
+        },
+        "strict_discordant": 48,
+        "strict_first_IE": 355
+      },
+      "change": {
+        "full1": {
+          "B": [
+            -0.03402,
+            -0.0437,
+            -0.02417
+          ],
+          "E": [
+            0.00768,
+            -0.00071,
+            0.01627
+          ],
+          "I": [
+            -0.06676,
+            -0.08731,
+            -0.04599
+          ]
+        },
+        "full2": {
+          "B": [
+            0.0215,
+            0.01671,
+            0.02635
+          ],
+          "E": [
+            -0.10303,
+            -0.13621,
+            -0.07075
+          ],
+          "I": [
+            0.06695,
+            0.05302,
+            0.0808
+          ]
+        },
+        "late1": {
+          "B": [
+            -0.0186,
+            -0.02606,
+            -0.01093
+          ],
+          "E": [
+            -0.01058,
+            -0.01689,
+            -0.00423
+          ],
+          "I": [
+            -0.02863,
+            -0.04341,
+            -0.01352
+          ]
+        },
+        "late2": {
+          "B": [
+            0.00877,
+            0.00465,
+            0.01279
+          ],
+          "E": [
+            0.0275,
+            0.00681,
+            0.04765
+          ],
+          "I": [
+            0.02553,
+            0.01536,
+            0.03538
+          ]
+        }
+      },
+      "selected": {
+        "both_control_n": 25,
+        "box_B_given_first_mention": [
+          7,
+          16,
+          0,
+          2
+        ],
+        "intermediate_if_first_mention": [
+          0,
+          57,
+          21,
+          0
+        ],
+        "masks": {
+          "full1": {
+            "B_preserved": 78,
+            "cal_losses": 1,
+            "never_changed": 77,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "full2": {
+            "B_preserved": 78,
+            "cal_losses": 2,
+            "never_changed": 74,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late1": {
+            "B_preserved": 78,
+            "cal_losses": 1,
+            "never_changed": 77,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late2": {
+            "B_preserved": 78,
+            "cal_losses": 0,
+            "never_changed": 77,
+            "repairs": 0,
+            "strict_repairs": 0
+          }
+        },
+        "n": 78,
+        "rooms": {
+          "IEE": 21,
+          "IIE": 50,
+          "III": 7
+        },
+        "strict_discordant": 7,
+        "strict_first_IE": 50
+      }
+    },
+    "reversed": {
+      "B_I": [
+        -1.37183,
+        -1.4578,
+        -1.28797
+      ],
+      "all": {
+        "both_control_n": 0,
+        "box_B_given_first_mention": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "intermediate_if_first_mention": [
+          2,
+          9,
+          186,
+          3
+        ],
+        "masks": {
+          "full1": {
+            "B_preserved": 200,
+            "cal_losses": 1,
+            "never_changed": 959,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "full2": {
+            "B_preserved": 188,
+            "cal_losses": 1,
+            "never_changed": 928,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late1": {
+            "B_preserved": 200,
+            "cal_losses": 1,
+            "never_changed": 983,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late2": {
+            "B_preserved": 188,
+            "cal_losses": 1,
+            "never_changed": 950,
+            "repairs": 0,
+            "strict_repairs": 0
+          }
+        },
+        "n": 1024,
+        "rooms": {
+          "EEE": 145,
+          "EEI": 37,
+          "EEP": 4,
+          "EHE": 1,
+          "EHI": 1,
+          "EHP": 1,
+          "EIE": 2,
+          "EII": 7,
+          "EPH": 1,
+          "EPI": 1,
+          "HEE": 81,
+          "HEI": 13,
+          "HEP": 3,
+          "HHE": 14,
+          "HHI": 15,
+          "HHP": 10,
+          "HIE": 13,
+          "HII": 10,
+          "HIP": 2,
+          "HPE": 7,
+          "HPH": 1,
+          "HPI": 7,
+          "HPP": 5,
+          "IEE": 161,
+          "IEH": 2,
+          "IEI": 13,
+          "IEP": 2,
+          "IHE": 6,
+          "IHI": 1,
+          "IHP": 1,
+          "IIE": 155,
+          "IIH": 7,
+          "III": 55,
+          "IIP": 12,
+          "IPE": 11,
+          "IPH": 1,
+          "IPI": 1,
+          "IPP": 1,
+          "PEE": 102,
+          "PEH": 3,
+          "PEI": 11,
+          "PHE": 4,
+          "PHH": 2,
+          "PHI": 9,
+          "PHP": 1,
+          "PIE": 15,
+          "PIH": 2,
+          "PII": 16,
+          "PPE": 24,
+          "PPH": 8,
+          "PPI": 15,
+          "PPP": 2
+        },
+        "strict_discordant": 0,
+        "strict_first_IE": 2
+      },
+      "change": {
+        "full1": {
+          "B": [
+            -0.01989,
+            -0.02245,
+            -0.01738
+          ],
+          "E": [
+            0.28252,
+            0.24832,
+            0.31751
+          ],
+          "I": [
+            -0.00485,
+            -0.01739,
+            0.00783
+          ]
+        },
+        "full2": {
+          "B": [
+            -0.04077,
+            -0.05808,
+            -0.02405
+          ],
+          "E": [
+            -0.05846,
+            -0.06888,
+            -0.04875
+          ],
+          "I": [
+            -0.02385,
+            -0.0371,
+            -0.01107
+          ]
+        },
+        "late1": {
+          "B": [
+            -0.00631,
+            -0.0082,
+            -0.00439
+          ],
+          "E": [
+            -0.03051,
+            -0.04862,
+            -0.01196
+          ],
+          "I": [
+            -0.02189,
+            -0.03197,
+            -0.01154
+          ]
+        },
+        "late2": {
+          "B": [
+            0.02046,
+            0.00807,
+            0.03245
+          ],
+          "E": [
+            0.00879,
+            0.00148,
+            0.0161
+          ],
+          "I": [
+            0.01253,
+            0.0019,
+            0.02295
+          ]
+        }
+      },
+      "selected": {
+        "both_control_n": 0,
+        "box_B_given_first_mention": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "intermediate_if_first_mention": [
+          0,
+          1,
+          12,
+          0
+        ],
+        "masks": {
+          "full1": {
+            "B_preserved": 13,
+            "cal_losses": 0,
+            "never_changed": 72,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "full2": {
+            "B_preserved": 11,
+            "cal_losses": 0,
+            "never_changed": 67,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late1": {
+            "B_preserved": 13,
+            "cal_losses": 0,
+            "never_changed": 74,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late2": {
+            "B_preserved": 11,
+            "cal_losses": 0,
+            "never_changed": 71,
+            "repairs": 0,
+            "strict_repairs": 0
+          }
+        },
+        "n": 78,
+        "rooms": {
+          "EEE": 9,
+          "EEI": 3,
+          "EII": 1,
+          "IEE": 35,
+          "IEI": 4,
+          "IIE": 16,
+          "III": 9,
+          "IIP": 1
+        },
+        "strict_discordant": 0,
+        "strict_first_IE": 0
+      }
+    }
+  },
+  "R": {
+    "aligned": {
+      "B_I": [
+        1.21797,
+        1.15636,
+        1.28068
+      ],
+      "all": {
+        "both_control_n": 54,
+        "box_B_given_first_mention": [
+          28,
+          9,
+          1,
+          16
+        ],
+        "intermediate_if_first_mention": [
+          12,
+          298,
+          133,
+          7
+        ],
+        "masks": {
+          "full1": {
+            "B_preserved": 450,
+            "cal_losses": 4,
+            "never_changed": 973,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "full2": {
+            "B_preserved": 447,
+            "cal_losses": 23,
+            "never_changed": 923,
+            "repairs": 1,
+            "strict_repairs": 0
+          },
+          "late1": {
+            "B_preserved": 448,
+            "cal_losses": 5,
+            "never_changed": 995,
+            "repairs": 1,
+            "strict_repairs": 0
+          },
+          "late2": {
+            "B_preserved": 445,
+            "cal_losses": 5,
+            "never_changed": 955,
+            "repairs": 2,
+            "strict_repairs": 1
+          }
+        },
+        "n": 1024,
+        "rooms": {
+          "EEE": 64,
+          "EEH": 2,
+          "EEP": 2,
+          "EHE": 3,
+          "EIE": 8,
+          "EPE": 3,
+          "HEE": 81,
+          "HEH": 2,
+          "HEI": 5,
+          "HEP": 4,
+          "HHE": 39,
+          "HHH": 5,
+          "HHI": 3,
+          "HHP": 6,
+          "HIE": 37,
+          "HIH": 5,
+          "HII": 21,
+          "HIP": 5,
+          "HPE": 18,
+          "HPH": 1,
+          "HPI": 2,
+          "HPP": 3,
+          "IEE": 133,
+          "IHE": 7,
+          "IIE": 233,
+          "IIH": 4,
+          "III": 52,
+          "IIP": 9,
+          "IPE": 11,
+          "IPI": 1,
+          "PEE": 89,
+          "PEH": 3,
+          "PEI": 2,
+          "PEP": 1,
+          "PHE": 11,
+          "PHH": 2,
+          "PHI": 1,
+          "PHP": 2,
+          "PIE": 50,
+          "PIH": 4,
+          "PII": 30,
+          "PIP": 4,
+          "PPE": 40,
+          "PPH": 6,
+          "PPI": 6,
+          "PPP": 4
+        },
+        "strict_discordant": 27,
+        "strict_first_IE": 230
+      },
+      "change": {
+        "full1": {
+          "B": [
+            -0.03401,
+            -0.03882,
+            -0.02908
+          ],
+          "E": [
+            -0.00176,
+            -0.00895,
+            0.00576
+          ],
+          "I": [
+            -0.0506,
+            -0.06177,
+            -0.03931
+          ]
+        },
+        "full2": {
+          "B": [
+            0.02667,
+            0.02266,
+            0.03057
+          ],
+          "E": [
+            -0.24257,
+            -0.29196,
+            -0.19367
+          ],
+          "I": [
+            0.05764,
+            0.04324,
+            0.07165
+          ]
+        },
+        "late1": {
+          "B": [
+            -0.00877,
+            -0.01266,
+            -0.00481
+          ],
+          "E": [
+            -0.01055,
+            -0.01662,
+            -0.00417
+          ],
+          "I": [
+            -0.01553,
+            -0.02465,
+            -0.00625
+          ]
+        },
+        "late2": {
+          "B": [
+            0.0084,
+            0.00481,
+            0.01188
+          ],
+          "E": [
+            0.04682,
+            0.01804,
+            0.07485
+          ],
+          "I": [
+            0.02427,
+            0.01359,
+            0.03469
+          ]
+        }
+      },
+      "selected": {
+        "both_control_n": 9,
+        "box_B_given_first_mention": [
+          7,
+          0,
+          1,
+          1
+        ],
+        "intermediate_if_first_mention": [
+          0,
+          39,
+          38,
+          1
+        ],
+        "masks": {
+          "full1": {
+            "B_preserved": 78,
+            "cal_losses": 0,
+            "never_changed": 77,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "full2": {
+            "B_preserved": 78,
+            "cal_losses": 2,
+            "never_changed": 76,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late1": {
+            "B_preserved": 78,
+            "cal_losses": 0,
+            "never_changed": 78,
+            "repairs": 0,
+            "strict_repairs": 0
+          },
+          "late2": {
+            "B_preserved": 78,
+            "cal_losses": 0,
+            "never_changed": 78,
+            "repairs": 0,
+            "strict_repairs": 0
+          }
+        },
+        "n": 78,
+        "rooms": {
+          "IEE": 38,
+          "IHE": 1,
+          "IIE": 39
+        },
+        "strict_discordant": 7,
+        "strict_first_IE": 39
+      }
+    }
+  }
+}

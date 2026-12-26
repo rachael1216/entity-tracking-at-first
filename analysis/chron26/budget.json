@@ -1,0 +1,16 @@
+{
+  "prior_bound": 36165,
+  "unallocated_l4_request_allowance": 200,
+  "t4_start": 1798293267,
+  "t4_stop": 1798294313,
+  "t4_bound": 1046,
+  "cumulative_bound": 37411,
+  "cap": 43200,
+  "reserve": 5789,
+  "released": true,
+  "elapsed_until_save": {
+    "R": 218.2525453567505,
+    "C": 648.3754117488861,
+    "K": 1000.8194670677185
+  }
+}

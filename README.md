@@ -1,12 +1,31 @@
-# Before Either Move: Temporal Reference in Entity Tracking
+# Before Either Move: Event Order and Mention Order in Entity Tracking
 
 Ruiqi Liu, Yanlan Kang and William Cheng-Chung Chu
 
 [Project page](https://rachael1216.github.io/entity-tracking-at-first/) · [Reader table, archival A14](appendix/Table_A14.pdf) · [Reader counts](appendix/reader_counts.csv) · [Eight cases](results/original.csv) · [Data guide](data/README.md)
 
-## Before either move
+## Which visit comes first?
 
-A ring is in the study, then the bedroom, then the hall. Asked where it was *before either move*, FLAN-T5-large gives the bedroom. Asked where it ended up, it gives the hall. The first answer would suit a different question. Where did the ring move to first?
+A book starts in the kitchen. It goes to the study at nine and the bedroom at eleven. Asked where the book was before either move, FLAN-T5-large gives the study. Tell the eleven o’clock visit first and it gives the bedroom. Only the telling has changed.
+
+We independently vary which room the object visits first and which move the text describes first. Each question has the same correct answer under either telling. We ask about the time before either move, between the two moves and at the end.
+
+| Wording | First visit gains, forward | Last visit gains, reverse | Both later answers right, forward | Both later answers right, reverse |
+|---|---:|---:|---:|---:|
+| Clock times | 512 | 441 | 329 | 17 |
+| Before and after | 512 | 49 | 474 | 185 |
+
+The middle two columns count openings out of 512. A gain is a positive mean logit margin over the other visit across both assignments of rooms. The last two columns count passages out of 1,024 with both the intervening and the final room correct. A change of rank between the two visits need not change the winning room.
+
+Under reverse narration with after, the initial question favours the earlier event while the intervening question favours the first mention in 430 of the same 512 openings. With times of day this happens in only 13. The paired difference is 81.45 percentage points (frame interval 75.78 to 86.72). These are directions of the margin between the two visits. The full four-way choices follow these respective roles across all four versions in 17 connective openings and no clock opening. This intersection was examined after the runs.
+
+In the original chronological texts, 233 passages have an initial answer naming the first stop and both subsequent answers correct. Holding the encoder and the decoder state after block 18 fixed, we block attention to one destination colour. Blocking the first repairs one passage. Blocking the second repairs two, including the same one. The shared case began with a tie. In the 230 cases with unique baseline winners, blocking the first repairs none.
+
+[Same-opening contrasts](analysis/chron26/contrasts.csv) · [Design](analysis/chron26/PLAN.md) · [Data dictionary](analysis/chron26/README.md) · [5,120 passages](analysis/chron26/trials.csv) · [Estimates](analysis/chron26/summary.json) · [Tie checks](analysis/chron26/checks.json) · [Raw outputs](analysis/chron26/out/)
+
+## When the story follows the itinerary
+
+Across 512 original openings the first stop won both room decisions for FLAN in 115 cases, Qwen in six and Tülu in two. Requiring the final answer also to be correct twice leaves 86, three and two. Only eleven of these 86 FLAN openings are in the earlier 86 one-move changes. The [paired score analysis](reanalysis/README.md) describes both comparisons.
 
 [All 39 openings](analysis/roles26/cases39.csv) · [Input texts and code](analysis/roles26/) · [Model outputs](analysis/roles26/out/) · [Summary](analysis/roles26/summary.json) · [Paired orders](analysis/roles26/paired.csv)
 

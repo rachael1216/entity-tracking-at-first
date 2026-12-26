@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Before Either Move: Temporal Reference in Entity Tracking</title>
-<meta name="description" content="How English questions separate an object’s initial location from its destination. A study of temporal reference, entity tracking and list order.">
+<title>Before Either Move: Event Order and Mention Order in Entity Tracking</title>
+<meta name="description" content="Does a wrong answer follow the first visit or the first move described? English entity tracking with independent event and mention order.">
 <style>
 :root{--ink:#15282d;--accent:#005d57;--pale:#ddf0e9;--muted:#47595e}
 *{box-sizing:border-box}body{margin:0;background:#fffefb;color:var(--ink);font:20px/1.55 Georgia,'Times New Roman',serif}
@@ -31,20 +31,31 @@ td mark{padding:4px 5px;font-weight:bold}small{display:block;font-size:14px;line
 footer{margin-top:46px}details{margin-top:20px}summary{font-size:16px;cursor:pointer;color:var(--accent)}
 pre{font-size:14px;line-height:1.8;overflow:auto}
 @media(max-width:650px){main{padding-top:23px}body{font-size:18px}nav{font-size:14px}nav span{font-size:10px}h1{margin-top:39px}.authors{font-size:16px}.links{font-size:15px;gap:12px 18px}table{font-size:14px}th,td{padding:10px 4px}.wide{display:none}td mark{padding:4px 2px}h2{margin-top:36px}footer{font-size:14px}}
-</style>
+@media(max-width:620px){table{display:block;overflow-x:auto}}th{vertical-align:bottom}thead th{line-height:1.32}</style>
 </head>
 <body><main>
 <nav aria-label="Project"><span>Semantics &amp; entity tracking</span><a href="https://github.com/rachael1216/entity-tracking-at-first">GitHub ↗</a></nav>
 <header>
-<h1>Before Either Move: Temporal Reference in Entity Tracking</h1>
+<h1>Before Either Move: Event Order and Mention Order in Entity Tracking</h1>
 <div class="authors"><span>Ruiqi Liu<sup>1,2,3</sup></span><span>Yanlan Kang<sup>1,2</sup></span><span>William Cheng-Chung Chu<sup>1</sup></span></div>
 <div class="meta">¹ School of Computing and Artificial Intelligence, Fuyao University of Science and Technology<br>² Institute for Medical Philosophy and Future Artificial Intelligence (IMPF-AI)<br>³ Shanghai Medical College, Fudan University</div>
 <div class="links"><a href="appendix/Table_A14.pdf">Reader counts (PDF)</a><a href="https://github.com/rachael1216/entity-tracking-at-first/tree/main/data">Data</a><a href="https://github.com/rachael1216/entity-tracking-at-first/tree/main/analysis">Analysis code</a><a href="results/original.csv">Eight cases (CSV)</a></div>
 </header>
-<p class="lead">A ring moves from the study to the bedroom, then to the hall. Where was it <em>before either move</em>? FLAN-T5-large chooses <mark>the bedroom</mark>. It is too late for the beginning and too early for the end.</p>
-<p>There are two ways to ask what came first. One locates a state at the beginning of an interval. The other picks out the first move of the ring. We hold the opening fixed, change who moves, then exchange the two stops.</p>
+<p class="lead">A book starts in the kitchen. It goes to the study at nine and the bedroom at eleven. Asked where the book was <em>before either move</em>, FLAN-T5-large gives <mark>the study</mark>. Tell the eleven o’clock visit first and it gives <mark>the bedroom</mark>. Only the telling has changed.</p>
+<p>We independently vary which room the object visits first and which move the text describes first. Each question has the same correct answer under either telling. We ask about the time before either move, between the two moves and at the end.</p>
+<table><thead><tr><th>Wording</th><th>First visit gains, forward</th><th>Last visit gains, reverse</th><th>Both later answers right, forward</th><th>Both later answers right, reverse</th></tr></thead><tbody>
+<tr><th>Clock times</th><td>512</td><td>441</td><td>329</td><td>17</td></tr>
+<tr><th>Before and after</th><td>512</td><td>49</td><td>474</td><td>185</td></tr>
+</tbody></table>
+<small>The middle two columns count openings out of 512. A gain is a positive mean logit margin over the other visit across both assignments of rooms. The last two columns count passages out of 1,024 with both the intervening and the final room correct. A change of rank between the two visits need not change the winning room.</small>
+<p>Under reverse narration with after, the initial question favours the earlier event while the intervening question favours the first mention in 430 of the same 512 openings. With times of day this happens in only 13. The paired difference is 81.45 percentage points (frame interval 75.78 to 86.72). These are directions of the margin between the two visits. The full four-way choices follow these respective roles across all four versions in 17 connective openings and no clock opening. This intersection was examined after the runs.</p>
+<h2>Can we repair just the initial answer?</h2>
+<p>In the original chronological texts, 233 passages have an initial answer naming the first stop and both subsequent answers correct. Holding the encoder and the decoder state after block 18 fixed, we block attention to one destination colour. Blocking the first repairs one passage. Blocking the second repairs two, including the same one. The shared case began with a tie. In the 230 cases with unique baseline winners, blocking the first repairs none.</p>
+<div class="links"><a href="https://github.com/rachael1216/entity-tracking-at-first/tree/main/analysis/chron26">Order experiment</a><a href="analysis/chron26/trials.csv">5,120 passages</a><a href="analysis/chron26/summary.json">Paired estimates</a><a href="reanalysis/order_pairs.csv">Original comparisons</a></div>
+<h2>When the story follows the itinerary</h2>
+<p>For FLAN, Qwen and Tülu the first stop wins both exchanges in 115, six and two openings out of 512. For the stricter comparison below the models must also get the final room right twice.</p>
 <div class="links"><a href="analysis/roles26/cases39.csv">39 openings</a><a href="analysis/roles26/summary.json">Results</a><a href="https://github.com/rachael1216/entity-tracking-at-first/tree/main/analysis/roles26">Methods and code</a><a href="analysis/roles26/paired.csv">All paired orders</a></div>
-<h2>Does the error follow the first stop?</h2>
+
 <p>On 39 openings, FLAN gave the first stop across six continuations and two questions about the beginning. It answered every final question correctly. The openings come from 21 frames. A repeat with the same weights on a T4 recovered 38 of the 39 full patterns. Neither of the other models showed the full pattern.</p>
 <table><thead><tr><th>Model</th><th>First stop, then last<br>out of 78</th><th>Both orders<br>out of 39</th><th>Both orders<br>out of 512</th></tr></thead>
 <tbody><tr><th>FLAN-large</th><td>78</td><td><mark>39</mark></td><td>86</td></tr>
