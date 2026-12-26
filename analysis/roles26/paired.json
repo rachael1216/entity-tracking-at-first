@@ -1,0 +1,432 @@
+{
+  "large": {
+    "selected": {
+      "12": {
+        "passages": 78,
+        "singles": 0,
+        "both": 39,
+        "strict_both": 39,
+        "pair_rate": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "P2": {
+        "passages": 0,
+        "singles": 0,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "22": {
+        "passages": 0,
+        "singles": 0,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "B2": {
+        "passages": 0,
+        "singles": 0,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "control": {
+      "12": {
+        "passages": 17,
+        "singles": 13,
+        "both": 2,
+        "strict_both": 2,
+        "pair_rate": [
+          0.0625,
+          0.0,
+          0.15625
+        ]
+      },
+      "P2": {
+        "passages": 10,
+        "singles": 8,
+        "both": 1,
+        "strict_both": 1,
+        "pair_rate": [
+          0.03125,
+          0.0,
+          0.09375
+        ]
+      },
+      "22": {
+        "passages": 4,
+        "singles": 4,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "B2": {
+        "passages": 15,
+        "singles": 11,
+        "both": 2,
+        "strict_both": 2,
+        "pair_rate": [
+          0.0625,
+          0.0,
+          0.15625
+        ]
+      }
+    },
+    "all": {
+      "12": {
+        "passages": 384,
+        "singles": 212,
+        "both": 86,
+        "strict_both": 85,
+        "pair_rate": [
+          0.16797,
+          0.11719,
+          0.22266
+        ]
+      },
+      "P2": {
+        "passages": 190,
+        "singles": 108,
+        "both": 41,
+        "strict_both": 41,
+        "pair_rate": [
+          0.08008,
+          0.05664,
+          0.10547
+        ]
+      },
+      "22": {
+        "passages": 78,
+        "singles": 78,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "B2": {
+        "passages": 175,
+        "singles": 99,
+        "both": 38,
+        "strict_both": 38,
+        "pair_rate": [
+          0.07422,
+          0.05078,
+          0.09961
+        ]
+      }
+    }
+  },
+  "q7": {
+    "selected": {
+      "12": {
+        "passages": 10,
+        "singles": 10,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "P2": {
+        "passages": 35,
+        "singles": 11,
+        "both": 12,
+        "strict_both": 12,
+        "pair_rate": [
+          0.30769,
+          0.17391,
+          0.47059
+        ]
+      },
+      "22": {
+        "passages": 5,
+        "singles": 5,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "B2": {
+        "passages": 7,
+        "singles": 5,
+        "both": 1,
+        "strict_both": 1,
+        "pair_rate": [
+          0.02564,
+          0.0,
+          0.08571
+        ]
+      }
+    },
+    "control": {
+      "12": {
+        "passages": 2,
+        "singles": 2,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "P2": {
+        "passages": 52,
+        "singles": 4,
+        "both": 24,
+        "strict_both": 24,
+        "pair_rate": [
+          0.75,
+          0.59375,
+          0.875
+        ]
+      },
+      "22": {
+        "passages": 2,
+        "singles": 2,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "B2": {
+        "passages": 2,
+        "singles": 0,
+        "both": 1,
+        "strict_both": 1,
+        "pair_rate": [
+          0.03125,
+          0.0,
+          0.09375
+        ]
+      }
+    },
+    "all": {
+      "12": {
+        "passages": 92,
+        "singles": 86,
+        "both": 3,
+        "strict_both": 3,
+        "pair_rate": [
+          0.00586,
+          0.0,
+          0.01562
+        ]
+      },
+      "P2": {
+        "passages": 659,
+        "singles": 77,
+        "both": 291,
+        "strict_both": 290,
+        "pair_rate": [
+          0.56836,
+          0.5,
+          0.63672
+        ]
+      },
+      "22": {
+        "passages": 53,
+        "singles": 53,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "B2": {
+        "passages": 91,
+        "singles": 31,
+        "both": 30,
+        "strict_both": 29,
+        "pair_rate": [
+          0.05859,
+          0.03711,
+          0.08203
+        ]
+      }
+    }
+  },
+  "tulu": {
+    "selected": {
+      "12": {
+        "passages": 10,
+        "singles": 10,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "P2": {
+        "passages": 47,
+        "singles": 7,
+        "both": 20,
+        "strict_both": 20,
+        "pair_rate": [
+          0.51282,
+          0.34043,
+          0.72414
+        ]
+      },
+      "22": {
+        "passages": 16,
+        "singles": 16,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "B2": {
+        "passages": 5,
+        "singles": 3,
+        "both": 1,
+        "strict_both": 1,
+        "pair_rate": [
+          0.02564,
+          0.0,
+          0.08571
+        ]
+      }
+    },
+    "control": {
+      "12": {
+        "passages": 2,
+        "singles": 2,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "P2": {
+        "passages": 54,
+        "singles": 2,
+        "both": 26,
+        "strict_both": 26,
+        "pair_rate": [
+          0.8125,
+          0.65625,
+          0.9375
+        ]
+      },
+      "22": {
+        "passages": 5,
+        "singles": 5,
+        "both": 0,
+        "strict_both": 0,
+        "pair_rate": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "B2": {
+        "passages": 3,
+        "singles": 1,
+        "both": 1,
+        "strict_both": 1,
+        "pair_rate": [
+          0.03125,
+          0.0,
+          0.09375
+        ]
+      }
+    },
+    "all": {
+      "12": {
+        "passages": 45,
+        "singles": 41,
+        "both": 2,
+        "strict_both": 2,
+        "pair_rate": [
+          0.00391,
+          0.0,
+          0.00977
+        ]
+      },
+      "P2": {
+        "passages": 748,
+        "singles": 46,
+        "both": 351,
+        "strict_both": 351,
+        "pair_rate": [
+          0.68555,
+          0.63672,
+          0.73438
+        ]
+      },
+      "22": {
+        "passages": 101,
+        "singles": 89,
+        "both": 6,
+        "strict_both": 6,
+        "pair_rate": [
+          0.01172,
+          0.00391,
+          0.02148
+        ]
+      },
+      "B2": {
+        "passages": 130,
+        "singles": 30,
+        "both": 50,
+        "strict_both": 50,
+        "pair_rate": [
+          0.09766,
+          0.07227,
+          0.125
+        ]
+      }
+    }
+  },
+  "large_minus_q7": [
+    16.21094,
+    10.9375,
+    21.875
+  ],
+  "large_minus_tulu": [
+    16.40625,
+    11.52344,
+    21.875
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "selected": {
+    "n": 78,
+    "start": {
+      "lookups": 2,
+      "correct_lookup": 2,
+      "correct": 35,
+      "invalid": 0
+    },
+    "end": {
+      "lookups": 4,
+      "correct_lookup": 4,
+      "correct": 71,
+      "invalid": 0
+    },
+    "prefix": {
+      "lookups": 38,
+      "correct_lookup": 24,
+      "correct": 50,
+      "invalid": 0
+    },
+    "full": 33,
+    "cut": 44,
+    "gain": 14,
+    "loss": 3,
+    "net": [
+      14.10256,
+      -1.04167,
+      29.41176
+    ],
+    "first_stop": 13,
+    "first_recovered": 3
+  },
+  "control": {
+    "n": 64,
+    "start": {
+      "lookups": 2,
+      "correct_lookup": 2,
+      "correct": 52,
+      "invalid": 0
+    },
+    "end": {
+      "lookups": 1,
+      "correct_lookup": 1,
+      "correct": 62,
+      "invalid": 0
+    },
+    "prefix": {
+      "lookups": 18,
+      "correct_lookup": 6,
+      "correct": 48,
+      "invalid": 0
+    },
+    "full": 51,
+    "cut": 47,
+    "gain": 2,
+    "loss": 6,
+    "net": [
+      -6.25,
+      -18.75,
+      6.25
+    ],
+    "first_stop": 4,
+    "first_recovered": 1
+  },
+  "all": {
+    "n": 1024,
+    "start": {
+      "lookups": 23,
+      "correct_lookup": 20,
+      "correct": 660,
+      "invalid": 0
+    },
+    "end": {
+      "lookups": 25,
+      "correct_lookup": 25,
+      "correct": 970,
+      "invalid": 0
+    },
+    "prefix": {
+      "lookups": 422,
+      "correct_lookup": 182,
+      "correct": 638,
+      "invalid": 2
+    },
+    "full": 641,
+    "cut": 609,
+    "gain": 104,
+    "loss": 136,
+    "net": [
+      -3.125,
+      -6.83594,
+      0.78125
+    ],
+    "first_stop": 104,
+    "first_recovered": 31
+  }
+}

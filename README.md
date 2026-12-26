@@ -1,8 +1,24 @@
-# When Entity Trackers Give the Destination Twice
+# Before Either Move: Temporal Reference in Entity Tracking
 
 Ruiqi Liu, Yanlan Kang and William Cheng-Chung Chu
 
-[Project page](https://rachael1216.github.io/entity-tracking-at-first/) · [Table A14](appendix/Table_A14.pdf) · [Reader counts](appendix/reader_counts.csv) · [Eight cases](results/original.csv) · [Data guide](data/README.md)
+[Project page](https://rachael1216.github.io/entity-tracking-at-first/) · [Reader table, archival A14](appendix/Table_A14.pdf) · [Reader counts](appendix/reader_counts.csv) · [Eight cases](results/original.csv) · [Data guide](data/README.md)
+
+## Before either move
+
+A ring is in the study, then the bedroom, then the hall. Asked where it was *before either move*, FLAN-T5-large gives the bedroom. Asked where it ended up, it gives the hall. The first answer would suit a different question. Where did the ring move to first?
+
+[All 39 openings](analysis/roles26/cases39.csv) · [Input texts and code](analysis/roles26/) · [Model outputs](analysis/roles26/out/) · [Summary](analysis/roles26/summary.json) · [Paired orders](analysis/roles26/paired.csv)
+
+Of 512 list openings, 39 fit a first-stop account under both initial questions and a last-stop account under the final question. Each fit requires 18 correct predictions of the model’s behaviour, including 12 errors. Of the original 39, 38 recur with the same FLAN weights on a T4. Neither Qwen2.5-7B-Instruct nor Tülu 3 8B meets the full criterion. The 39 openings come from 21 frames. Five also belong to the separate 86 one-move rewrites below.
+
+On the 78 passages in which the object moves twice, FLAN gives the first stop and last stop on all 78, Qwen on ten and Tülu on ten. Only FLAN repeats this answer pair in both orders within this sample. Across the full 512 openings the counts for both orders are 86, three and two. These counts concern the explicit before and end questions alone.
+
+Exchanging a single decoder state between questions at the midpoint never reverses both of FLAN’s choices on the same passage. At block 18 the two choices trade places on 38 passages. Qwen also reverses 28 of 35 originally correct pairs at block 21. A late state can transmit an answer preference whether the original answers were right or wrong. With two local donors differing only in the original pairing, Tülu transfers the starting room while preserving the final answer on 18 passages at block 24. Seventeen had already been right. One first-stop error, opening 01710 in order 1, shows the complete repair.
+
+The primary free-response score counts only a unique room. A separate lookup uses the passage itself to resolve a bare box name. On FLAN all 958 such final boxes give the correct room, compared with 139 of 449 initial boxes. For Tülu, restricting the initial question to the opening improves strict free-response pairs from 395 to 563. With box lookup it reduces correct pairs from 904 to 666. The [method notes](analysis/roles26/README.md) distinguish planned tests from additional analyses.
+
+## Earlier one-move contrast
 
 A ring moves from the bedroom to the study. Asked where it was *at first*, one model chooses the study. Another chooses the hall, where the cup has been all along. Both can give the right box and room separately. The choice between two wrong answers tells us which facts about the story survived the question.
 
@@ -27,6 +43,8 @@ The script rebuilds the paired estimates, the error counts and the comparison of
 | What does a perfect final score conceal? | [readers.py](analysis/readers.py) | [Appendix](appendix/README.md) |
 
 ## Reader comparison
+
+The standalone reader table keeps its original file name, A14. The same pooled data appear as Table A6 in the present manuscript.
 
 Three university students gave informed consent and answered independently, blind to the answer key and model outputs. The sample contains 48 distinct stories, each read by all three students. The separate eight-story order intervention has model responses only.
 

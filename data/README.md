@@ -2,6 +2,8 @@
 
 The JSON lines in [records](records/) contain model scores or free generations. Each file name gives a model, a design and an answer format. Rows use a frame number `i`, a variant `l` and a question index `k`. Use the three fields together to pair questions. Ordering of rows has no significance.
 
+The [two-move release](../analysis/roles26/README.md) stores its generated passages, model output archives, interventions and analysis scripts together. Start with [cases39.csv](../analysis/roles26/cases39.csv).
+
 ## Models
 
 | Key | Checkpoint | Precision |

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>When Entity Trackers Give the Destination Twice</title>
+<title>Before Either Move: Temporal Reference in Entity Tracking</title>
 <meta name="description" content="How English questions separate an object’s initial location from its destination. A study of temporal reference, entity tracking and list order.">
 <style>
 :root{--ink:#15282d;--accent:#005d57;--pale:#ddf0e9;--muted:#47595e}
@@ -36,12 +36,27 @@ pre{font-size:14px;line-height:1.8;overflow:auto}
 <body><main>
 <nav aria-label="Project"><span>Semantics &amp; entity tracking</span><a href="https://github.com/rachael1216/entity-tracking-at-first">GitHub ↗</a></nav>
 <header>
-<h1>When Entity Trackers Give the Destination Twice</h1>
+<h1>Before Either Move: Temporal Reference in Entity Tracking</h1>
 <div class="authors"><span>Ruiqi Liu<sup>1,2,3</sup></span><span>Yanlan Kang<sup>1,2</sup></span><span>William Cheng-Chung Chu<sup>1</sup></span></div>
 <div class="meta">¹ School of Computing and Artificial Intelligence, Fuyao University of Science and Technology<br>² Institute for Medical Philosophy and Future Artificial Intelligence (IMPF-AI)<br>³ Shanghai Medical College, Fudan University</div>
-<div class="links"><a href="appendix/Table_A14.pdf">Table A14 (PDF)</a><a href="https://github.com/rachael1216/entity-tracking-at-first/tree/main/data">Data</a><a href="https://github.com/rachael1216/entity-tracking-at-first/tree/main/analysis">Analysis code</a><a href="results/original.csv">Eight cases (CSV)</a></div>
+<div class="links"><a href="appendix/Table_A14.pdf">Reader counts (PDF)</a><a href="https://github.com/rachael1216/entity-tracking-at-first/tree/main/data">Data</a><a href="https://github.com/rachael1216/entity-tracking-at-first/tree/main/analysis">Analysis code</a><a href="results/original.csv">Eight cases (CSV)</a></div>
 </header>
-<p class="lead">A ring moves from the bedroom to the study. Where was it <em>at first</em>? <span style="white-space:nowrap">FLAN-T5-large</span> chooses <mark>the study</mark>. Qwen 7B chooses <mark>the hall</mark>, where the cup has been all along.</p>
+<p class="lead">A ring moves from the study to the bedroom, then to the hall. Where was it <em>before either move</em>? FLAN-T5-large chooses <mark>the bedroom</mark>. It is too late for the beginning and too early for the end.</p>
+<p>There are two ways to ask what came first. One locates a state at the beginning of an interval. The other picks out the first move of the ring. We hold the opening fixed, change who moves, then exchange the two stops.</p>
+<div class="links"><a href="analysis/roles26/cases39.csv">39 openings</a><a href="analysis/roles26/summary.json">Results</a><a href="https://github.com/rachael1216/entity-tracking-at-first/tree/main/analysis/roles26">Methods and code</a><a href="analysis/roles26/paired.csv">All paired orders</a></div>
+<h2>Does the error follow the first stop?</h2>
+<p>On 39 openings, FLAN gave the first stop across six continuations and two questions about the beginning. It answered every final question correctly. The openings come from 21 frames. A repeat with the same weights on a T4 recovered 38 of the 39 full patterns. Neither of the other models showed the full pattern.</p>
+<table><thead><tr><th>Model</th><th>First stop, then last<br>out of 78</th><th>Both orders<br>out of 39</th><th>Both orders<br>out of 512</th></tr></thead>
+<tbody><tr><th>FLAN-large</th><td>78</td><td><mark>39</mark></td><td>86</td></tr>
+<tr><th>Qwen 7B</th><td>10</td><td>0</td><td>3</td></tr>
+<tr><th>Tülu 8B</th><td>10</td><td>0</td><td>2</td></tr></tbody></table>
+<small>Two moves of the same object. Each opening gives two passages. The first two columns use the selected openings. The last column counts the explicit before and end pattern on the entire set.</small>
+<h2>Changing the question inside the decoder</h2>
+<p>We exchanged one state between a question about the opening and a question about the end. At the FLAN decoder midpoint there were no two-way reversals. At block 18 the two answers traded places on 38 of 78 passages. At a comparable depth Qwen also reversed 28 of 35 initially correct pairs. A donor can bring its answer along, quite apart from whether that answer fits the question.</p>
+<h2>A box is not a room</h2>
+<p>FLAN supplied a bare box name on 958 final questions. Looking up those boxes in the passage gave the right room every time. On the opening question the same lookup succeeded only 139 times in 449. Restricting a search to the opening can help FLAN, but cost Qwen 176 correct pairs in free generation. For Tülu a shorter passage improved the room-only score from 395 to 563. With box lookup, correct pairs instead fell from 904 to 666.</p>
+<h2>One move, two kinds of error</h2>
+<p>In a separate three-object story, a ring moves from the bedroom to the study. Where was it <em>at first</em>? <span style="white-space:nowrap">FLAN-T5-large</span> chooses <mark>the study</mark>. Qwen 7B chooses <mark>the hall</mark>, where the cup has been all along.</p>
 <p>Both models can identify the ring’s starting box and the room that contains it. The ring did occupy the study, but later. The hall is correct for the time in question, but for a different object.</p>
 <h2>Which order matters?</h2>
 <p>In “the ring, the cup and the watch went into the green, red and black boxes, respectively”, list order fixes the pairings. The order in which the rooms are described has no such force. Switching two sentences about the other boxes nevertheless brings Qwen back to the bedroom. FLAN-large still chooses the study.</p>
@@ -89,5 +104,5 @@ pre{font-size:14px;line-height:1.8;overflow:auto}
 <pre>python -m pip install -r requirements.txt
 python -B replay.py</pre>
 <p>The public data include model responses and pooled human counts. The reader comparison covers the 48 main stories. The eight sentence-order cases are a separate model experiment.</p></details>
-<footer><a href="Table_A14.zip">Table A14 with LaTeX source</a><a href="https://github.com/rachael1216/entity-tracking-at-first/blob/main/data/README.md">Data guide</a></footer>
+<footer><a href="Table_A14.zip">Reader table with LaTeX source</a><a href="https://github.com/rachael1216/entity-tracking-at-first/blob/main/data/README.md">Data guide</a></footer>
 </main></body></html>

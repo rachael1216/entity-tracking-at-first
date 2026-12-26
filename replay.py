@@ -18,3 +18,7 @@ for name in ['record_check', 'paired', 'glm_answers', 'score_fields']:
     subprocess.run([sys.executable, '-B', 'analysis/' + name + '.py'], check=True)
 subprocess.run([sys.executable, '-B', 'analysis/readers.py'], check=True)
 subprocess.run([sys.executable, '-B', 'appendix/verify.py'], check=True)
+
+### Two moves
+for step in ['build', 'analyze', 'crossed', 'resolver', 'audit', 'cases', 'paired', 'overview']:
+    subprocess.run([sys.executable, '-B', step + '.py'], cwd=root / 'analysis' / 'roles26', check=True)

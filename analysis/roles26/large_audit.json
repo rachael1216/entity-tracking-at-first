@@ -1,0 +1,123 @@
+{
+  "archive_counts": [
+    77,
+    47,
+    39,
+    1
+  ],
+  "counts": [
+    76,
+    46,
+    38,
+    2
+  ],
+  "retained_new_lost": [
+    38,
+    0,
+    1
+  ],
+  "retained_strict": 38,
+  "strict": 38,
+  "ties": 26,
+  "different_from_archive": 152,
+  "lost_keys": {
+    "01500": [
+      "01500Lxx00",
+      "01500Lyx12"
+    ]
+  },
+  "patch": {
+    "6": {
+      "selected": {
+        "exchange": 0,
+        "content": 0,
+        "mismatch": 0,
+        "self_12": 78,
+        "self_P2": 0,
+        "self_P2_to_2P": 0,
+        "local_P2": 0,
+        "matched_gain": 0,
+        "matched_loss": 0
+      },
+      "control": {
+        "exchange": 0,
+        "content": 0,
+        "mismatch": 0,
+        "self_12": 17,
+        "self_P2": 10,
+        "self_P2_to_2P": 0,
+        "local_P2": 10,
+        "matched_gain": 0,
+        "matched_loss": 0
+      }
+    },
+    "12": {
+      "selected": {
+        "exchange": 0,
+        "content": 0,
+        "mismatch": 0,
+        "self_12": 78,
+        "self_P2": 0,
+        "self_P2_to_2P": 0,
+        "local_P2": 0,
+        "matched_gain": 0,
+        "matched_loss": 0
+      },
+      "control": {
+        "exchange": 0,
+        "content": 0,
+        "mismatch": 0,
+        "self_12": 17,
+        "self_P2": 10,
+        "self_P2_to_2P": 0,
+        "local_P2": 10,
+        "matched_gain": 0,
+        "matched_loss": 0
+      }
+    },
+    "18": {
+      "selected": {
+        "exchange": 38,
+        "content": 0,
+        "mismatch": 0,
+        "self_12": 78,
+        "self_P2": 0,
+        "self_P2_to_2P": 0,
+        "local_P2": 1,
+        "matched_gain": 1,
+        "matched_loss": 0
+      },
+      "control": {
+        "exchange": 4,
+        "content": 1,
+        "mismatch": 0,
+        "self_12": 17,
+        "self_P2": 10,
+        "self_P2_to_2P": 4,
+        "local_P2": 12,
+        "matched_gain": 2,
+        "matched_loss": 0
+      }
+    }
+  },
+  "rank": {
+    "joint": 176,
+    "gain": 287,
+    "loss": 10,
+    "both": 453,
+    "invalid_end": 0,
+    "first_pair": 408,
+    "selected_first_pair": 77,
+    "repair_first_pair": 218
+  },
+  "free": {
+    "joint": 5,
+    "gain": 9,
+    "loss": 3,
+    "both": 11,
+    "invalid_end": 963,
+    "first_pair": 40,
+    "selected_first_pair": 9,
+    "repair_first_pair": 8
+  }
+}
